@@ -5,7 +5,7 @@ export const site = {
   tagline: 'Hypnosis, Breathwork & Coaching',
   // TODO: replace with Oliver's city once known. Keep it short ("Lisbon", "Austin, TX").
   city: '',
-  email: 'hello@oliverglozik.com',
+  email: 'info@oliverglozik.com',
   instagram: 'https://www.instagram.com/oliverglzk/',
   youtube: 'https://www.youtube.com/@oliverglzk',
   bookingUrl: '/contact/',
