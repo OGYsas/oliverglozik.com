@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import rehypeGlanceBox from './src/plugins/rehype-glance-box.mjs';
 import { problems } from './src/data/problems.ts';
 
 // The compact keyword pages and their /help/ hub are not ready yet. Their sources
@@ -13,5 +14,6 @@ export default defineConfig({
   site: 'https://oliverglozik.com',
   trailingSlash: 'always',
   redirects: Object.fromEntries(hidden.map((s) => [`/${s}`, { status: 301, destination: '/' }])),
+  markdown: { rehypePlugins: [rehypeGlanceBox] },
   integrations: [sitemap({ filter: (page) => !hiddenUrls.has(page) })],
 });
