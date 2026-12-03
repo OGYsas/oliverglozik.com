@@ -120,11 +120,7 @@ For me, all the work I did before with breathwork and ceremony has had a big imp
 
 ## Can everyone be hypnotized?
 
-**Most people can be hypnotized, but some people respond more strongly than others.** Researchers call this *hypnotisability*. A minority respond very strongly, a minority hardly respond, and most people are somewhere in the middle. It is also quite stable over a lifetime: one study tested people again after 25 years and found very similar scores ([Piccione et al., 1989](https://doi.org/10.1037/0022-3514.56.2.289)).
-
-**But your attitude matters as much.** My own first official meeting with hypnosis was about nine years ago at an NLP seminar. The hypnotist said he could make people unable to move their hands, and I said, "Well, I don't think that's going to work." He said, *"If you don't think it's going to work, then it's not going to work either."* In the end we never did it. Some time later I followed a hypnosis on a webinar, with an open mind. Afterwards I had a high level of energy, a high level of clarity on my next steps, and a level of urgency to start acting on them sooner rather than later.
-
-So it can be that you are naturally very suggestible. It can also be that you are creative and can visualise easily, and then you often go deeper. And it can also be that you close yourself off by deciding beforehand that it is stupid and won't work. **Then you are creating the barrier yourself.** The experience and the concentration of the hypnotist also make a big difference.
+**Most people can be hypnotized, but some people respond more strongly than others.** Your attitude matters too: if you decide beforehand that it won't work, you create the barrier yourself. I go into who responds easily, who doesn't and why doubt is fine in [can everyone be hypnotized](/blog/can-everyone-be-hypnotized/).
 
 ## Does hypnosis work? What the research says
 
@@ -162,8 +158,7 @@ My sessions take between an hour and an hour and a half, depending on what comes
 1. Elkins, G. R., Barabasz, A. F., Council, J. R. & Spiegel, D. (2015). Advancing research and practice: the revised APA Division 30 definition of hypnosis. *International Journal of Clinical and Experimental Hypnosis*, 63(1). https://doi.org/10.1080/00207144.2014.961870
 2. Jiang, H., White, M. P., Greicius, M. D., Waelde, L. C. & Spiegel, D. (2016). Brain activity and functional connectivity associated with hypnosis. *Cerebral Cortex*. https://doi.org/10.1093/cercor/bhw220
 3. Faymonville, M. E. et al. (2007). *Revue Médicale de Liège*, 62 (supplement 1). https://rmlg.uliege.be/download/1522/827/M.E.-Faymonville_2007_62_S1_0.pdf
-4. Piccione, C., Hilgard, E. R. & Zimbardo, P. G. (1989). On the degree of stability of measured hypnotizability over a 25-year period. *Journal of Personality and Social Psychology*, 56(2), 289 to 295. https://doi.org/10.1037/0022-3514.56.2.289
-5. Rosendahl, J., Alldredge, C. T. & Haddenhorst, A. (2024). Meta-analytic evidence on the efficacy of hypnosis for mental and somatic health issues: a 20-year perspective. *Frontiers in Psychology*, 14. https://doi.org/10.3389/fpsyg.2023.1330238
-6. Bailly, J.-S. et al. (1784). Report of the commissioners charged by the King with the examination of animal magnetism. English translation in *International Journal of Clinical and Experimental Hypnosis*, 50(4), 2002. https://doi.org/10.1080/00207140208410109
-7. Braid, J. (1843). *Neurypnology; or, the Rationale of Nervous Sleep*. London: John Churchill.
-8. National Institute for Health and Care Excellence (2008, updated 2017). Irritable bowel syndrome in adults: diagnosis and management (CG61). https://www.nice.org.uk/guidance/cg61
+4. Rosendahl, J., Alldredge, C. T. & Haddenhorst, A. (2024). Meta-analytic evidence on the efficacy of hypnosis for mental and somatic health issues: a 20-year perspective. *Frontiers in Psychology*, 14. https://doi.org/10.3389/fpsyg.2023.1330238
+5. Bailly, J.-S. et al. (1784). Report of the commissioners charged by the King with the examination of animal magnetism. English translation in *International Journal of Clinical and Experimental Hypnosis*, 50(4), 2002. https://doi.org/10.1080/00207140208410109
+6. Braid, J. (1843). *Neurypnology; or, the Rationale of Nervous Sleep*. London: John Churchill.
+7. National Institute for Health and Care Excellence (2008, updated 2017). Irritable bowel syndrome in adults: diagnosis and management (CG61). https://www.nice.org.uk/guidance/cg61
