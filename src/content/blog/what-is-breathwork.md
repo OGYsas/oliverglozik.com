@@ -87,7 +87,7 @@ In conscious connected breathwork there is also something less physical happenin
 | **Conscious connected breathwork** | Continuous breathing with no pause between inhale and exhale | Emotional release | 30 minutes of active breathing, about an hour in total |
 | **Holotropic Breathwork** | Fast, deep breathing with loud music, in pairs | Deep non-ordinary states | Several hours |
 
-*Somatic breathwork* is a name you will also see a lot. It is less one fixed technique and more a way of working: breathwork that puts the attention on **sensations and stored tension in the body**. What it means in practice depends on the facilitator.
+*Somatic breathwork* is a name you will also see a lot. It is less one fixed technique and more a way of working: breathwork that puts the attention on **sensations and stored tension in the body**. What it means in practice depends on the facilitator. I explain it in [what somatic breathwork is](/blog/somatic-breathwork/).
 
 ### The techniques I use myself
 
