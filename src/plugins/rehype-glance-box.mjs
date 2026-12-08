@@ -1,6 +1,6 @@
-// Wraps a blog post's "… at a glance" or "Key takeaways" section (the h2 and
+// Wraps a blog post's "… at a glance", "Key takeaways" or "Key points" section (the h2 and
 // everything up to the next h2) in <div class="glance-box"> so it gets a coloured card.
-const MATCH = /at a glance|key takeaways/i;
+const MATCH = /at a glance|key takeaways|key points/i;
 
 const text = (node) =>
   node.type === 'text' ? node.value : (node.children ?? []).map(text).join('');
