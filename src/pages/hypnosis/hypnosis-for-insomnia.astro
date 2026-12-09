@@ -125,10 +125,8 @@ const breadcrumbSchema = {
         </div>
         <img
           class="photo portrait"
-          src="/images/oliver-portrait.webp"
-          srcset="/images/oliver-portrait-480.webp 480w, /images/oliver-portrait-660.webp 660w, /images/oliver-portrait.webp 740w"
-          sizes="(max-width: 800px) calc(100vw - 40px), 498px"
-          alt="Oliver Glozik, hypnosis practitioner"
+          src="/images/hypnosis-for-insomnia-night-sky.svg"
+          alt="A calm night sky over the mountains, with a crescent moon and slow rings spreading out from it"
           width="740"
           height="928"
           fetchpriority="high"
@@ -207,7 +205,18 @@ const breadcrumbSchema = {
   </section>
 
   <section class="section">
-    <div class="wrap narrow article">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-portrait.webp"
+        srcset="/images/oliver-portrait-480.webp 480w, /images/oliver-portrait-660.webp 660w, /images/oliver-portrait.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, hypnosis practitioner"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
       <h2 style="margin-top:0">I’m Oliver Glozik</h2>
       <p>
         For the last five and a half years I’ve run retreats in the mountains outside Medellín. There
@@ -216,6 +225,7 @@ const breadcrumbSchema = {
         I also use <a href="/breathwork/">breathwork</a>, so the change lands in your body as well as
         your head. <a href="/about/">Read my story</a>.
       </p>
+      </div>
     </div>
   </section>
 
