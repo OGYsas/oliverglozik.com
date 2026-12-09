@@ -108,7 +108,7 @@ const breadcrumbSchema = {
   schema={[faqSchema, breadcrumbSchema]}
   image="/images/hypnosis-for-insomnia-og.jpg"
 >
-  <section class="section">
+  <section class="section hero-fold">
     <div class="wrap">
       <div class="hero">
         <div>
@@ -261,3 +261,20 @@ const breadcrumbSchema = {
     </div>
   </section>
 </Base>
+
+<style>
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 30%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>
