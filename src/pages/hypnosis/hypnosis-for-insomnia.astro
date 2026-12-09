@@ -1,0 +1,252 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+const book = site.bookingUrl;
+
+// Same stats as the home page, but MTV instead of the breathwork video views.
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const nights = [
+  { title: 'Tired all day, awake in bed', text: 'You’re exhausted by evening, then your head hits the pillow and your mind switches on.' },
+  { title: 'The same thoughts on repeat', text: 'A conversation, a decision, a what-if. Round and round, and none of it gets solved.' },
+  { title: 'Wide awake at 3am', text: 'You fall asleep, then wake in the middle of the night and can’t drift off again.' },
+  { title: 'Busy until you drop', text: 'Work, your phone, a glass of wine. You keep going all day, so you don’t have to stop and feel.' },
+  { title: 'One worry you can’t put down', text: 'Money, a relationship, a big decision, the future. It sits with you all day and gets loud at night.' },
+  { title: 'Dreading bedtime', text: 'Bed has become the place where you struggle, not the place where you rest.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes to talk about what keeps you awake and whether hypnosis is right for you.' },
+  { title: 'A short form', text: 'Before we meet you tell me what’s going on, so we can go straight to work.' },
+  { title: 'Two sessions within 8 days', text: 'In hypnosis we find what you haven’t been able to digest and give it the space to be felt and resolved.' },
+  { title: 'A recording for bed', text: 'You take a recording home, so the change keeps settling in at night.' },
+  { title: 'A third session 10 to 14 days later', text: 'We look at what has stuck, and work on whatever is still keeping you up.' },
+];
+
+const trustpilot = [
+  {
+    name: 'Karolina Schneider',
+    text: 'I was a little nervous beforehand because I had never experienced hypnosis before and wasn’t quite sure what to expect. From the very beginning, I felt comfortable and safe. Oliver takes the time to explain everything patiently and addresses any concerns. He creates a very calm and trusting atmosphere that makes it easy to fully open up to the experience. During the hypnosis, I was able to reconnect with memories I didn’t even realize I was still carrying. This helped me to gain a deeper understanding of old patterns and finally let them go. Afterwards, I felt lighter, clearer, and more at peace with myself. I’m truly grateful for this special experience and can wholeheartedly recommend a session with Oliver!',
+  },
+  {
+    name: 'Tiksha Arya',
+    text: 'Having a hypnosis session with Oliver was an amazing and eye-opening experience for me. For years, I felt that I had accepted some of my life issues and healed from them. But, the session helped me realise that those issues were still buried deep within me and were holding me back from moving forward. i feel so much lighter and more at peace now',
+  },
+  {
+    name: 'Constantin G.',
+    text: 'I had a really nice and intense hypnotherapy session with Oliver. We first talked about the issues I wanted to work on, most of which were connected to my childhood, and chose the three most important ones. During hypnosis, Oliver helped me explore where some of my traumas came from. I can definitely recommend him. He is a very kind, sensitive and professional hypnotherapist. I felt in good hands throughout the session.',
+  },
+  {
+    name: 'S Y',
+    text: 'I attended with no expectation and I didn’t read up on it. It was very challenging but after all the work, I am glad I went and planning to do it again. Oliver did a hypnosis session that I as quite profound. I want to go back!',
+  },
+  {
+    name: 'Trustpilot reviewer',
+    text: 'It’s incredible that you can connect with your unconscious mind in such a seemingly easy way. The therapy is excellent—very well-guided—and it delivers results.',
+  },
+];
+// Jenna's review is about the breathwork recording, but "stuck overthinking" is exactly the
+// night-time loop this page is about. Swap it for a sleep review once one comes in.
+const jenna = {
+  name: 'Jenna Ram',
+  text: 'I regularly do the recorded breath work session and it always helps me when I am stuck overthinking.',
+};
+// Short and long reviews mixed, so each row of the grid reads well.
+const [karolina, tiksha, constantin, sy, reviewer] = trustpilot;
+const reviews = [karolina, tiksha, jenna, constantin, sy, reviewer];
+
+const faqs = [
+  {
+    q: 'Can hypnosis help with insomnia?',
+    a: 'Hypnosis works on what keeps your mind busy at night: the worry, the stress and the feelings you haven’t processed. It doesn’t treat medical sleep disorders such as sleep apnoea, so if you snore heavily or wake up gasping, see a doctor first.',
+  },
+  {
+    q: 'What if I don’t know what’s keeping me awake?',
+    a: 'That’s fine, and it’s common. You don’t need the answer before we start. Finding it is part of the work we do in hypnosis.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `I work in a package of ${session.count} sessions for ${session.price}. We do two sessions within 8 days, then a third 10 to 14 days later to see what has stuck. Each session lasts an hour to an hour and a half, and you get a recording to listen to in between.`,
+  },
+  {
+    q: 'Can we do it online?',
+    a: 'Yes. Most of my sessions are online and they work well. All you need is a quiet room, a stable connection and headphones. You can also come in person, outside Medellín, Colombia.',
+  },
+  {
+    q: 'Should I stop my sleep medication?',
+    a: 'No, not without talking to your doctor. I’m not a doctor or a therapist, and hypnosis works alongside medical care, not instead of it.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Insomnia', item: `${site.url}/hypnosis/hypnosis-for-insomnia/` },
+  ],
+};
+---
+
+<Base
+  title={`Hypnosis for Insomnia | Quiet Your Mind and Sleep | ${site.name}`}
+  description="Hypnosis for insomnia with Oliver Glozik. Digest the emotions and worries that keep your mind looping at night, online or in person. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+>
+  <section class="section">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Insomnia</h1>
+          <p class="lead">
+            Hypnosis for insomnia works on what keeps you awake: the feelings you haven’t had the time
+            or the space to digest. When those are resolved, your mind doesn’t need to keep looping
+            at night, and it can finally rest.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/oliver-portrait.webp"
+          srcset="/images/oliver-portrait-480.webp 480w, /images/oliver-portrait-660.webp 660w, /images/oliver-portrait.webp 740w"
+          sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+          alt="Oliver Glozik, hypnosis practitioner"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">Does this sound like your nights?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {nights.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+      <h2 style="margin-top:0">Why your mind won’t switch off at night</h2>
+      <p>
+        Most sleepless nights aren’t really a sleep problem. Underneath there’s an emotion that hasn’t
+        been digested. It might be a big decision you can’t make, fear about the future, money worries
+        or something in a relationship.
+      </p>
+      <p>
+        During the day you run from that feeling. You overwork, scroll, have another drink, keep
+        yourself busy. At night the distractions stop, but you’re still not ready to feel what’s
+        there. That’s when the looping thoughts take over.
+      </p>
+      </div>
+      <img
+        class="photo wide"
+        src="/images/retreat-house-at-night.webp"
+        alt="Oliver’s retreat house in the mountains outside Medellín at night, its long balcony lit by string lights"
+        width="960"
+        height="640"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis helps you sleep</h2>
+        <p>
+          In hypnosis your logical mind steps aside, and we can go to the feeling you’ve been avoiding
+          and to where it started. We give it the space it never had, so it can be felt and processed
+          instead of replayed.
+        </p>
+        <p>
+          Once it’s digested, your mind doesn’t need to replay it at night anymore.
+        </p>
+        <p>
+          We work over {session.count} sessions, {session.price} in total, online or in person. Each
+          session lasts an hour to an hour and a half.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">I’m Oliver Glozik</h2>
+      <p>
+        For the last five and a half years I’ve run retreats in the mountains outside Medellín. There
+        I’ve seen again and again what happens when people stop running and let an old feeling
+        come up: it passes, and they leave lighter. That’s what I bring into every hypnosis session.
+        I also use <a href="/breathwork/">breathwork</a>, so the change lands in your body as well as
+        your head. <a href="/about/">Read my story</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What people say about working with me</h2>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to find out what keeps you awake?</h2>
+        <p>Book a free 20-minute call. There’s no pressure to book anything.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>

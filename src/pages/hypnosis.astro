@@ -171,12 +171,20 @@ const faqSchema = {
       <div class="eyebrow">What I help with</div>
       <h2>Where the old script shows up</h2>
       <div class="grid grid-2" style="margin-top:24px">
-        {problems.map((p) => (
-          <div class="card">
-            <h3>{p.h1}</h3>
-            <p>{p.intro.split('. ')[0]}.</p>
-          </div>
-        ))}
+        {problems.map((p) =>
+          p.href ? (
+            <a class="card" href={p.href}>
+              <h3>{p.h1}</h3>
+              <p>{p.intro.split('. ')[0]}.</p>
+              <span class="go">Read more about {p.h1.toLowerCase()}</span>
+            </a>
+          ) : (
+            <div class="card">
+              <h3>{p.h1}</h3>
+              <p>{p.intro.split('. ')[0]}.</p>
+            </div>
+          )
+        )}
       </div>
     </div>
   </section>

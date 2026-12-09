@@ -1,18 +1,36 @@
 ---
 interface Props {
   reviews: { name: string; text: string }[];
+  // Compact: an even grid where long reviews are cut to a few lines with a "Read more" button.
+  compact?: boolean;
 }
-const { reviews } = Astro.props;
+const { reviews, compact = false } = Astro.props;
 ---
 
-<div class="reviews">
+<div class:list={['reviews', { compact }]}>
   {
     reviews.map((r) => (
       <figure class="review">
         <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
         <blockquote>{r.text}</blockquote>
+        {compact && <button type="button" class="review-more" hidden>Read more</button>}
         <figcaption>{r.name}</figcaption>
       </figure>
     ))
   }
 </div>
+
+{
+  compact && (
+    <script>
+      for (const btn of document.querySelectorAll<HTMLButtonElement>('.reviews.compact .review-more')) {
+        const quote = btn.previousElementSibling as HTMLElement;
+        if (quote.scrollHeight > quote.clientHeight + 2) btn.hidden = false;
+        btn.addEventListener('click', () => {
+          const open = quote.classList.toggle('open');
+          btn.textContent = open ? 'Show less' : 'Read more';
+        });
+      }
+    </script>
+  )
+}

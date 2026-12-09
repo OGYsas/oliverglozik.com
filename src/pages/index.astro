@@ -102,7 +102,7 @@ const faqSchema = {
     <div class="wrap">
       <h2>What would you like help with?</h2>
       <div class="chips" style="margin-top:20px">
-        {problems.map((p) => <span class="chip">{p.label}</span>)}
+        {problems.map((p) => (p.href ? <a class="chip" href={p.href}>{p.label}</a> : <span class="chip">{p.label}</span>))}
       </div>
     </div>
   </section>

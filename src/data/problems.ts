@@ -14,6 +14,7 @@ export interface Problem {
   faqs: { q: string; a: string }[];
   related: string[]; // slugs
   medicalNote?: boolean;
+  href?: string; // set once the page is live, e.g. '/hypnosis/hypnosis-for-insomnia/'
 }
 
 export const problems: Problem[] = [
@@ -135,6 +136,7 @@ export const problems: Problem[] = [
   },
   {
     slug: 'hypnosis-for-insomnia',
+    href: '/hypnosis/hypnosis-for-insomnia/',
     label: 'Insomnia',
     h1: 'Hypnosis for Insomnia',
     description:

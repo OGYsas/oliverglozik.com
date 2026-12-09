@@ -251,6 +251,19 @@ a.chip:hover { border-color: var(--coral); color: var(--accent); }
 .review figcaption { font-weight: 600; color: var(--muted); font-size: 0.95rem; }
 .review figcaption::before { content: '— '; }
 .section.alt .review { background: var(--bg); }
+.reviews.compact {
+  columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: start;
+}
+.reviews.compact .review { margin: 0; }
+.reviews.compact blockquote:not(.open) {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden;
+}
+.review-more {
+  background: none; border: 0; padding: 0; margin: -6px 0 14px; font: inherit; font-weight: 600;
+  color: var(--ink); text-decoration: underline; cursor: pointer;
+}
+@media (max-width: 900px) { .reviews.compact { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .reviews.compact { grid-template-columns: 1fr; } }
 
 .section:has(.author-box) { background: var(--paper); }
 
