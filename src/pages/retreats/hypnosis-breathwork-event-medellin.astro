@@ -7,12 +7,9 @@ import { reviews as allReviews } from '../../data/reviews';
 // One-day retreat, Saturday 19 December 2026, at Oliver's place in Girardota.
 // Checkout is the Whop product "The End-of-Year Breakthrough" (prod_NSMKGTznULXvk), 12 in stock,
 // with pre-checkout questions for filming consent, WhatsApp number and health conditions.
-// TODO: after 5 December, set the Whop plan to $197, switch `price` here and drop the early-bird line.
 const event = {
   checkout: 'https://whop.com/checkout/plan_9bR2GP8Meqn2r',
-  price: '$147',
-  fullPrice: '$197',
-  earlyBirdUntil: 'December 5',
+  price: '$197',
   places: 12,
 };
 const pageUrl = `${site.url}/retreats/hypnosis-breathwork-event-medellin/`;
@@ -161,7 +158,7 @@ const faqSchema = {
 
 <Base
   title={`Hypnosis & Breathwork Event in Medellín, Dec 19 | ${site.name}`}
-  description={`A one-day hypnosis and breathwork event near Medellín on December 19: conscious connected breathwork, sitting with your emotions and group hypnosis. 12 places, ${event.price} early bird.`}
+  description={`A one-day hypnosis and breathwork event near Medellín on December 19: conscious connected breathwork, sitting with your emotions and group hypnosis. 12 places, ${event.price}.`}
   image={heroImage}
   schema={[eventSchema, faqSchema]}
 >
@@ -189,7 +186,6 @@ const faqSchema = {
             <a class="btn" href={event.checkout} {...external}>Book your place for {event.price}</a>
             <a class="btn ghost" href="#the-day">See the day</a>
           </div>
-          <p class="muted small">Early-bird price until {event.earlyBirdUntil}, then {event.fullPrice}.</p>
         </div>
         <img
           class="photo wide event-hero-photo"
@@ -306,9 +302,9 @@ const faqSchema = {
     <div class="wrap narrow">
       <div class="price-box">
         <div class="eyebrow">The End-of-Year Breakthrough · December 19</div>
-        <p class="price"><b>{event.price}</b> early bird until {event.earlyBirdUntil}</p>
+        <p class="price"><b>{event.price}</b></p>
         <p class="muted">
-          {event.fullPrice} after that. Includes the full day, lunch and dinner. {event.places} places.
+          Includes the full day, lunch and dinner. {event.places} places.
         </p>
         <p class="recording">
           <strong>Please note:</strong> this day will be recorded, and the footage will be used for
