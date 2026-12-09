@@ -1,0 +1,149 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+
+// Plain-language terms and refund rules. Have a lawyer read it before relying on it.
+// Keep the event rule in sync with src/pages/retreats/hypnosis-breathwork-event-medellin.astro.
+const updated = '9 December 2026';
+---
+
+<Base
+  title={`Terms & Refunds | ${site.name}`}
+  description={`Terms for sessions, events and RELEASE with ${site.name}, including refunds and cancellations.`}
+>
+  <section class="section">
+    <div class="wrap narrow article">
+      <h1>Terms and refunds</h1>
+      <p class="lead">The rules for booking with me, in plain words.</p>
+      <p class="muted">Last updated {updated}.</p>
+
+      <h2>Who you are booking with</h2>
+      <p>
+        My sessions, events and RELEASE are sold by my company, {site.company.name}. Questions about
+        anything on this page go to the details below.
+      </p>
+      <ul>
+        <li><strong>Company:</strong> {site.company.name}</li>
+        <li><strong>NIT:</strong> {site.company.nit}</li>
+        <li><strong>Address:</strong> {site.company.address}</li>
+        {site.company.phone && (
+          <li><strong>Phone / WhatsApp:</strong> <a href={`https://wa.me/${site.company.phone.replace(/\D/g, '')}`}>{site.company.phone}</a></li>
+        )}
+        <li><strong>Email:</strong> <a href={`mailto:${site.email}`}>{site.email}</a></li>
+      </ul>
+
+      <h2>What this work is, and isn’t</h2>
+      <p>
+        I offer hypnosis, breathwork and coaching. I’m not a doctor, psychologist or therapist, and
+        none of it replaces medical or psychological care. Results differ from person to person, and
+        I can’t promise a particular outcome.
+      </p>
+      <p>
+        Before you book, tell me about any health conditions, including pregnancy, heart problems,
+        high blood pressure, epilepsy, or a history of psychosis or bipolar disorder. You take part
+        at your own responsibility and can stop at any moment.
+      </p>
+
+      <h2 id="cancel">Your 5-day right to cancel</h2>
+      <p>
+        Under Colombian consumer law (Ley 1480 de 2011, article 47) you have a right to cancel
+        anything you buy from me online, known as the derecho de retracto. Email me within 5 business
+        days of paying and I’ll refund the full amount within 30 days. You don’t need to give a
+        reason.
+      </p>
+      <p>
+        The one exception: if the session or event starts within those 5 days because you chose that
+        date, the right to cancel ends when it starts.
+      </p>
+
+      <h2 id="events">Events and retreats</h2>
+      <ul>
+        <li>
+          <strong>After the 5 days, no refunds.</strong> Places at events and retreats are not
+          refundable once the 5-day cancellation period has passed.
+        </li>
+        <li>
+          <strong>Can’t come?</strong> Email me before the event and your payment stays valid for
+          another one of my events within 6 months of the original date.
+        </li>
+        <li>
+          <strong>If I cancel or move an event,</strong> you can choose a place at the new date or
+          a full refund.
+        </li>
+        <li>
+          <strong>Filming.</strong> Some events are filmed for social media. The event page says so,
+          and you agree to it when you book.
+        </li>
+      </ul>
+
+      <h2 id="release">RELEASE (recorded session)</h2>
+      <p>
+        RELEASE is sold and delivered through Whop. If you do the session and don’t feel a real
+        shift, email me within 30 days of buying and I’ll refund you in full.
+      </p>
+
+      <h2 id="sessions">Hypnosis and coaching sessions</h2>
+      <ul>
+        <li>
+          <strong>Packages are paid up front</strong> and, after the 5-day cancellation period, are
+          not refundable.
+        </li>
+        <li>
+          <strong>Moving a session is free</strong> if you tell me at least 24 hours before. With less
+          notice, or if you don’t show up, that session counts as used.
+        </li>
+        <li>
+          <strong>Use all your sessions within 6 months</strong> of the first one.
+        </li>
+        <li>
+          <strong>If I have to cancel a session,</strong> we find a new time and it doesn’t count
+          against your package or your 6 months.
+        </li>
+      </ul>
+
+      <h2>Content on this site</h2>
+      <p>
+        The text, recordings, images and infographics on this site are mine. You’re welcome to share
+        a link; please don’t copy or resell them without asking.
+      </p>
+
+      <h2>Liability</h2>
+      <p>
+        I do my best to keep this site accurate, but it’s general information, not medical advice.
+        Nothing on this page limits any rights you have under consumer law.
+      </p>
+
+      <h2>Law</h2>
+      <p>These terms are governed by the laws of Colombia.</p>
+
+      <h2 id="es" lang="es">Resumen en español</h2>
+      <div lang="es">
+        <ul>
+          <li>
+            <strong>Derecho de retracto:</strong> puedes cancelar cualquier compra en línea dentro de
+            los 5 días hábiles siguientes al pago, sin dar razones, escribiendo a
+            <a href={`mailto:${site.email}`}>{site.email}</a>. Te devuelvo el dinero completo en un
+            plazo máximo de 30 días. Si la sesión o el evento empieza dentro de esos 5 días porque tú
+            elegiste esa fecha, el derecho termina cuando empieza.
+          </li>
+          <li>
+            <strong>Eventos y retiros:</strong> pasados los 5 días no hay reembolsos. Si no puedes
+            venir, tu pago sirve para otro de mis eventos dentro de los 6 meses siguientes. Si yo
+            cancelo o cambio la fecha, eliges la nueva fecha o el reembolso completo.
+          </li>
+          <li>
+            <strong>Sesiones de hipnosis y coaching:</strong> los paquetes se pagan por adelantado y,
+            pasados los 5 días, no son reembolsables. Puedes mover una sesión gratis avisando con 24
+            horas de anticipación; con menos aviso, o si no asistes, la sesión cuenta como usada.
+            Las sesiones se usan dentro de los 6 meses siguientes a la primera.
+          </li>
+          <li>
+            <strong>RELEASE:</strong> garantía de 30 días con reembolso completo.
+          </li>
+        </ul>
+      </div>
+
+      <p class="muted">See also the <a href="/privacy/">privacy policy</a>.</p>
+    </div>
+  </section>
+</Base>

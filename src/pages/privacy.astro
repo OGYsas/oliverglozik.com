@@ -1,0 +1,113 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+
+// Plain-language privacy policy. Have a lawyer read it before relying on it.
+// Update `updated` whenever the tools or the data collected change.
+const updated = '8 December 2026';
+---
+
+<Base
+  title={`Privacy Policy | ${site.name}`}
+  description={`How ${site.name} handles your data: email, analytics cookies, payments through Whop, and your rights.`}
+>
+  <section class="section">
+    <div class="wrap narrow article">
+      <h1>Privacy policy</h1>
+      <p class="lead">What this site collects, why, who else sees it, and how to have it deleted.</p>
+      <p class="muted">Last updated {updated}.</p>
+
+      <h2>Who is responsible</h2>
+      <p>
+        This site is run by {site.name} through his company, {site.company.name}, which is
+        responsible for your data (responsable del tratamiento). For anything about your data:
+      </p>
+      <ul>
+        <li><strong>Company:</strong> {site.company.name}</li>
+        <li><strong>NIT:</strong> {site.company.nit}</li>
+        <li><strong>Address:</strong> {site.company.address}</li>
+        {site.company.phone && (
+          <li><strong>Phone / WhatsApp:</strong> <a href={`https://wa.me/${site.company.phone.replace(/\D/g, '')}`}>{site.company.phone}</a></li>
+        )}
+        <li><strong>Email:</strong> <a href={`mailto:${site.email}`}>{site.email}</a></li>
+      </ul>
+
+      <h2>What I collect</h2>
+      <ul>
+        <li>
+          <strong>Emails you send me.</strong> Your name, email address and whatever you choose to
+          tell me. I use them to answer you and to arrange sessions.
+        </li>
+        <li>
+          <strong>Purchases and bookings.</strong> Payments for RELEASE and for events go through
+          Whop. Whop collects your name, email and payment details. I never see your card number.
+          For in-person events the booking form also asks for your WhatsApp number, whether you
+          agree to be filmed, and any health conditions I should know about. I use those answers
+          only to run the event safely and to contact you about it.
+        </li>
+        <li>
+          <strong>Photos and video at events.</strong> Some events are filmed, and clips are used on
+          my social media. The event page says so before you book. If you’d like a clip of you taken
+          down, email me.
+        </li>
+        <li>
+          <strong>Visit statistics.</strong> Which pages are read, roughly from which country, and on
+          what kind of device. See cookies below.
+        </li>
+        <li>
+          <strong>Server logs.</strong> My host, Hostinger, keeps standard logs (IP address, browser,
+          time of visit) to keep the site running and secure.
+        </li>
+      </ul>
+      <p>I don’t sell your data, and I don’t use it for advertising.</p>
+
+      <h2 id="cookies">Cookies and analytics</h2>
+      <p>
+        <strong>Ahrefs Web Analytics</strong> counts visits without cookies and without storing
+        personal data, so it runs for everyone.
+      </p>
+      <p>
+        <strong>Google Analytics</strong> uses cookies, so it only runs if you click Accept in the
+        cookie banner. If you decline, nothing from Google is loaded. You can change your mind at
+        any time with “Cookie settings” at the bottom of every page.
+      </p>
+      <p>
+        Your choice is saved in your browser’s local storage so the banner doesn’t ask again. The
+        fonts on this site are hosted here, not loaded from Google.
+      </p>
+
+      <h2>Who else handles your data</h2>
+      <ul>
+        <li><strong>Hostinger</strong>: website hosting and email.</li>
+        <li><strong>Whop</strong>: checkout, payments, refunds and video delivery for RELEASE.</li>
+        <li><strong>Google</strong>: Google Analytics, only if you accept it.</li>
+        <li><strong>Ahrefs</strong>: cookie-free visit statistics.</li>
+      </ul>
+      <p>
+        Some of these companies store data outside your country, including in the United States.
+        Links to Instagram and YouTube take you to their sites, where their own policies apply.
+      </p>
+
+      <h2>How long I keep it</h2>
+      <p>
+        I keep emails and booking details for as long as we are in contact and as long as tax and
+        accounting rules require, then delete them. Health answers from event bookings are deleted
+        after the event. Google Analytics keeps its data for up to 14 months.
+      </p>
+
+      <h2>Your rights</h2>
+      <p>
+        You can ask to see the data I hold about you, correct it, delete it, or stop me using it.
+        Email <a href={`mailto:${site.email}`}>{site.email}</a> and I’ll reply within 10 working days.
+        If you’re not happy with my answer, you can complain to your local data protection
+        authority. In Colombia that is the Superintendencia de Industria y Comercio; in the EU and
+        UK it is the data protection authority in your country.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        If I change what this site collects, I’ll update this page and the date at the top.
+      </p>
+    </div>
+  </section>
+</Base>

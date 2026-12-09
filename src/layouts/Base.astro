@@ -43,21 +43,27 @@ const allSchema = [localBusiness, ...schema];
     <meta property="og:site_name" content={site.name} />
     {ogImage && <meta property="og:image" content={ogImage} />}
     {ogImage && <meta name="twitter:card" content="summary_large_image" />}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap"
-    />
+    <link rel="preload" href="/fonts/figtree-v9-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/bricolage-grotesque-v9-latin.woff2" as="font" type="font/woff2" crossorigin />
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
     <script is:inline src="https://analytics.ahrefs.com/analytics.js" data-key="6yyUx3af9VOk44L8PoxUTg" async></script>
-    <!-- Google Analytics 4 (property "Oliver-Glozik", stream oliverglozik.com) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-911NTE3Y2B"></script>
+    <!-- Google Analytics 4 (property "Oliver-Glozik", stream oliverglozik.com).
+         It sets cookies, so it only loads after the visitor accepts in the cookie banner
+         below. Ahrefs Analytics above sets no cookies and needs no consent. -->
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-911NTE3Y2B');
+      window.loadGA = function () {
+        if (window.gaLoaded) return;
+        window.gaLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-911NTE3Y2B');
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-911NTE3Y2B';
+        document.head.appendChild(s);
+      };
+      try { if (localStorage.getItem('cookie-consent') === 'accepted') window.loadGA(); } catch (e) {}
     </script>
   </head>
   <body>
@@ -107,6 +113,9 @@ const allSchema = [localBusiness, ...schema];
               <li><a href="/about/">About</a></li>
               <li><a href="/reviews/">Reviews</a></li>
               <li><a href="/blog/">Blog</a></li>
+              <li><a href="/privacy/">Privacy policy</a></li>
+              <li><a href="/terms/">Terms and refunds</a></li>
+              <li><button type="button" class="link-btn" data-cookie-settings>Cookie settings</button></li>
             </ul>
           </div>
           <div>
@@ -137,11 +146,57 @@ const allSchema = [localBusiness, ...schema];
           </div>
         </div>
         <div class="foot-bottom">
-          © {new Date().getFullYear()} {site.name}. Hypnosis and breathwork support wellbeing and
-          work alongside, not instead of, medical care.
+          © {new Date().getFullYear()} {site.name} · {site.company.name}, NIT {site.company.nit}.
+          Hypnosis and breathwork support wellbeing and work alongside, not instead of, medical care.
         </div>
       </div>
     </footer>
+
+    <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie choice" hidden>
+      <p>
+        Can I use Google Analytics cookies to see which pages people read? It’s optional, and the
+        site works the same either way. <a href="/privacy/#cookies">Read more</a>
+      </p>
+      <div class="cookie-actions">
+        <button type="button" class="btn ghost" data-consent="declined">Decline</button>
+        <button type="button" class="btn ghost" data-consent="accepted">Accept</button>
+      </div>
+    </div>
+
+    <script>
+      // Cookie consent: Accept and Decline carry equal weight, and the choice can be
+      // changed any time from "Cookie settings" in the footer.
+      const banner = document.getElementById('cookie-banner');
+      let choice: string | null = null;
+      try { choice = localStorage.getItem('cookie-consent'); } catch {}
+      if (!choice && banner) banner.hidden = false;
+      document.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach((b) =>
+        b.addEventListener('click', () => {
+          const value = b.dataset.consent!;
+          try { localStorage.setItem('cookie-consent', value); } catch {}
+          if (banner) banner.hidden = true;
+          if (value === 'accepted') (window as any).loadGA?.();
+          else if ((window as any).gaLoaded) {
+            // Clear the cookies GA already set, then reload so it stops running.
+            document.cookie.split(';').map((c) => c.split('=')[0].trim())
+              .filter((n) => n === '_ga' || n.startsWith('_ga_'))
+              .forEach((n) => {
+                document.cookie = `${n}=; Max-Age=0; path=/`;
+                document.cookie = `${n}=; Max-Age=0; path=/; domain=.${location.hostname.replace(/^www\./, '')}`;
+              });
+            location.reload();
+          }
+        })
+      );
+      document.querySelectorAll('[data-cookie-settings]').forEach((b) =>
+        b.addEventListener('click', () => {
+          if (banner) {
+            banner.hidden = false;
+            banner.querySelector('button')?.focus();
+          }
+        })
+      );
+    </script>
 
     <script>
       const toggle = document.querySelector('.menu-toggle');

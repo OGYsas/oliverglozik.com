@@ -105,6 +105,10 @@ const faqs = [
     a: 'Yes. The day will be filmed, and the footage will be used for promotional clips on social media. Please only join if you’re comfortable with that.',
   },
   {
+    q: 'Can I get a refund if I can’t come?',
+    a: 'Within 5 business days of booking, yes: email me and I’ll refund you in full. After that, places aren’t refundable, but if you can’t make it, your payment stays valid for another one of my events within 6 months.',
+  },
+  {
     q: 'Is this therapy?',
     a: 'No. It’s breathwork, emotional practice and hypnosis, not a replacement for therapy or medical care. Many people use it alongside therapy.',
   },
@@ -309,6 +313,11 @@ const faqSchema = {
         <p class="recording">
           <strong>Please note:</strong> this day will be recorded, and the footage will be used for
           promotional clips on social media. Only book if you’re comfortable with that.
+        </p>
+        <p class="muted">
+          <strong>Refunds:</strong> full refund if you cancel within 5 business days of booking.
+          After that, no refunds, but if you can’t come, your payment is valid for another event
+          within 6 months. <a href="/terms/#events">Full terms</a>
         </p>
         <div class="btn-row" style="justify-content:center">
           <a class="btn" href={event.checkout} {...external}>Book your place for {event.price}</a>

@@ -9,6 +9,15 @@ export const site = {
   instagram: 'https://www.instagram.com/oliverglzk/',
   youtube: 'https://www.youtube.com/@oliverglzk',
   bookingUrl: '/contact/',
+  // The legal seller, required on the site by Colombian consumer law (Ley 1480, art. 50).
+  // Must match the RUT / Cámara de Comercio registration.
+  company: {
+    name: 'Y Retreat SAS',
+    nit: '901830516-8',
+    address: 'Calle 27 # 80 – 52, Oficina 401, Medellín 050025, Colombia',
+    // Shown on /terms/ and /privacy/ as a WhatsApp link.
+    phone: '+57 310 500 9814',
+  },
   stats: [
     { value: '1,000+', label: 'lives transformed' },
     { value: '100+', label: 'retreats hosted' },

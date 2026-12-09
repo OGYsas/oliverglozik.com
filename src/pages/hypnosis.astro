@@ -66,7 +66,7 @@ const faqs = [
   },
   {
     q: 'How long is a session and what does it cost?',
-    a: `I work in a package of ${session.count} sessions for ${session.price}. Each session lasts between an hour and an hour and a half, depending on what comes up for you. The price is the same online and in person.`,
+    a: `I work in a package of ${session.count} sessions for ${session.price}. Each session lasts between an hour and an hour and a half, depending on what comes up for you. The price is the same online and in person. You can cancel for a full refund within 5 business days of paying; after that the package isn’t refundable. You can move a session for free with 24 hours’ notice, and the sessions are used within 6 months.`,
   },
   {
     q: 'How do I prepare?',
@@ -209,6 +209,10 @@ const faqSchema = {
         <div class="btn-row">
           <a class="btn" href={session.book}>{bookLabel}</a>
         </div>
+        <p class="muted" style="font-size:0.9rem;margin-top:1em">
+          Full refund if you cancel within 5 business days of paying. Move a session for free with
+          24 hours’ notice. Sessions are used within 6 months. <a href="/terms/#sessions">Full terms</a>
+        </p>
       </div>
       <div>
         <ul class="day">
