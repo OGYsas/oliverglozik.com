@@ -9,11 +9,13 @@ import { problems } from './src/data/problems.ts';
 // public/.htaccess.
 const hidden = ['help', ...problems.map((p) => p.slug)];
 const hiddenUrls = new Set(hidden.map((s) => `https://oliverglozik.com/${s}/`));
+// Pages that came back under /hypnosis/: their old top-level URL goes to the new page.
+const moved = { 'hypnosis-for-insomnia': '/hypnosis/hypnosis-for-insomnia/' };
 
 export default defineConfig({
   site: 'https://oliverglozik.com',
   trailingSlash: 'always',
-  redirects: Object.fromEntries(hidden.map((s) => [`/${s}`, { status: 301, destination: '/' }])),
+  redirects: Object.fromEntries(hidden.map((s) => [`/${s}`, { status: 301, destination: moved[s] ?? '/' }])),
   markdown: { rehypePlugins: [rehypeGlanceBox] },
   integrations: [sitemap({ filter: (page) => !hiddenUrls.has(page) })],
 });
