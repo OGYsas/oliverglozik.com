@@ -30,7 +30,7 @@ The other part is simply that people like what they know. Something unknown can 
 
 **Stage shows look like loss of control because of who goes on stage and the pressure of the audience, not because hypnosis takes over people.**
 
-The volunteers chose to go up, often because they *want* to be part of the show. The hypnotist then uses quick tests to pick the most responsive people from the group. And once you stand in front of a laughing audience, there is a lot of social pressure to play along. Researchers describe stage effects as a mix of suggestion, social pressure and ordinary compliance. A therapy session is a completely different setting: it is private, it is about you, and there is nobody to perform for.
+The volunteers chose to go up, often because they *want* to be part of the show. The hypnotist then uses quick tests to pick the most responsive people from the group. And once you stand in front of a laughing audience, there is a lot of social pressure to play along. Researchers describe stage effects as a mix of suggestion, social pressure and ordinary compliance. A therapy session is a completely different setting: it is private, it is about you, and there is nobody to perform for. I go into the full difference in [stage hypnosis vs clinical hypnosis](/blog/stage-hypnosis-vs-clinical-hypnosis/).
 
 ## What being in control feels like in a session
 
