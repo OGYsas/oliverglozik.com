@@ -20,8 +20,6 @@ And yes, in my opinion stage hypnosis is real. But a show is built to get the st
   </figcaption>
 </figure>
 
-<div class="glance-box">
-
 ## Key points: stage hypnosis vs clinical hypnosis
 
 - **Same technique, different goal.** Stage hypnosis entertains; clinical hypnosis helps with a problem like a phobia, anxiety or pain.
@@ -31,7 +29,6 @@ And yes, in my opinion stage hypnosis is real. But a show is built to get the st
 - **Group hypnosis sits in between.** Similar tools to a show, used for inner work instead of laughs.
 - **Privacy and aftercare are the big differences.** On stage, nobody checks on you afterwards.
 
-</div>
 
 ## Stage, clinical and private hypnosis compared
 

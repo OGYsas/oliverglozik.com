@@ -20,8 +20,6 @@ The biggest part you control is your attitude. You can doubt hypnosis and still 
   </figcaption>
 </figure>
 
-<div class="glance-box">
-
 ## Key points: can everyone be hypnotized?
 
 - **Hypnotisability is a spectrum.** It's stable over a lifetime, but it isn't about intelligence or willpower.
@@ -31,7 +29,6 @@ The biggest part you control is your attitude. You can doubt hypnosis and still 
 - **It gets easier with practice**, and the skill of the hypnotist matters too.
 - **The question that matters most:** are you willing to follow instructions?
 
-</div>
 
 ## Can everyone be hypnotized? What the research says
 
