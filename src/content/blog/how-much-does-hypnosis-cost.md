@@ -2,7 +2,7 @@
 title: How Much Does Hypnosis Cost? Real Prices and What You Pay For
 seoTitle: How Much Does Hypnosis Cost? Prices and Packages
 primaryKeyword: how much does hypnosis cost
-description: How much does hypnosis cost? Most sessions cost $75 to $250 in the US and £50 to £100 in the UK. Here is what decides the price, what I charge, and what to watch out for.
+description: How much does hypnosis cost? Most sessions run $75 to $250 in the US and £50 to £100 in the UK. What sets the price, what I charge, and what to watch for.
 date: 2026-11-26
 updated: 2026-12-10
 topic: hypnosis

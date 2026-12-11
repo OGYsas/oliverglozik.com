@@ -1,3 +1,8 @@
+# One address for the site: www.oliverglozik.com goes to oliverglozik.com.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.oliverglozik\.com$ [NC]
+RewriteRule ^(.*)$ https://oliverglozik.com/$1 [R=301,L]
+
 # Renamed pages (Oct 2026): "hypnotherapy" URLs now live under "hypnosis".
 RedirectMatch 301 ^/hypnotherapy/?$ /hypnosis/
 RedirectMatch 301 ^/hypnotherapy-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/

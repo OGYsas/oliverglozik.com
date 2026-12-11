@@ -2,7 +2,7 @@
 title: How Many Hypnosis Sessions Do I Need? An Honest Answer
 seoTitle: How Many Hypnotherapy Sessions Do I Need? Honest Answer
 primaryKeyword: how many hypnotherapy sessions do I need
-description: How many hypnosis sessions do you need? Sometimes one, often three to eight. Here is what decides it, typical numbers by problem, and why more isn't always better.
+description: How many hypnosis sessions do you need? Sometimes one, often three to eight. What decides it, typical numbers by problem, and why more isn't always better.
 date: 2026-11-19
 updated: 2026-12-10
 topic: hypnosis

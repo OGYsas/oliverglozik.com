@@ -6,15 +6,25 @@ interface Props {
   title: string;
   description: string;
   schema?: object[];
-  /** Optional share image, a site path like '/images/x.webp'. */
+  /** Optional share image, a site path like '/images/x.webp'. Falls back to the default below. */
   image?: string;
 }
 
+// Share image for pages that don't set their own (1200x630).
+const defaultImage = '/images/oliver-glozik-breathwork-hypnosis-og.jpg';
+
 const { title, description, schema = [], image } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).href;
-const ogImage = image ? new URL(image, site.url).href : undefined;
+const ogImage = new URL(image ?? defaultImage, site.url).href;
 
 const orgId = `${site.url}/#organization`;
+const address = {
+  '@type': 'PostalAddress',
+  streetAddress: 'Calle 27 # 80 – 52, Oficina 401',
+  addressLocality: 'Medellín',
+  postalCode: '050025',
+  addressCountry: 'CO',
+};
 const organization = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
@@ -27,13 +37,7 @@ const organization = {
   description: `${site.tagline} with ${site.name}: one-to-one sessions online and in person, and healing retreats near Medellín.`,
   email: site.email,
   telephone: site.company.phone,
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Calle 27 # 80 – 52, Oficina 401',
-    addressLocality: 'Medellín',
-    postalCode: '050025',
-    addressCountry: 'CO',
-  },
+  address,
   founder: { '@type': 'Person', name: site.name, url: `${site.url}/about/` },
   contactPoint: {
     '@type': 'ContactPoint',
@@ -50,7 +54,10 @@ const localBusiness = {
   parentOrganization: { '@id': orgId },
   name: site.name,
   url: site.url,
+  image: `${site.url}/images/oliver-portrait.webp`,
   email: site.email,
+  telephone: site.company.phone,
+  address,
   description: `${site.tagline} with ${site.name}.`,
   areaServed: site.city || 'Online',
   sameAs: [site.instagram, site.youtube],
@@ -72,8 +79,11 @@ const allSchema = [organization, localBusiness, ...schema];
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={site.name} />
-    {ogImage && <meta property="og:image" content={ogImage} />}
-    {ogImage && <meta name="twitter:card" content="summary_large_image" />}
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
     <link rel="preload" href="/fonts/figtree-v9-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/bricolage-grotesque-v9-latin.woff2" as="font" type="font/woff2" crossorigin />
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}

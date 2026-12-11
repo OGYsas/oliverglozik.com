@@ -2,9 +2,9 @@
 title: "How to Hypnotize Yourself: Self-Hypnosis in 7 Steps"
 seoTitle: "How to Hypnotize Yourself: Self-Hypnosis Step by Step"
 primaryKeyword: how to hypnotize yourself
-description: How to hypnotize yourself in 7 steps, from a hypnotist who uses self-hypnosis himself. The induction, how to word suggestions, how to come out, and what the research says.
+description: "How to hypnotize yourself in 7 steps, from a hypnotist who uses it himself: the induction, wording suggestions, coming out, and what the research says."
 date: 2026-11-09
-updated: 2026-12-10
+updated: 2026-12-11
 topic: hypnosis
 ---
 
@@ -176,8 +176,8 @@ The benefits with the most research behind them are less pain, including during 
 - **Confidence** and self-image: who you want to become.
 - **Your inner state:** calm, focus and control of your reactions.
 - **Visualising a goal** or a success you're working towards.
-- **Relaxation** and winding down before [sleep](/hypnosis-for-insomnia/).
-- **Supporting habit change**, alongside work on the cause, for example with [weight loss](/hypnosis-for-weight-loss/) or [anxiety](/hypnosis-for-anxiety/).
+- **Relaxation** and winding down before [sleep](/hypnosis/hypnosis-for-insomnia/).
+- **Supporting habit change**, alongside work on the cause, for example with weight loss or [anxiety](/hypnosis/hypnosis-for-anxiety/).
 - **Checking in with yourself:** finding out what you really resonate with, using [yes-or-no body signals](#asking-your-subconscious-yes-or-no-questions).
 
 <figure class="infographic">

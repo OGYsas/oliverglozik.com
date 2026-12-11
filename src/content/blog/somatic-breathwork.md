@@ -2,7 +2,7 @@
 title: "What Is Somatic Breathwork? Getting Out of Your Head and Back Into Your Body"
 seoTitle: "What Is Somatic Breathwork? Meaning, Styles and Safety"
 primaryKeyword: somatic breathwork
-description: Somatic breathwork is breathwork that puts your attention on what you feel in your body. What it means, the styles you'll find, what the research says and who should go gently.
+description: Somatic breathwork puts your attention on what you feel in your body. What it means, the styles you'll find, what research says and who should go gently.
 date: 2026-12-08
 topic: breathwork
 ---

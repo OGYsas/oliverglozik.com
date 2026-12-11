@@ -18,6 +18,9 @@ const service = topic === 'hypnosis'
   ? { href: '/hypnosis/', label: 'hypnosis sessions' }
   : { href: '/breathwork/', label: 'breathwork sessions' };
 
+// Share image: the post's first infographic or diagram, if it has one.
+const shareImage = post.body?.match(/\/images\/[\w-]+-(?:infographic|diagram)\.webp/)?.[0];
+
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 const articleSchema = {
@@ -30,10 +33,11 @@ const articleSchema = {
   author: { '@type': 'Person', name: site.name, url: site.url },
   publisher: { '@type': 'Person', name: site.name, url: site.url },
   mainEntityOfPage: new URL(`/blog/${post.id}/`, site.url).href,
+  ...(shareImage && { image: new URL(shareImage, site.url).href }),
 };
 ---
 
-<Base title={seoTitle ?? `${title} | ${site.name}`} description={description} schema={[articleSchema]}>
+<Base title={seoTitle ?? `${title} | ${site.name}`} description={description} schema={[articleSchema]} image={shareImage}>
   <section class="section">
     <div class="wrap post-layout">
       <header class="post-head article">
