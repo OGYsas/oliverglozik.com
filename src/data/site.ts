@@ -22,7 +22,7 @@ export const site = {
     { value: '1,000+', label: 'lives transformed' },
     { value: '100+', label: 'retreats hosted' },
     { value: '3,500+', label: 'hours of work with the subconscious mind' },
-    { value: '6.2M+', label: 'views on my breathwork videos' },
+    { value: '7.3M+', label: 'views on my breathwork videos' },
   ],
 };
 
