@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import ReviewList from '../../components/ReviewList.astro';
 import { site } from '../../data/site';
+import { trustpilot } from '../../data/reviews';
 
 // Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
 const book = site.bookingUrl;
@@ -27,28 +28,6 @@ const steps = [
   { title: 'A third session 10 to 14 days later', text: 'We look at what has stuck, and work on whatever is still keeping you up.' },
 ];
 
-const trustpilot = [
-  {
-    name: 'Karolina Schneider',
-    text: 'I was a little nervous beforehand because I had never experienced hypnosis before and wasn’t quite sure what to expect. From the very beginning, I felt comfortable and safe. Oliver takes the time to explain everything patiently and addresses any concerns. He creates a very calm and trusting atmosphere that makes it easy to fully open up to the experience. During the hypnosis, I was able to reconnect with memories I didn’t even realize I was still carrying. This helped me to gain a deeper understanding of old patterns and finally let them go. Afterwards, I felt lighter, clearer, and more at peace with myself. I’m truly grateful for this special experience and can wholeheartedly recommend a session with Oliver!',
-  },
-  {
-    name: 'Tiksha Arya',
-    text: 'Having a hypnosis session with Oliver was an amazing and eye-opening experience for me. For years, I felt that I had accepted some of my life issues and healed from them. But, the session helped me realise that those issues were still buried deep within me and were holding me back from moving forward. i feel so much lighter and more at peace now',
-  },
-  {
-    name: 'Constantin G.',
-    text: 'I had a really nice and intense hypnotherapy session with Oliver. We first talked about the issues I wanted to work on, most of which were connected to my childhood, and chose the three most important ones. During hypnosis, Oliver helped me explore where some of my traumas came from. I can definitely recommend him. He is a very kind, sensitive and professional hypnotherapist. I felt in good hands throughout the session.',
-  },
-  {
-    name: 'S Y',
-    text: 'I attended with no expectation and I didn’t read up on it. It was very challenging but after all the work, I am glad I went and planning to do it again. Oliver did a hypnosis session that I as quite profound. I want to go back!',
-  },
-  {
-    name: 'Trustpilot reviewer',
-    text: 'It’s incredible that you can connect with your unconscious mind in such a seemingly easy way. The therapy is excellent—very well-guided—and it delivers results.',
-  },
-];
 // Jenna's review is about the breathwork recording, but "stuck overthinking" is exactly the
 // night-time loop this page is about. Swap it for a sleep review once one comes in.
 const jenna = {

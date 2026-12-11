@@ -10,7 +10,10 @@ import { problems } from './src/data/problems.ts';
 const hidden = ['help', ...problems.map((p) => p.slug)];
 const hiddenUrls = new Set(hidden.map((s) => `https://oliverglozik.com/${s}/`));
 // Pages that came back under /hypnosis/: their old top-level URL goes to the new page.
-const moved = { 'hypnosis-for-insomnia': '/hypnosis/hypnosis-for-insomnia/' };
+const moved = {
+  'hypnosis-for-insomnia': '/hypnosis/hypnosis-for-insomnia/',
+  'hypnosis-for-anxiety': '/hypnosis/hypnosis-for-anxiety/',
+};
 
 export default defineConfig({
   site: 'https://oliverglozik.com',

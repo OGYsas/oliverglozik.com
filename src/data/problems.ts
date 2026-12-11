@@ -98,6 +98,7 @@ export const problems: Problem[] = [
   },
   {
     slug: 'hypnosis-for-anxiety',
+    href: '/hypnosis/hypnosis-for-anxiety/',
     label: 'Anxiety',
     h1: 'Hypnosis for Anxiety',
     description:

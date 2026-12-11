@@ -1,0 +1,283 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { trustpilot } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Keep the copy different from /hypnosis/hypnosis-for-insomnia/: that page is about the night
+// and undigested feelings, this one is about the alarm in the body during the day.
+const book = site.bookingUrl;
+
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'Always on alert', text: 'Even on a good day, part of you is scanning for what could go wrong.' },
+  { title: 'A body that won’t settle', text: 'A tight chest, shallow breathing, a knot in your stomach that comes from nowhere.' },
+  { title: 'The what-if spiral', text: 'One small thought, and a few seconds later you’re living the worst case.' },
+  { title: 'Holding it together', text: 'At work you function, often very well. Nobody sees what it costs you.' },
+  { title: 'Saying no to life', text: 'You skip the plan, the call or the chance, because avoiding it is easier than the feeling.' },
+  { title: 'No rest, even on holiday', text: 'The messages stop, the view is perfect, and your body still won’t let go.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes about when your anxiety shows up, and whether hypnosis fits you.' },
+  { title: 'Two sessions within 8 days', text: 'We follow the feeling back to where the alarm was set, and let your body learn the danger is over.' },
+  { title: 'A recording for your day', text: 'You listen at home, so feeling safe becomes something your body practises.' },
+  { title: 'A third session 10 to 14 days later', text: 'We test the change against the situations that used to set you off.' },
+];
+
+// Karolina was nervous before her first session, which is exactly where an anxious reader is.
+// Swap in an anxiety review once one comes in.
+const [karolina, tiksha] = trustpilot;
+const reviews = [
+  karolina,
+  {
+    name: 'Jenna Ram',
+    text: 'I regularly do the recorded breath work session and it always helps me when I am stuck overthinking.',
+  },
+  tiksha,
+];
+
+const faqs = [
+  {
+    q: 'Does hypnosis work for anxiety?',
+    a: 'For many people, yes. Anxiety runs below the logical mind, and hypnosis works at that level. It won’t remove every nervous moment, and it shouldn’t: some fear is useful. What changes is the alarm that goes off when there is no real danger.',
+  },
+  {
+    q: 'I’m afraid of losing control. Is hypnosis safe?',
+    a: 'That fear is common with anxiety, and it’s welcome in the session. You stay aware, you hear everything and you can open your eyes at any moment. Nobody can make you do anything in hypnosis.',
+  },
+  {
+    q: 'Can hypnosis help with panic attacks or social anxiety?',
+    a: 'Often, yes. Panic attacks and social anxiety are the same alarm with a different trigger. We find where it started and rehearse the situations you fear, so they feel less threatening in real life. If you have frequent panic attacks, see a doctor first to rule out a physical cause.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `We start with a package of ${session.count} sessions for ${session.price}, online or in person. Anxiety that has been with you for years can take more, and after the third session we decide together whether you need them.`,
+  },
+  {
+    q: 'Is this hypnotherapy for anxiety? Should I stop my medication?',
+    a: 'I call what I do hypnosis. I’m not a doctor or a therapist, so please don’t stop any medication or therapy without your doctor. Hypnosis works well alongside them.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Anxiety', item: `${site.url}/hypnosis/hypnosis-for-anxiety/` },
+  ],
+};
+---
+
+<Base
+  title={`Hypnosis for Anxiety | Switch Off the Alarm in Your Body | ${site.name}`}
+  description="Hypnosis for anxiety with Oliver Glozik. Find where your body’s alarm was first set and let it switch off, online or in person. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-anxiety-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Anxiety</h1>
+          <p class="lead">
+            Hypnosis for anxiety is for you if your body is braced for something to go wrong, even
+            when nothing is. We go to where that alarm was first set, so it can finally switch off.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-anxiety-calm-wave.svg"
+          alt="Hypnosis for anxiety: a tense, jagged line that slowly settles into a calm wave under a soft morning sun"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">Is this how anxiety feels for you?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Anxiety is an old alarm</h2>
+        <p>
+          Anxiety is a protection program. Your subconscious wrote it at a time when you needed it,
+          maybe as a child, maybe in a hard chapter of your life. Back then it kept you safe.
+        </p>
+        <p>
+          Today it still goes off: at an email, a silence, a full room. That’s why talking yourself
+          down rarely works. The alarm runs below the logical mind, so logic can’t reach it.
+        </p>
+      </div>
+      <img
+        class="photo wide"
+        src="/images/hypnosis-for-anxiety-breathwork-session.webp"
+        alt="Oliver Glozik guiding a group through breathwork on a wooden balcony above green mountains"
+        width="960"
+        height="735"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis calms anxiety</h2>
+        <p>
+          In hypnosis your logical mind steps aside, and we follow the feeling back to the moment the
+          alarm was set. Often it’s a memory you’ve forgotten, or one you never linked to your anxiety.
+          We look at it with the eyes you have now, and your body learns the danger is over.
+        </p>
+        <p>
+          We work over {session.count} sessions, {session.price} in total. Each lasts an hour to an
+          hour and a half, and I combine hypnosis with <a href="/breathwork/">breathwork</a>, so the
+          calm lands in your body too.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">How to calm anxiety in the moment</h2>
+      <p>
+        I start every hypnosis session the same way: three slow sighs together. You can use the same
+        breath on your own, wherever you are.
+      </p>
+      <ol>
+        <li>Breathe in through your nose until your lungs feel full.</li>
+        <li>Sip in a little more air on top.</li>
+        <li>Breathe out slowly through your mouth, longer than you breathed in.</li>
+      </ol>
+      <p>
+        One to three of these are enough. It won’t remove the root of your anxiety, but it tells your
+        body it’s safe to slow down. More in my guide to the <a href="/blog/physiological-sigh-breathing-technique/">physiological sigh</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-anxiety.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-anxiety-480.webp 480w, /images/oliver-glozik-hypnosis-for-anxiety-660.webp 660w, /images/oliver-glozik-hypnosis-for-anxiety.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, who offers hypnosis for anxiety online and in person"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">I’m Oliver Glozik</h2>
+        <p>
+          Before this work I held leadership roles at two big German companies and spent seven years
+          as an entrepreneur. I know the pressure my clients carry, because I’ve lived it. Most of
+          them have been functioning well for years, until the body starts saying what the mind
+          won’t.
+        </p>
+        <p>
+          Today I run retreats in the mountains outside Medellín and work one to one, online and in
+          person. <a href="/about/">Read my story</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">These reviews are about my sessions in general, not anxiety specifically.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to let the alarm switch off?</h2>
+        <p>Book a free 20-minute call. There’s no pressure to book anything.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis for anxiety</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Is anxiety keeping you up at night too? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-insomnia/">hypnosis for insomnia</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 60%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

@@ -135,3 +135,37 @@ export const reviews: { name: string; text: string; featured?: boolean }[] = [
     text: "The breathwork and the ice bath were great, I'd never done either before.",
   },
 ];
+
+// Trustpilot reviews of one-to-one hypnosis sessions, used on the hypnosis landing pages.
+export const trustpilot: { name: string; text: string }[] = [
+  {
+    name: 'Karolina Schneider',
+    text: 'I was a little nervous beforehand because I had never experienced hypnosis before and wasn’t quite sure what to expect. From the very beginning, I felt comfortable and safe. Oliver takes the time to explain everything patiently and addresses any concerns. He creates a very calm and trusting atmosphere that makes it easy to fully open up to the experience. During the hypnosis, I was able to reconnect with memories I didn’t even realize I was still carrying. This helped me to gain a deeper understanding of old patterns and finally let them go. Afterwards, I felt lighter, clearer, and more at peace with myself. I’m truly grateful for this special experience and can wholeheartedly recommend a session with Oliver!',
+  },
+  {
+    name: 'Tiksha Arya',
+    text: 'Having a hypnosis session with Oliver was an amazing and eye-opening experience for me. For years, I felt that I had accepted some of my life issues and healed from them. But, the session helped me realise that those issues were still buried deep within me and were holding me back from moving forward. i feel so much lighter and more at peace now',
+  },
+  {
+    name: 'Constantin G.',
+    text: 'I had a really nice and intense hypnotherapy session with Oliver. We first talked about the issues I wanted to work on, most of which were connected to my childhood, and chose the three most important ones. During hypnosis, Oliver helped me explore where some of my traumas came from. I can definitely recommend him. He is a very kind, sensitive and professional hypnotherapist. I felt in good hands throughout the session.',
+  },
+  {
+    name: 'S Y',
+    text: 'I attended with no expectation and I didn’t read up on it. It was very challenging but after all the work, I am glad I went and planning to do it again. Oliver did a hypnosis session that I as quite profound. I want to go back!',
+  },
+  {
+    name: 'Trustpilot reviewer',
+    text: 'It’s incredible that you can connect with your unconscious mind in such a seemingly easy way. The therapy is excellent—very well-guided—and it delivers results.',
+  },
+  {
+    // Mentions procrastination: use it on a hypnosis-for-procrastination page if one is built.
+    name: 'Anja Marte',
+    text: 'I had never experienced hypnosis before and found it fascinating to go so deep. Unexpected memories came up that I hadn’t realised were so meaningful or formative. Oliver guided me through the experience, helping me explore deeper parts of myself. I’m hopeful it will help me overcome my procrastination!',
+  },
+  {
+    // Remote (online) session: good fit for pages about online hypnosis or stress/calm.
+    name: 'Warren Becker',
+    text: 'Oliver handles everything he takes on with great care, our hypnosis session was no exception. Even remotely Oliver was able to guide me through an internal journey, bringing up memories and associations that I had not previously made the connection between, and I left feeling calm and centered. Would definitely recommend!',
+  },
+];

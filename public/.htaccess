@@ -1,9 +1,9 @@
 # Renamed pages (Oct 2026): "hypnotherapy" URLs now live under "hypnosis".
 RedirectMatch 301 ^/hypnotherapy/?$ /hypnosis/
-# hypnosis-for-anxiety is hidden for now (below), so skip the extra hop.
-RedirectMatch 301 ^/hypnotherapy-for-anxiety/?$ /
+RedirectMatch 301 ^/hypnotherapy-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/
 
 # Pages that are not ready yet: send them to the home page (see astro.config.mjs).
-RedirectMatch 301 ^/(help|hypnosis-for-weight-loss|hypnosis-to-quit-smoking|hypnosis-for-anxiety)/?$ /
-# Insomnia is live again under /hypnosis/.
+RedirectMatch 301 ^/(help|hypnosis-for-weight-loss|hypnosis-to-quit-smoking)/?$ /
+# Pages that live under /hypnosis/: their top-level URL goes to the new page.
 RedirectMatch 301 ^/hypnosis-for-insomnia/?$ /hypnosis/hypnosis-for-insomnia/
+RedirectMatch 301 ^/hypnosis-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/
