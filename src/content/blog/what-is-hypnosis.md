@@ -4,6 +4,7 @@ seoTitle: What Is Hypnosis? How It Works and Whether It's Real
 primaryKeyword: what is hypnosis
 description: What is hypnosis? A natural state of focused attention where the critical mind goes quiet. How it works, what the brain research shows and if it's real.
 date: 2026-10-19
+updated: 2026-12-10
 topic: hypnosis
 ---
 

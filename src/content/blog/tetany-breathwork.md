@@ -4,6 +4,7 @@ seoTitle: "Tetany in Breathwork: Why Your Hands Cramp and Tingle"
 primaryKeyword: tetany breathwork
 description: Tingling hands and "lobster claws" during breathwork are called tetany. Why fast breathing causes it, whether it's safe, and what to do when your hands cramp.
 date: 2026-11-24
+updated: 2026-12-10
 topic: breathwork
 ---
 

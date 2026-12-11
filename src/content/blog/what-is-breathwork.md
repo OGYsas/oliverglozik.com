@@ -4,7 +4,7 @@ seoTitle: What Is Breathwork? The Types and How Each One Works
 primaryKeyword: what is breathwork
 description: What is breathwork? Changing how you breathe on purpose to change how you feel. The main types, from 4-7-8 to conscious connected, and who should be careful.
 date: 2026-10-19
-updated: 2026-10-27
+updated: 2026-12-10
 topic: breathwork
 ---
 

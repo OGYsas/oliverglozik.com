@@ -4,6 +4,7 @@ seoTitle: What Is 4-7-8 Breathing? Steps, Benefits and the Research
 primaryKeyword: what is the 4-7-8 breathing technique
 description: The 4-7-8 breathing technique means inhaling for 4, holding for 7 and exhaling for 8. How to do it step by step, what it helps with and what the research shows.
 date: 2026-10-27
+updated: 2026-12-10
 topic: breathwork
 ---
 

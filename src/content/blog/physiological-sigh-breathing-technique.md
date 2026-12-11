@@ -4,6 +4,7 @@ seoTitle: "Physiological Sigh Breathing Technique: Steps and Evidence"
 primaryKeyword: physiological sigh breathing technique
 description: The physiological sigh is two inhales through the nose and one long exhale. How to do it, the diagram, cyclic sighing, and what the 2023 Stanford study really found.
 date: 2026-11-10
+updated: 2026-12-10
 topic: breathwork
 ---
 

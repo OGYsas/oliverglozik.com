@@ -14,9 +14,40 @@ const { title, description, schema = [], image } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = image ? new URL(image, site.url).href : undefined;
 
+const orgId = `${site.url}/#organization`;
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': orgId,
+  name: site.name,
+  legalName: site.company.name,
+  url: `${site.url}/`,
+  logo: `${site.url}/images/oliver-portrait.webp`,
+  image: `${site.url}/images/oliver-portrait.webp`,
+  description: `${site.tagline} with ${site.name}: one-to-one sessions online and in person, and healing retreats near Medellín.`,
+  email: site.email,
+  telephone: site.company.phone,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Calle 27 # 80 – 52, Oficina 401',
+    addressLocality: 'Medellín',
+    postalCode: '050025',
+    addressCountry: 'CO',
+  },
+  founder: { '@type': 'Person', name: site.name, url: `${site.url}/about/` },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    email: site.email,
+    telephone: site.company.phone,
+  },
+  sameAs: [site.instagram, site.youtube],
+};
+
 const localBusiness = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  parentOrganization: { '@id': orgId },
   name: site.name,
   url: site.url,
   email: site.email,
@@ -24,7 +55,7 @@ const localBusiness = {
   areaServed: site.city || 'Online',
   sameAs: [site.instagram, site.youtube],
 };
-const allSchema = [localBusiness, ...schema];
+const allSchema = [organization, localBusiness, ...schema];
 ---
 
 <!doctype html>

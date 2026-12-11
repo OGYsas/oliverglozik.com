@@ -4,6 +4,7 @@ seoTitle: Will I Lose Control During Hypnosis? An Honest Answer
 primaryKeyword: will I lose control during hypnosis
 description: Will you lose control during hypnosis? No. You stay aware, you can stop at any time and you can't be made to act against your will. Here is why it can feel otherwise.
 date: 2026-10-29
+updated: 2026-12-10
 topic: hypnosis
 ---
 

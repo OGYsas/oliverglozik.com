@@ -4,6 +4,7 @@ seoTitle: What Is Box Breathing? How to Do It and What Research Says
 primaryKeyword: what is box breathing
 description: Box breathing means inhaling, holding, exhaling and holding again for a count of four. How to do it, how long, when it helps and what the research really shows.
 date: 2026-11-03
+updated: 2026-12-10
 topic: breathwork
 ---
 

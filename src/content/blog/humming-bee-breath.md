@@ -4,6 +4,7 @@ seoTitle: "Humming Bee Breath (Bhramari): How to Do It and Benefits"
 primaryKeyword: bee breath
 description: Bee breath, or Bhramari pranayama, is a slow exhale with a soft hum. The steps, how long to practise, what the studies show, and who should skip it.
 date: 2026-11-17
+updated: 2026-12-10
 topic: breathwork
 ---
 
