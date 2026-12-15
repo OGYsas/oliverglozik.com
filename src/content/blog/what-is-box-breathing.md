@@ -171,7 +171,7 @@ So don't expect magic. You will read long lists of benefits elsewhere, like lowe
 |---|---|---|---|
 | **Box breathing** | In for 4, hold for 4, out for 4, hold for 4 | Regrounding and concentration | From 3 to 5 minutes, and longer once it is easy |
 | **4-7-8 breathing** | In for 4, hold for 7, out for 8 | Calming down, nerves | 4 rounds, up to 8 after a month |
-| **Slow breathing** | About 6 breaths a minute, for example in for 4, out for 6, no hold | A daily practice for a relaxed nervous system | 5 to 20 minutes |
+| **Slow breathing**, such as [coherent breathing](/blog/coherent-breathing/) | About 6 breaths a minute, for example in for 4, out for 6, no hold | A daily practice for a relaxed nervous system | 5 to 20 minutes |
 
 One benefit of box breathing is that **you can do more of it in one go.** For longer forms like conscious connected breathing, read [what breathwork is and the main types](/blog/what-is-breathwork/).
 

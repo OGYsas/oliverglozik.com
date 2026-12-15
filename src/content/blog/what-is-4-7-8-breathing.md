@@ -182,7 +182,7 @@ So the honest picture is this: **4-7-8 is not a magic ratio.** Its strengths are
 |---|---|---|---|
 | **4-7-8 breathing** | In for 4, hold for 7, out for 8 | Calming down, nerves, winding down at night | 4 rounds, about a minute |
 | **Box breathing** | In for 4, hold for 4, out for 4, hold for 4 | Focus and staying calm under pressure | A few minutes |
-| **Slow breathing** | About 6 breaths a minute, for example in for 4, out for 6, no hold | A daily practice for a relaxed nervous system | 5 to 20 minutes |
+| **Slow breathing**, such as [coherent breathing](/blog/coherent-breathing/) | About 6 breaths a minute, for example in for 4, out for 6, no hold | A daily practice for a relaxed nervous system | 5 to 20 minutes |
 
 If you want something even quicker, with no counting at all, try [the physiological sigh breathing technique](/blog/physiological-sigh-breathing-technique/): two inhales through the nose and one long exhale.
 
