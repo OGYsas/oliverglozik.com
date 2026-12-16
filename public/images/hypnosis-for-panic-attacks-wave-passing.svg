@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis for panic attacks illustration: a single wave rises, breaks and rolls out into calm water, like a panic attack that peaks and passes</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbf2fc"/>
+      <stop offset="0.55" stop-color="#fdeee0"/>
+      <stop offset="1" stop-color="#f9d9cf"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5a9c"/>
+      <stop offset="1" stop-color="#072d59"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="740" height="928" fill="url(#sky)"/>
+  <circle cx="560" cy="300" r="170" fill="url(#glow)"/>
+  <circle cx="560" cy="300" r="58" fill="#f07a7f" opacity="0.85"/>
+
+  <!-- The wave: rises on the left, breaks once, then rolls out flat to the right -->
+  <path d="M0 765
+           C90 760 140 725 180 650
+           C215 580 240 450 300 405
+           C345 372 395 392 400 430
+           C385 418 362 416 350 432
+           C375 530 410 625 470 672
+           C535 720 620 726 740 726
+           L740 928 L0 928Z" fill="url(#wave)"/>
+  <!-- Foam on the lip -->
+  <path d="M268 432 C290 400 330 384 362 392 C384 398 398 412 400 430" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M250 470 C262 448 276 432 292 420" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Calm water layers -->
+  <path d="M0 800 C150 785 300 815 450 798 S650 788 740 800 L740 928 L0 928Z" fill="#0c3f78" opacity="0.45"/>
+  <path d="M0 865 C170 852 330 878 500 862 S680 854 740 865 L740 928 L0 928Z" fill="#072d59"/>
+  <path d="M470 752 L620 752" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <path d="M520 772 L700 772" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.25"/>
+</svg>

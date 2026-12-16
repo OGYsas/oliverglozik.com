@@ -173,6 +173,22 @@ export const problems: Problem[] = [
     ],
     related: ['hypnosis-for-anxiety', 'hypnosis-for-weight-loss'],
   },
+  {
+    slug: 'hypnosis-for-panic-attacks',
+    href: '/hypnosis/hypnosis-for-panic-attacks/',
+    label: 'Panic attacks',
+    h1: 'Hypnosis for Panic Attacks',
+    description:
+      'Hypnosis for panic attacks with Oliver Glozik: process what sits underneath and lose the fear of the next attack, online or in person.',
+    intro:
+      'Hypnosis for panic attacks is for people whose attacks have started to run their life. We process the emotion underneath and install a calm you can return to, so your body stops treating its own heartbeat as danger.',
+    how: [],
+    session: [],
+    sessions: '',
+    breathwork: '',
+    faqs: [],
+    related: ['hypnosis-for-anxiety'],
+  },
 ];
 
 export const bySlug = Object.fromEntries(problems.map((p) => [p.slug, p]));

@@ -1,0 +1,295 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { trustpilot } from '../../data/reviews';
+
+// DRAFT, not approved yet. Lead page: every button goes to the free call.
+// Package details match src/pages/hypnosis.astro.
+// Keep the copy different from /hypnosis/hypnosis-for-anxiety/ (a constant alarm in the body)
+// and the insomnia page (the night). This page is about the wave of one attack and the fear
+// of the next one.
+const book = site.bookingUrl;
+
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'It comes out of nowhere', text: 'In the supermarket, in a meeting, on the sofa. Your heart races and you can’t say why.' },
+  { title: '“Something is wrong with me”', text: 'Chest pain, dizziness, tingling hands. In the moment it feels like a heart attack or going mad.' },
+  { title: 'Waiting for the next one', text: 'The attack lasts minutes. The fear of it coming back stays with you all week.' },
+  { title: 'Always knowing the exit', text: 'You sit near the door, check where the toilets are and keep your phone close.' },
+  { title: 'A shrinking map', text: 'Metros, flights, queues and crowded places slowly drop off your list.' },
+  { title: 'Doctors say you’re fine', text: 'The tests come back clear. That helps for a day, then the doubt returns.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'You tell me when the attacks started and where they hit, and we see if hypnosis is right for you.' },
+  { title: 'Two sessions, 4 to 7 days apart', text: 'We clear what sits underneath and plant the calm. The exact timing of every session depends on you and your case.' },
+  { title: 'Your recording and breathing tools', text: 'A recorded hypnosis takes you back to your calm place whenever you need it, and you learn the breathing techniques I use.' },
+  { title: 'A third session 7 to 14 days later', text: 'We look at what’s still stuck, how much you fear the attacks now, and how intense they have been.' },
+];
+
+// Trustpilot reviews of one-to-one hypnosis sessions (Warren's was online). Swap in a panic review once one comes in.
+const pick = (name: string) => trustpilot.find((r) => r.name === name)!;
+const reviews = [pick('Warren Becker'), pick('Constantin G.'), pick('Trustpilot reviewer')];
+
+const faqs = [
+  {
+    q: 'Does hypnosis work for panic attacks?',
+    a: 'For many people, yes. A panic attack is your body reacting faster than your thinking mind, so reasoning with it rarely helps. Hypnosis reaches the level where the reaction starts. Many people find the attacks get weaker and less frequent, and the fear of the next one fades. How fast depends on how long the attacks have been part of your life.',
+  },
+  {
+    q: 'What if I have a panic attack during the session?',
+    a: 'It’s not likely, but if it happens, it’s a good moment to work with. You’re not alone in it: I guide you through it until it passes. Then, in hypnosis, we change the memories, situations and associations that set it off. You stay aware the whole time and can open your eyes whenever you want.',
+  },
+  {
+    q: 'Is this hypnotherapy for panic disorder?',
+    a: 'What I offer is hypnosis, not medical treatment. Frequent attacks deserve a check-up first, so a doctor can exclude heart, thyroid or other physical causes. Keep any medication or therapy you have, and change it only with your doctor. Hypnosis can sit alongside both.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `Most people begin with ${session.count} sessions, ${session.price} for the package, online or face to face. Once those are done, we look at whether anything is left to work on.`,
+  },
+  {
+    q: 'Can I use self-hypnosis for panic attacks?',
+    a: 'Yes, and you will. The recording you get takes you back to the calm place we build in our sessions, so you have something to fall back on at home. On its own, self-hypnosis calms the body; the sessions are where we find and process what sits underneath the attacks.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Panic Attacks', item: `${site.url}/hypnosis/hypnosis-for-panic-attacks/` },
+  ],
+};
+---
+
+<Base
+  title={`Hypnosis for Panic Attacks | Stop Fearing the Next One | ${site.name}`}
+  description="Hypnosis for panic attacks with Oliver Glozik: process the emotion underneath, build a calm you can return to, and lose the fear of the next attack."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-panic-attacks-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Panic Attacks</h1>
+          <p class="lead">
+            Hypnosis for panic attacks is for you if the attacks have started to run your life, and
+            the fear of the next one is almost worse than the attack itself. We find what set them
+            off, so your body stops treating its own heartbeat as danger.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-panic-attacks-wave-passing.svg"
+          alt="Hypnosis for panic attacks illustration: a single wave rises, breaks and rolls out into calm water, like a panic attack that peaks and passes"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">Do your panic attacks look like this?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">The fear of the fear</h2>
+        <p>
+          A panic attack is a wave. It rises, peaks and passes, usually within minutes. It is
+          terrifying, but it isn’t dangerous.
+        </p>
+        <p>
+          What keeps panic going is what happens after. Your mind decides the racing heart meant
+          something was wrong, so it starts watching your body for the next sign. A skipped beat or
+          a warm room becomes a warning, and the watching itself sets off the next attack.
+        </p>
+        <p>
+          Underneath, there is usually an emotion or an event that was never processed. Small
+          everyday things can touch it, and suddenly you lose your footing.
+        </p>
+      </div>
+      <img
+        class="photo wide"
+        src="/images/hypnosis-for-panic-attacks-rooted-tree-calm-water.svg"
+        alt="Illustration of a tree with deep roots in the earth beside calm water, the inner calm that hypnosis for panic attacks helps you build"
+        width="960"
+        height="540"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis helps with panic attacks</h2>
+        <p>In hypnosis I work on two layers.</p>
+        <h3>1. Pulling out the weeds</h3>
+        <p>
+          When you’re deep in hypnosis, I count to three, and on three the event behind your panic
+          attacks comes up. We process it together. That way the problem is taken out at its root,
+          not just calmed on the surface.
+        </p>
+        <h3>2. Planting calm</h3>
+        <p>
+          Then we install peace and stability. Depending on the element you feel close to, you might
+          sit under a tree and grow roots into the earth, or rest in water and let it flow through
+          you. That calm becomes a place inside you that you can reach at any time.
+        </p>
+        <p>
+          The package is {session.count} sessions for {session.price}, each 60 to 90
+          minutes.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">What to do during a panic attack</h2>
+      <p>Fighting a wave makes it bigger. These steps help you ride it out:</p>
+      <ol>
+        <li>Say it to yourself: “This is a panic attack. It peaks and it passes.”</li>
+        <li>Press your feet into the floor and name five things you can see.</li>
+        <li>Make every breath out longer than the breath in. Count four in, six out.</li>
+        <li>Let the feeling be there. Don’t leave the place if you can stay.</li>
+      </ol>
+      <p>
+        Staying is what teaches your body the place is safe. With my clients I also go through the{" "}
+        <a href="/blog/physiological-sigh-breathing-technique/">physiological sigh</a>,{" "}
+        <a href="/blog/what-is-box-breathing/">box breathing</a>,{" "}
+        <a href="/blog/what-is-4-7-8-breathing/">4-7-8 breathing</a> and the{" "}
+        <a href="/blog/humming-bee-breath/">humming bee breath</a>. Practise them on calm days, and
+        over time you’ll feel which one helps you most.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-panic-attacks.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-panic-attacks-480.webp 480w, /images/oliver-glozik-hypnosis-for-panic-attacks-660.webp 660w, /images/oliver-glozik-hypnosis-for-panic-attacks.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, hypnotist, smiling in a floral shirt in front of tropical leaves"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">I’m Oliver Glozik</h2>
+        <p>
+          For five and a half years I’ve run retreats where people face their biggest fears and
+          doubts. I’ve been beside them in their most intense moments many times, so I know how to
+          guide someone through one.
+        </p>
+        <p>
+          I’m not afraid of emotions. I don’t try to fix them or micromanage them. I’ve sat with my
+          own, and I feel at ease sitting with whatever comes up for you.
+        </p>
+        <p>
+          Sessions happen online or in person in Medellín, where I also host
+          retreats. <a href="/about/">More about me</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">Clients describe their one-to-one hypnosis sessions. None of these reviews is about panic attacks specifically.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to stop waiting for the next one?</h2>
+        <p>Book a free 20-minute call. There’s no pressure to book anything.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis for panic attacks</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Feel on edge most of the day, not only in attacks? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-anxiety/">hypnosis for anxiety</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 60%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

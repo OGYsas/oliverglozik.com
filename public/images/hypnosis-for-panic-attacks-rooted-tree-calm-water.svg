@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="t">
+  <title id="t">Illustration of a tree with deep roots in the earth beside calm water, the inner calm that hypnosis for panic attacks helps you build</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbf2fc"/>
+      <stop offset="1" stop-color="#fdeee0"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a98a"/>
+      <stop offset="1" stop-color="#8d6b52"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5a9c"/>
+      <stop offset="1" stop-color="#072d59"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky and low sun -->
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="680" cy="150" r="130" fill="url(#glow)"/>
+  <circle cx="680" cy="150" r="44" fill="#f07a7f" opacity="0.85"/>
+
+  <!-- Calm water on the right, still lines -->
+  <rect x="0" y="300" width="960" height="240" fill="url(#water)"/>
+  <path d="M560 330 L700 330 M620 352 L820 352 M540 378 L660 378 M700 400 L900 400 M600 428 L760 428" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+  <!-- Sun reflection -->
+  <path d="M655 318 L705 318 M645 336 L715 336 M662 354 L698 354" stroke="#f59a9e" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Earth bank on the left, cut open to show the roots -->
+  <path d="M0 270 C120 262 260 262 380 278 C430 285 470 300 500 320 L520 540 L0 540Z" fill="url(#earth)"/>
+  <path d="M0 270 C120 262 260 262 380 278 C430 285 470 300 500 320" fill="none" stroke="#7aa36b" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Roots spreading deep and wide -->
+  <g fill="none" stroke="#5c4433" stroke-linecap="round">
+    <path d="M250 272 C248 330 240 380 228 450 C222 485 216 510 214 530" stroke-width="9"/>
+    <path d="M250 272 C220 310 170 330 120 360 C90 378 60 395 30 420" stroke-width="7"/>
+    <path d="M250 272 C285 312 330 330 380 360 C410 378 440 400 470 430" stroke-width="7"/>
+    <path d="M244 330 C210 360 190 400 150 440 C130 460 110 480 90 505" stroke-width="5"/>
+    <path d="M252 320 C285 360 300 400 330 440 C345 462 360 485 372 512" stroke-width="5"/>
+    <path d="M120 360 C110 390 95 410 70 430" stroke-width="3"/>
+    <path d="M380 360 C395 390 410 410 430 440" stroke-width="3"/>
+    <path d="M232 420 C200 440 180 470 170 500" stroke-width="3"/>
+    <path d="M236 400 C262 430 280 460 290 495" stroke-width="3"/>
+  </g>
+
+  <!-- Trunk -->
+  <path d="M236 274 C240 230 238 195 232 160 L260 160 C256 195 258 220 266 274Z" fill="#6b4f3b"/>
+  <path d="M244 200 C215 180 190 168 165 165" fill="none" stroke="#6b4f3b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M254 190 C285 168 310 158 338 156" fill="none" stroke="#6b4f3b" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Canopy -->
+  <g>
+    <circle cx="250" cy="140" r="78" fill="#3f7a5a"/>
+    <circle cx="180" cy="165" r="58" fill="#4f8c66"/>
+    <circle cx="325" cy="163" r="60" fill="#4f8c66"/>
+    <circle cx="215" cy="105" r="50" fill="#5d9a72"/>
+    <circle cx="295" cy="103" r="48" fill="#5d9a72"/>
+    <circle cx="250" cy="80" r="38" fill="#6aa77e"/>
+  </g>
+</svg>
