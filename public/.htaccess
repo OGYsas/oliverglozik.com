@@ -12,3 +12,4 @@ RedirectMatch 301 ^/(help|hypnosis-for-weight-loss|hypnosis-to-quit-smoking)/?$ 
 # Pages that live under /hypnosis/: their top-level URL goes to the new page.
 RedirectMatch 301 ^/hypnosis-for-insomnia/?$ /hypnosis/hypnosis-for-insomnia/
 RedirectMatch 301 ^/hypnosis-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/
+RedirectMatch 301 ^/(hypnosis|hypnotherapy)-for-public-speaking/?$ /hypnosis/hypnosis-for-public-speaking/

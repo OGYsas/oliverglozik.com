@@ -1,0 +1,275 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { reviews as googleReviews } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Own angle, so it doesn't repeat the other /hypnosis/ pages: insomnia = the night and undigested
+// feelings, anxiety = an old alarm in the body, public speaking = the fear of being seen and judged.
+// Covers "hypnosis for fear of public speaking" too: both keywords share the same Google results.
+const book = site.bookingUrl;
+
+const stats = site.stats;
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'Your mind goes blank', text: 'You knew every line at home. Then all eyes turn to you and the words are gone.' },
+  { title: 'A voice that shakes', text: 'Your throat tightens, your hands tremble, and you’re sure everyone can see it.' },
+  { title: 'Dread for days', text: 'The talk is next Thursday, and it has been sitting in your stomach since Monday.' },
+  { title: 'Over-preparing', text: 'You write out every word and rehearse it twenty times, hoping that will make you safe.' },
+  { title: 'Staying quiet', text: 'You have the idea in the meeting, and you let someone else say it.' },
+  { title: 'Saying no to the stage', text: 'The promotion, the wedding toast, the interview: you avoid what would mean standing up.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes about what you have to speak at, and when.' },
+  { title: 'Two sessions within 4 to 7 days', text: 'We find the moment you first learned that being seen is dangerous, and then rehearse your talk calm.' },
+  { title: 'A recording for the days before', text: 'You listen to it in the run-up, so the stage starts to feel familiar.' },
+  { title: 'A third session 7 to 14 days later', text: 'Ideally after a real talk, so we can work with what happened.' },
+];
+
+// None of these are about speaking yet; they are Google reviews the insomnia and anxiety
+// pages don't show. Swap one in when a public speaking review comes in.
+const pick = ['Elizabeth Tracy', 'James Rafferty', 'Neel Kant'];
+const reviews = pick.map((n) => googleReviews.find((r) => r.name === n)).filter((r) => r !== undefined);
+
+const faqs = [
+  {
+    q: 'Does hypnosis work for fear of public speaking?',
+    a: 'For most people, yes. The fear isn’t about your skills, it’s an old memory of being judged that your body still reacts to. Hypnosis reaches that memory directly. A few nerves will stay, and that’s good: they keep you sharp.',
+  },
+  {
+    q: 'My talk is next week. Is that too late?',
+    a: 'Not if we start now. Two sessions within a few days and your recording are often enough to feel a clear difference. If you can, book a few weeks ahead, so you can test the change before the big day.',
+  },
+  {
+    q: 'Does it help with presentations at work, interviews and wedding speeches?',
+    a: 'Yes. A board meeting, a job interview, a toast, a video for social media: it’s the same fear of being watched. We rehearse your exact situation under hypnosis.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `We start with a package of ${session.count} sessions for ${session.price}, online or in person. Each lasts an hour to an hour and a half.`,
+  },
+  {
+    q: 'Is this hypnotherapy for public speaking?',
+    a: 'People search for it that way. I call what I do hypnosis. I’m not a therapist, and if your fear is part of a wider social anxiety, a doctor or therapist can work alongside us.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Public Speaking', item: `${site.url}/hypnosis/hypnosis-for-public-speaking/` },
+  ],
+};
+---
+
+<Base
+  title="Hypnosis for Public Speaking | Lose the Fear of Being Seen"
+  description="Hypnosis for public speaking with Oliver Glozik. Clear the old fear of being judged and speak calmly at work, on stage or at a wedding. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-public-speaking-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Public Speaking</h1>
+          <p class="lead">
+            Hypnosis for public speaking is for you if you speak easily with friends, but freeze when a
+            room is watching. We clear the old fear of being seen, so you can stand up and sound like
+            yourself.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-public-speaking-stage.svg"
+          alt="Hypnosis for public speaking: a microphone on a calm, softly lit stage, with the audience seen from behind"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What happens when you have to speak?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Where the fear of public speaking comes from</h2>
+        <p>
+          Nobody is born afraid of an audience. Somewhere you learned that being looked at isn’t safe:
+          a class that laughed, a parent who corrected every word, the one time you froze. Your
+          subconscious stored it as a rule: stay small, don’t stand out.
+        </p>
+        <p>
+          Years later, a meeting room full of colleagues triggers the same rule. That’s why tips about
+          eye contact and slides don’t reach it. The fear isn’t about the talk. It’s about that moment.
+        </p>
+      </div>
+      <img
+        class="photo wide"
+        src="/images/hypnosis-for-public-speaking-retreat-maloka.webp"
+        alt="An empty circle of chairs in the round maloka at Oliver Glozik’s retreat centre, ready for a group"
+        width="960"
+        height="640"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis helps you speak with confidence</h2>
+        <p>
+          In hypnosis we go back to the moment that wrote the rule. You see it with the eyes you have
+          now, and the rule loses its power. Then, still in hypnosis, you walk through your talk: the
+          room, the faces, the first sentence. Your body practises being calm there before you arrive.
+        </p>
+        <p>
+          We work over {session.count} sessions, {session.price} in total, online or in person.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">Before you walk on</h2>
+      <p>
+        In our sessions we link a calm, confident state to a small gesture, so you can call it up on
+        the day. Here is the short version for the minutes before you speak:
+      </p>
+      <ol>
+        <li>Plant both feet and feel the floor carrying your weight.</li>
+        <li>Press your thumb and middle finger together and remember a time you felt sure of yourself.</li>
+        <li>Find one friendly face in the room and say your first sentence to that person.</li>
+      </ol>
+      <p>
+        It won’t erase a fear that is years old, but it gives your body something steady to hold on to.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-public-speaking.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-public-speaking-480.webp 480w, /images/oliver-glozik-hypnosis-for-public-speaking.webp 584w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, who offers hypnosis for public speaking, talking to a group during a ceremony at his retreat in Colombia"
+        width="584"
+        height="764"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">I’m Oliver Glozik</h2>
+        <p>
+          Before this work I was a manager at two of Germany’s biggest companies, where the next presentation
+          to the board was never far away. I know what it’s like when your career depends on how you
+          come across in a room.
+        </p>
+        <p>
+          Today I lead retreats and ceremonies for groups, and my breathwork videos have been watched
+          over 7 million times. <a href="/about/">Read my story</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">These reviews are about my work in general, not public speaking specifically.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready for your next talk?</h2>
+        <p>Book a free 20-minute call. Tell me what’s coming up, and we’ll see if hypnosis fits.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis for public speaking</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Does the nervousness follow you outside the meeting room too? Read about
+        <a href="/hypnosis/hypnosis-for-anxiety/">hypnosis for anxiety</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 55%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

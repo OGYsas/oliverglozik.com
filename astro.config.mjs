@@ -13,6 +13,7 @@ const hiddenUrls = new Set(hidden.map((s) => `https://oliverglozik.com/${s}/`));
 const moved = {
   'hypnosis-for-insomnia': '/hypnosis/hypnosis-for-insomnia/',
   'hypnosis-for-anxiety': '/hypnosis/hypnosis-for-anxiety/',
+  'hypnosis-for-public-speaking': '/hypnosis/hypnosis-for-public-speaking/',
 };
 
 export default defineConfig({

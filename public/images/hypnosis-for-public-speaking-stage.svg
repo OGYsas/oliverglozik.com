@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis for public speaking: a microphone on a calm, softly lit stage, with the audience seen from behind</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdeee0"/>
+      <stop offset="0.55" stop-color="#dbf2fc"/>
+      <stop offset="1" stop-color="#b5d6e8"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="740" height="928" fill="url(#bg)"/>
+  <!-- Curtains -->
+  <path d="M0 0 H150 C130 200 160 420 120 640 H0Z" fill="#0c3f78" opacity="0.3"/>
+  <path d="M740 0 H590 C610 200 580 420 620 640 H740Z" fill="#0c3f78" opacity="0.3"/>
+  <!-- Soft spotlight from above -->
+  <path d="M330 0 H410 L560 640 H180Z" fill="url(#beam)"/>
+  <!-- Stage floor -->
+  <path d="M0 600 H740 V700 H0Z" fill="#0c3f78" opacity="0.14"/>
+  <rect x="0" y="600" width="740" height="4" fill="#072d59" opacity="0.25"/>
+  <ellipse cx="370" cy="640" rx="210" ry="38" fill="url(#pool)"/>
+  <ellipse cx="370" cy="640" rx="120" ry="18" fill="#f07a7f" opacity="0.35"/>
+  <!-- Microphone stand -->
+  <g fill="none" stroke="#072d59" stroke-linecap="round">
+    <path d="M370 636 V330" stroke-width="7"/>
+    <path d="M370 636 L320 650 M370 636 L420 650 M370 636 L370 654" stroke-width="7"/>
+    <path d="M370 340 L402 300" stroke-width="6"/>
+  </g>
+  <rect x="384" y="236" width="30" height="62" rx="15" transform="rotate(38 399 267)" fill="#f07a7f"/>
+  <rect x="384" y="236" width="30" height="62" rx="15" transform="rotate(38 399 267)" fill="none" stroke="#072d59" stroke-width="3"/>
+  <!-- Audience from behind -->
+  <g fill="#5a7fa6"><circle cx="-14" cy="781" r="16"/><path d="M-44 940 L-44 816 Q-44 801 -14 801 Q16 801 16 816 L16 940Z"/></g><g fill="#5a7fa6"><circle cx="53" cy="780" r="16"/><path d="M23 940 L23 815 Q23 800 53 800 Q83 800 83 815 L83 940Z"/></g><g fill="#5a7fa6"><circle cx="119" cy="784" r="16"/><path d="M89 940 L89 818 Q89 803 119 803 Q149 803 149 818 L149 940Z"/></g><g fill="#5a7fa6"><circle cx="178" cy="786" r="16"/><path d="M148 940 L148 820 Q148 805 178 805 Q208 805 208 820 L208 940Z"/></g><g fill="#5a7fa6"><circle cx="238" cy="785" r="16"/><path d="M208 940 L208 819 Q208 804 238 804 Q268 804 268 819 L268 940Z"/></g><g fill="#5a7fa6"><circle cx="298" cy="781" r="16"/><path d="M268 940 L268 815 Q268 800 298 800 Q328 800 328 815 L328 940Z"/></g><g fill="#5a7fa6"><circle cx="362" cy="789" r="16"/><path d="M332 940 L332 824 Q332 809 362 809 Q392 809 392 824 L392 940Z"/></g><g fill="#5a7fa6"><circle cx="422" cy="782" r="16"/><path d="M392 940 L392 817 Q392 802 422 802 Q452 802 452 817 L452 940Z"/></g><g fill="#5a7fa6"><circle cx="489" cy="791" r="16"/><path d="M459 940 L459 825 Q459 810 489 810 Q519 810 519 825 L519 940Z"/></g><g fill="#5a7fa6"><circle cx="555" cy="784" r="16"/><path d="M525 940 L525 819 Q525 804 555 804 Q585 804 585 819 L585 940Z"/></g><g fill="#5a7fa6"><circle cx="625" cy="780" r="16"/><path d="M595 940 L595 815 Q595 800 625 800 Q655 800 655 815 L655 940Z"/></g><g fill="#5a7fa6"><circle cx="695" cy="783" r="16"/><path d="M665 940 L665 817 Q665 802 695 802 Q725 802 725 817 L725 940Z"/></g><g fill="#5a7fa6"><circle cx="755" cy="781" r="16"/><path d="M725 940 L725 815 Q725 800 755 800 Q785 800 785 815 L785 940Z"/></g><g fill="#2d5585"><circle cx="-4" cy="825" r="20"/><path d="M-40 940 L-40 866 Q-40 848 -4 848 Q32 848 32 866 L32 940Z"/></g><g fill="#2d5585"><circle cx="75" cy="830" r="20"/><path d="M39 940 L39 872 Q39 854 75 854 Q111 854 111 872 L111 940Z"/></g><g fill="#2d5585"><circle cx="151" cy="829" r="20"/><path d="M115 940 L115 871 Q115 853 151 853 Q187 853 187 871 L187 940Z"/></g><g fill="#2d5585"><circle cx="223" cy="823" r="20"/><path d="M187 940 L187 865 Q187 847 223 847 Q259 847 259 865 L259 940Z"/></g><g fill="#2d5585"><circle cx="297" cy="831" r="20"/><path d="M261 940 L261 872 Q261 854 297 854 Q333 854 333 872 L333 940Z"/></g><g fill="#2d5585"><circle cx="374" cy="826" r="20"/><path d="M338 940 L338 868 Q338 850 374 850 Q410 850 410 868 L410 940Z"/></g><g fill="#2d5585"><circle cx="453" cy="828" r="20"/><path d="M417 940 L417 869 Q417 851 453 851 Q489 851 489 869 L489 940Z"/></g><g fill="#2d5585"><circle cx="528" cy="832" r="20"/><path d="M492 940 L492 874 Q492 856 528 856 Q564 856 564 874 L564 940Z"/></g><g fill="#2d5585"><circle cx="608" cy="826" r="20"/><path d="M572 940 L572 867 Q572 849 608 849 Q644 849 644 867 L644 940Z"/></g><g fill="#2d5585"><circle cx="686" cy="829" r="20"/><path d="M650 940 L650 870 Q650 852 686 852 Q722 852 722 870 L722 940Z"/></g><g fill="#2d5585"><circle cx="769" cy="831" r="20"/><path d="M733 940 L733 873 Q733 855 769 855 Q805 855 805 873 L805 940Z"/></g><g fill="#072d59"><circle cx="-0" cy="875" r="24"/><path d="M-44 940 L-44 925 Q-44 903 -0 903 Q44 903 44 925 L44 940Z"/></g><g fill="#072d59"><circle cx="93" cy="882" r="24"/><path d="M49 940 L49 933 Q49 911 93 911 Q137 911 137 933 L137 940Z"/></g><g fill="#072d59"><circle cx="183" cy="879" r="24"/><path d="M139 940 L139 930 Q139 908 183 908 Q227 908 227 930 L227 940Z"/></g><g fill="#072d59"><circle cx="272" cy="881" r="24"/><path d="M228 940 L228 932 Q228 910 272 910 Q316 910 316 932 L316 940Z"/></g><g fill="#072d59"><circle cx="370" cy="880" r="24"/><path d="M326 940 L326 931 Q326 909 370 909 Q414 909 414 931 L414 940Z"/></g><g fill="#072d59"><circle cx="469" cy="877" r="24"/><path d="M425 940 L425 928 Q425 906 469 906 Q513 906 513 928 L513 940Z"/></g><g fill="#072d59"><circle cx="565" cy="881" r="24"/><path d="M521 940 L521 931 Q521 909 565 909 Q609 909 609 931 L609 940Z"/></g><g fill="#072d59"><circle cx="661" cy="879" r="24"/><path d="M617 940 L617 929 Q617 907 661 907 Q705 907 705 929 L705 940Z"/></g><g fill="#072d59"><circle cx="759" cy="885" r="24"/><path d="M715 940 L715 935 Q715 913 759 913 Q803 913 803 935 L803 940Z"/></g>
+</svg>

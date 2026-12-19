@@ -189,6 +189,22 @@ export const problems: Problem[] = [
     faqs: [],
     related: ['hypnosis-for-anxiety'],
   },
+  {
+    slug: 'hypnosis-for-public-speaking',
+    href: '/hypnosis/hypnosis-for-public-speaking/',
+    label: 'Public speaking',
+    h1: 'Hypnosis for Public Speaking',
+    description:
+      'Hypnosis for public speaking with Oliver Glozik: clear the old fear of being judged and speak calmly, online or in person.',
+    intro:
+      'Hypnosis for public speaking is for people who talk easily with friends but freeze when a room is watching. We clear the old fear of being seen, so you can stand up and sound like yourself.',
+    how: [],
+    session: [],
+    sessions: '',
+    breathwork: '',
+    faqs: [],
+    related: ['hypnosis-for-anxiety'],
+  },
 ];
 
 export const bySlug = Object.fromEntries(problems.map((p) => [p.slug, p]));
