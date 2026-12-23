@@ -1,0 +1,289 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { reviews as allReviews } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Keep the copy different from the insomnia (the night) and anxiety (the alarm in the body) pages:
+// this one is about the inner critic, where it was learned (parents, past failures, rejected parts
+// of yourself) and the clarity real confidence needs.
+const book = site.bookingUrl;
+
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'Replaying every conversation', text: 'Hours later you’re still going over what you said, and what they must think of you now.' },
+  { title: 'Yes when you mean no', text: 'You agree, help, stay late, because disappointing someone feels worse than ignoring yourself.' },
+  { title: 'Waiting until you’re ready', text: 'The job, the business, the person you like. You’ll go for it once you feel good enough. That day keeps moving.' },
+  { title: 'A fraud when it goes well', text: 'Praise doesn’t land. Success feels like luck, and you wait for someone to find you out.' },
+  { title: 'Smaller around some people', text: 'With friends you’re fine. With your father, your boss or a certain type of person, you shrink.' },
+  { title: 'Everyone else seems sure', text: 'You scroll, you compare, and you come out of it feeling behind in life.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes about where your confidence drops and what you’d do if it didn’t.' },
+  { title: 'Two sessions within 4 to 7 days', text: 'We trace “not good enough” to where you first learned it, and you answer it as the adult you are today.' },
+  { title: 'A recording for the evening', text: 'You listen before sleep, so the new belief settles in while your mind is open.' },
+  { title: 'A third session 7 to 14 days later', text: 'We get clear on what you want next, and you notice where you no longer shrink.' },
+];
+
+// General reviews that speak to self-worth and finding yourself. Swap in a confidence review once one comes in.
+const pick = (name: string) => allReviews.find((r) => r.name === name)!;
+const reviews = [pick('James Rafferty'), pick('Graydon Ursel'), pick('Jasem Ashkanani')];
+
+const faqs = [
+  {
+    q: 'Does hypnosis work for confidence?',
+    a: 'For many people, yes. Low confidence rarely comes from missing information. It comes from beliefs about yourself that were learned early and repeated for years. Hypnosis reaches those beliefs directly, which is why it often works where pep talks and affirmations didn’t.',
+  },
+  {
+    q: 'I’ve lacked confidence my whole life. Can that still change?',
+    a: 'Yes. A belief you’ve carried for decades still had a beginning, and that’s where we work. The longer it has run, the more it feels like your personality, but it was learned, so it can be unlearned.',
+  },
+  {
+    q: 'Will I become someone I’m not?',
+    a: 'No. The goal isn’t a louder version of you or a mask. Real confidence includes your weaknesses: you know them, you accept them, and they stop running your choices. Nobody can be made to act against their will in hypnosis.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `We start with a package of ${session.count} sessions for ${session.price}, online or in person. After the third session we decide together whether you need more.`,
+  },
+  {
+    q: 'Is this hypnotherapy for confidence? Is it the same as therapy?',
+    a: 'What I offer is hypnosis, not psychotherapy, and I’m not a doctor. If you are in therapy, hypnosis works well alongside it. If low mood or depression is part of the picture, please speak to your doctor too.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Confidence', item: `${site.url}/hypnosis/hypnosis-for-confidence/` },
+  ],
+};
+---
+
+<Base
+  title="Hypnosis for Confidence: Quiet Your Inner Critic for Good"
+  description="Hypnosis for confidence with Oliver Glozik. Find where “not good enough” was learned and let it go, online or in person. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-confidence-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Confidence</h1>
+          <p class="lead">
+            Hypnosis for confidence is for you if a voice inside says you’re not good enough, however
+            much you achieve. We find where that voice began and let it go, so you can stand
+            on your own ground.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-confidence-standing-tall.svg"
+          alt="Hypnosis for confidence: a person standing tall on a hilltop with arms raised to a rising sun, at the end of a winding path"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">Does this sound like you?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">The critic in your head isn’t yours</h2>
+      <p>
+        Nobody is born doubting themselves. The voice that says “not good enough” was learned, and
+        in my sessions it usually comes from one of three places.
+      </p>
+      <p>
+        <b>Your parents.</b> A father who was never satisfied, a mother who worried about everything,
+        love that had to be earned. As a child you took their voice in, and you still speak to
+        yourself the way they spoke to you.
+      </p>
+      <p>
+        <b>A failure you never digested.</b> A business that went under, a relationship that ended,
+        a moment you froze. Your mind turned one event into a verdict: this is who I am.
+      </p>
+      <p>
+        <b>The parts you reject.</b> Many people spend their energy hiding a weakness: too sensitive,
+        too slow, too much. Confidence doesn’t come from getting rid of it. It comes from accepting
+        it, so it no longer decides for you.
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis builds confidence</h2>
+        <p>
+          Under hypnosis the thinking, arguing part of you quiets down, and we can visit the moment
+          the belief was formed. You meet it with everything you know today. The child who decided “I’m not enough” finally gets a
+          different answer, and the old verdict loses its weight.
+        </p>
+        <p>
+          Then we build what comes next. Confidence needs a direction: once you’re clear on what you
+          want, it stops being an act and becomes how you move. The package is {`${session.count} sessions for ${session.price}`}, and each one takes around ninety minutes.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <img
+        class="photo wide"
+        src="/images/hypnosis-for-confidence-evening-self-hypnosis.webp"
+        alt="A calm room at dusk with a mattress, headphones and a warm lamp, set up for evening self-hypnosis for confidence"
+        width="800"
+        height="450"
+        loading="lazy"
+      />
+      <div class="article">
+        <div class="eyebrow">Bonus with your sessions</div>
+        <h2 style="margin-top:0">A 3-minute <span style="white-space:nowrap">self-hypnosis</span> for confidence</h2>
+        <p>
+          The real work happens in our three sessions. On top of that, I teach you this short practice
+          for the evenings in between, when your mind is most open, just before sleep.
+        </p>
+        <ol>
+          <li>Lie down and take three slow breaths, each out-breath longer than the in-breath.</li>
+          <li>Count down from 10 to 1 and let your body get heavier with every number.</li>
+          <li>Say one sentence in the present tense, in your own words: “I trust myself, exactly as I am today.”</li>
+          <li>Repeat it slowly until you drift off.</li>
+        </ol>
+        <p>
+          The full method is in my guide on <a href="/blog/how-to-hypnotize-yourself/">how to hypnotize
+          yourself</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-confidence.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-confidence-480.webp 480w, /images/oliver-glozik-hypnosis-for-confidence-660.webp 660w, /images/oliver-glozik-hypnosis-for-confidence.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, who offers hypnosis for confidence online and in person"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">I’m Oliver Glozik</h2>
+        <p>
+          Before this work I led teams inside large German corporations, then ran my own businesses
+          for seven years. I met a lot of people there who looked confident and didn’t feel it. Many of
+          my clients today are the same: successful on paper, and still waiting to feel good enough.
+        </p>
+        <p>
+          Today I see clients privately, on video or face to face, and host retreats near Medellín,
+          Colombia. <a href="/about/">Read my story</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">These reviews are about my work in general, not confidence specifically.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to stop waiting until you feel good enough?</h2>
+        <p>Book a free 20-minute call. There’s no pressure to book anything.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis for confidence</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Is it mostly the stage, the meeting or the interview that shakes you? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-public-speaking/">hypnosis for public speaking</a>. Does
+        self-doubt come with a tight chest and racing thoughts? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-anxiety/">hypnosis for anxiety</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 62%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

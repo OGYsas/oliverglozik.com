@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis for confidence: a person standing tall on a hilltop with arms raised to a rising sun, at the end of a winding path</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbf2fc"/>
+      <stop offset="0.55" stop-color="#fdeee0"/>
+      <stop offset="1" stop-color="#fbd9cf"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="740" height="928" fill="url(#sky)"/>
+  <!-- Rising sun -->
+  <circle cx="420" cy="520" r="260" fill="url(#glow)"/>
+  <circle cx="420" cy="520" r="96" fill="#f07a7f" opacity="0.92"/>
+  <!-- Light rays -->
+  <g stroke="#f07a7f" stroke-width="3" stroke-linecap="round" opacity="0.35">
+    <line x1="420" y1="370" x2="420" y2="300"/>
+    <line x1="314" y1="414" x2="265" y2="365"/>
+    <line x1="526" y1="414" x2="575" y2="365"/>
+    <line x1="270" y1="520" x2="200" y2="520"/>
+    <line x1="570" y1="520" x2="640" y2="520"/>
+  </g>
+  <!-- Far hills -->
+  <path d="M0 600 C120 560 220 580 320 590 S540 560 740 585 L740 928 L0 928Z" fill="#b5d6e8"/>
+  <path d="M0 660 C140 620 260 650 380 640 S600 610 740 640 L740 928 L0 928Z" fill="#3f7fb5" opacity="0.55"/>
+  <!-- The climb: a winding path up the near hill -->
+  <path d="M0 928 L0 760 C110 730 190 690 250 672 C300 658 330 652 360 650 C430 652 520 690 740 760 L740 928Z" fill="#0c3f78"/>
+  <path d="M120 928 C170 880 140 840 210 800 S330 760 300 720 S340 670 352 654" fill="none" stroke="#fdeee0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16" opacity="0.7"/>
+  <!-- The figure, standing tall on the crest -->
+  <g fill="#072d59">
+    <circle cx="356" cy="566" r="13"/>
+    <path d="M343 584 Q356 578 369 584 L373 622 L366 622 L364 651 L358 651 L356 626 L354 651 L348 651 L346 622 L339 622Z"/>
+    <path d="M343 586 L328 560 L332 557 L348 590Z"/>
+    <path d="M369 586 L384 560 L380 557 L364 590Z"/>
+  </g>
+  <!-- Ground -->
+  <path d="M0 860 C170 845 330 875 500 858 S680 848 740 860 L740 928 L0 928Z" fill="#072d59"/>
+</svg>

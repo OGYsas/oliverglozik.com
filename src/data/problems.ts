@@ -205,6 +205,22 @@ export const problems: Problem[] = [
     faqs: [],
     related: ['hypnosis-for-anxiety'],
   },
+  {
+    slug: 'hypnosis-for-confidence',
+    href: '/hypnosis/hypnosis-for-confidence/',
+    label: 'Confidence',
+    h1: 'Hypnosis for Confidence',
+    description:
+      'Hypnosis for confidence with Oliver Glozik: let go of the voice that says “not good enough”, online or in person.',
+    intro:
+      'Hypnosis for confidence is for people who hear a voice inside saying they are not good enough, however much they achieve. We find where that belief was learned and let it go, so you can stand on your own ground.',
+    how: [],
+    session: [],
+    sessions: '',
+    breathwork: '',
+    faqs: [],
+    related: ['hypnosis-for-public-speaking', 'hypnosis-for-anxiety'],
+  },
 ];
 
 export const bySlug = Object.fromEntries(problems.map((p) => [p.slug, p]));

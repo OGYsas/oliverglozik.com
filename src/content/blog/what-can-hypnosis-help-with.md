@@ -4,6 +4,7 @@ seoTitle: What Can Hypnosis Help With? What It Can and Can't Solve
 primaryKeyword: what can hypnosis help with
 description: What can hypnosis help with? Habits, fears, addiction, self-worth, pain and more. What the research says, what it can't do, and how to know if it fits you.
 date: 2026-12-16
+updated: 2026-12-23
 topic: hypnosis
 ---
 
@@ -81,7 +82,7 @@ That unresolved relationship can fuel an addiction. It can show up as low self-w
 - **Relationships**, especially when the same pattern keeps repeating.
 - **Money**, when paying the rent is a struggle.
 
-I also have pages on [hypnosis for anxiety](/hypnosis/hypnosis-for-anxiety/), [hypnosis for insomnia](/hypnosis/hypnosis-for-insomnia/) and [hypnosis for panic attacks](/hypnosis/hypnosis-for-panic-attacks/), where I go into how a session works for each of those.
+I also have pages on [hypnosis for anxiety](/hypnosis/hypnosis-for-anxiety/), [hypnosis for insomnia](/hypnosis/hypnosis-for-insomnia/), [hypnosis for panic attacks](/hypnosis/hypnosis-for-panic-attacks/), [hypnosis for public speaking](/hypnosis/hypnosis-for-public-speaking/) and [hypnosis for confidence](/hypnosis/hypnosis-for-confidence/), where I go into how a session works for each of those.
 
 ## What is hypnosis used for? What the research shows
 
