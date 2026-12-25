@@ -4,7 +4,7 @@ seoTitle: What Is Box Breathing? How to Do It and What Research Says
 primaryKeyword: what is box breathing
 description: Box breathing means inhaling, holding, exhaling and holding again for a count of four. How to do it, how long, when it helps and what the research really shows.
 date: 2026-11-03
-updated: 2026-12-10
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -153,7 +153,7 @@ In a student project with 32 participants and no control group, anxiety scores f
 - **The overall picture.** A 2026 systematic review of randomised trials found short-term benefits for perceived stress, anxiety and mood, but not uniformly, and inconsistent effects on wider measures of the nervous system. The studies are few and varied, with little long-term follow-up ([Dujawara et al., 2026](https://doi.org/10.1007/s10484-026-09812-7)).
 - **Five minutes a day for a month.** In a remote trial, the box breathing group's anxiety score fell by about 3.8 points after each session on a scale from 20 to 80, nearly the same as a mindfulness group. **[Cyclic sighing](/blog/physiological-sigh-breathing-technique/), not box breathing, was the exercise that clearly beat mindfulness for mood.** Only around 20 people did box breathing ([Balban et al., 2023](https://doi.org/10.1016/j.xcrm.2022.100895)).
 - **Compared with other techniques.** In one session with 84 students, breathing at six breaths a minute raised heart rate variability, a marker of a relaxed nervous system, **more than box breathing or 4-7-8**. No technique meaningfully changed mood or blood pressure in that sitting ([Marchant et al., 2025](https://doi.org/10.1007/s10484-025-09688-z)).
-- **After hard exercise.** In a trial with 62 cadets, box breathing and cyclic sighing after a maximal fitness test both helped a marker of the *rest and repair* nervous system recover better than normal breathing ([Jones et al., 2026](https://doi.org/10.1249/MSS.0000000000003972)).
+- **After hard exercise.** In a trial with 62 cadets, box breathing and cyclic sighing after a maximal fitness test both helped a marker of the *rest and repair* nervous system recover better than normal breathing ([Jones et al., 2026](https://doi.org/10.1249/MSS.0000000000003972)). But it may not be the easiest choice straight after intervals: in a study of 40 active students, box breathing felt harder than normal breathing or six breaths a minute, and it didn't bring the heart rate back to normal any faster ([Kasap & Aydin, 2025](https://doi.org/10.1371/journal.pone.0336615)).
 
 Part of why it may work is simply the pace. Counted in seconds, one round takes 16 seconds, which is **under four breaths a minute**, and a review of 15 studies linked breathing slower than 10 times a minute with more relaxation and less anxiety ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)). Across all types of breathwork, the biggest review so far found a small to medium effect on stress ([Fincham et al., 2023](https://doi.org/10.1038/s41598-022-27247-y)).
 
@@ -234,6 +234,7 @@ Box breathing has **four equal counts and a hold on empty lungs**. [4-7-8 breath
 7. Balban, M. Y., Neri, E., Kogon, M. M. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. https://doi.org/10.1016/j.xcrm.2022.100895
 8. Marchant, J., Khazan, I., Cressman, M. & Steffen, P. (2025). Comparing the effects of square, 4-7-8, and 6 breaths-per-minute breathing conditions on heart rate variability, CO2 levels, and mood. *Applied Psychophysiology and Biofeedback*, 50(2), 261 to 276. https://doi.org/10.1007/s10484-025-09688-z
 9. Jones, M. E., Smith, G., Acevedo, A. & Melton, B. (2026). Effectiveness of structured breathwork interventions on heart rate variability and heart rate recovery following maximal exertion in tactical athletes. *Medicine & Science in Sports & Exercise*, 58(7), 1524 to 1533. https://doi.org/10.1249/MSS.0000000000003972
-10. Zaccaro, A., Piarulli, A., Laurino, M. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
-11. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
-12. Young, M. (2021). Box breathing benefits and techniques. Cleveland Clinic Health Essentials. https://health.clevelandclinic.org/box-breathing-benefits
+10. Kasap, M. & Aydin, G. R. (2025). Box breathing or six breaths per minute: which strategy improves athletes post-HIIT cardiovascular recovery? *PLoS One*, 20(11), e0336615. https://doi.org/10.1371/journal.pone.0336615
+11. Zaccaro, A., Piarulli, A., Laurino, M. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
+12. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
+13. Young, M. (2021). Box breathing benefits and techniques. Cleveland Clinic Health Essentials. https://health.clevelandclinic.org/box-breathing-benefits

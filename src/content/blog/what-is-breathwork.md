@@ -4,7 +4,7 @@ seoTitle: What Is Breathwork? The Types and How Each One Works
 primaryKeyword: what is breathwork
 description: What is breathwork? Changing how you breathe on purpose to change how you feel. The main types, from 4-7-8 to conscious connected, and who should be careful.
 date: 2026-10-19
-updated: 2026-12-10
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -157,9 +157,11 @@ If you take medication for your heart, blood pressure, seizures or mental health
 
 It is the same with every technique. If you use 4-7-8 breathing once in your life and it works, and then you never use it again, you get a limited benefit. It is the same with conscious connected breathwork. One or two sessions can do a lot. When you keep coming back to it, it becomes a tool to keep releasing the emotional tension that we all build up over time. So breathwork is **less about one big experience and more about a practice you return to**.
 
+Research points the same way. A review of 58 studies on stress and anxiety found that the breathing practices that worked tended to include guidance from a person, repeated sessions and practice over a longer time, and they avoided sessions shorter than five minutes ([Bentley et al., 2023](https://doi.org/10.3390/brainsci13121612)).
+
 ## Breathwork for beginners: how to start
 
-**The easiest way to start breathwork is with one slow technique for two to five minutes a day.**
+**The easiest way to start breathwork is with one slow technique for a couple of minutes a day, building up to at least five.**
 
 1. **Pick one technique for one need.** 4-7-8 breathing in the evening to calm down, or box breathing before work to focus.
 2. **Do it at the same time every day** for two weeks, so it becomes a habit and not a one-time trick.
@@ -197,3 +199,4 @@ Both quiet the thinking mind. In breathwork **your subconscious brings up what i
 5. Kox, M., van Eijk, L. T., Zwaag, J. et al. (2014). Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. *PNAS*, 111(20), 7379 to 7384. https://doi.org/10.1073/pnas.1322174111
 6. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
 7. Balban, M. Y., Neri, E., Kogon, M. M. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. https://doi.org/10.1016/j.xcrm.2022.100895
+8. Bentley, T. G. K., D'Andrea-Penna, G., Rakic, M. et al. (2023). Breathing practices for stress and anxiety reduction: conceptual framework of implementation guidelines based on a systematic review of the published literature. *Brain Sciences*, 13(12), 1612. https://doi.org/10.3390/brainsci13121612

@@ -4,7 +4,7 @@ seoTitle: What Is 4-7-8 Breathing? Steps, Benefits and the Research
 primaryKeyword: what is the 4-7-8 breathing technique
 description: The 4-7-8 breathing technique means inhaling for 4, holding for 7 and exhaling for 8. How to do it step by step, what it helps with and what the research shows.
 date: 2026-10-27
-updated: 2026-12-10
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -128,7 +128,7 @@ You sometimes read that 4-7-8 comes from *sama vritti*. In yoga, *sama vritti* m
 
 **It slows your breathing rate.** If you count in seconds, one round takes 19 seconds. That is about **three breaths a minute**, while an adult normally breathes 12 to 20 times a minute at rest. A review of 15 studies found that breathing slower than 10 times a minute is linked with a more relaxed nervous system, more comfort and less anxiety ([Zaccaro et al., 2018](https://doi.org/10.3389/fnhum.2018.00353)).
 
-**It makes the exhale long.** Breathing out is the calming half of the breath. One leading idea is that a long, slow exhale stimulates the vagus nerve, the main nerve of the *rest and repair* nervous system ([Gerritsen & Band, 2018](https://doi.org/10.3389/fnhum.2018.00397)). That is a model, not a proven fact, but it fits what people feel: **the long exhale tells your body it is safe.**
+**It makes the exhale long.** Breathing out is the calming half of the breath. One leading idea is that a long, slow exhale stimulates the vagus nerve, the main nerve of the *rest and repair* nervous system ([Gerritsen & Band, 2018](https://doi.org/10.3389/fnhum.2018.00397)). That is a model, not a proven fact, but it fits what people feel: **the long exhale tells your body it is safe.** There is a small experiment behind that feeling too: 30 people tried different breathing patterns, and they felt more relaxed and less stressed when the exhale was longer than the inhale ([Van Diest et al., 2014](https://doi.org/10.1007/s10484-014-9253-x)). It didn't test 4-7-8 itself.
 
 **It gives your mind an anchor.** You have to count, hold and slow down, all at once. There is a little challenge in it, and that is exactly the point: while you are counting to seven and then to eight, **your mind can't run after the worry at the same time.** The mind chatter gets quieter because it has something better to do.
 
@@ -254,8 +254,9 @@ Many people feel calmer **after the first four rounds**. It becomes more reliabl
 2. Andrew Weil Center for Integrative Medicine, University of Arizona. Breathing: three exercises (patient handout). https://awcim.arizona.edu/file?id=138394
 3. Zaccaro, A., Piarulli, A., Laurino, M. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
 4. Gerritsen, R. J. S. & Band, G. P. H. (2018). Breath of life: the respiratory vagal stimulation model of contemplative activity. *Frontiers in Human Neuroscience*, 12, 397. https://doi.org/10.3389/fnhum.2018.00397
-5. Aktaş, G. K. & İlgin, V. E. (2023). The effect of deep breathing exercise and 4-7-8 breathing techniques applied to patients after bariatric surgery on anxiety and quality of life. *Obesity Surgery*, 33, 920 to 929. https://doi.org/10.1007/s11695-022-06405-1
-6. Kirazli, G., Baran, S., Uysal, G. S. et al. (2026). The effect of 4-7-8 breathing exercise technique on tinnitus handicap, psychological factors, and sleep quality in tinnitus patients: a randomized controlled study. *Brain and Behavior*, 16(2), e70854. https://doi.org/10.1002/brb3.70854
-7. Vierra, J., Boonla, O. & Prasertsri, P. (2022). Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults. *Physiological Reports*, 10(13), e15389. https://doi.org/10.14814/phy2.15389
-8. Marchant, J., Khazan, I., Cressman, M. & Steffen, P. (2025). Comparing the effects of square, 4-7-8, and 6 breaths-per-minute breathing conditions on heart rate variability, CO2 levels, and mood. *Applied Psychophysiology and Biofeedback*, 50(2), 261 to 276. https://doi.org/10.1007/s10484-025-09688-z
-9. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
+5. Van Diest, I., Verstappen, K., Aubert, A. E., Widjaja, D., Vansteenwegen, D. & Vlemincx, E. (2014). Inhalation/exhalation ratio modulates the effect of slow breathing on heart rate variability and relaxation. *Applied Psychophysiology and Biofeedback*, 39(3 to 4), 171 to 180. https://doi.org/10.1007/s10484-014-9253-x
+6. Aktaş, G. K. & İlgin, V. E. (2023). The effect of deep breathing exercise and 4-7-8 breathing techniques applied to patients after bariatric surgery on anxiety and quality of life. *Obesity Surgery*, 33, 920 to 929. https://doi.org/10.1007/s11695-022-06405-1
+7. Kirazli, G., Baran, S., Uysal, G. S. et al. (2026). The effect of 4-7-8 breathing exercise technique on tinnitus handicap, psychological factors, and sleep quality in tinnitus patients: a randomized controlled study. *Brain and Behavior*, 16(2), e70854. https://doi.org/10.1002/brb3.70854
+8. Vierra, J., Boonla, O. & Prasertsri, P. (2022). Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults. *Physiological Reports*, 10(13), e15389. https://doi.org/10.14814/phy2.15389
+9. Marchant, J., Khazan, I., Cressman, M. & Steffen, P. (2025). Comparing the effects of square, 4-7-8, and 6 breaths-per-minute breathing conditions on heart rate variability, CO2 levels, and mood. *Applied Psychophysiology and Biofeedback*, 50(2), 261 to 276. https://doi.org/10.1007/s10484-025-09688-z
+10. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y

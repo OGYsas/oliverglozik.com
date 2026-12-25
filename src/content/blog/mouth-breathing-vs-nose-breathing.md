@@ -4,6 +4,7 @@ seoTitle: "Mouth Breathing vs Nose Breathing: Which Is Better?"
 primaryKeyword: mouth breathing vs nose breathing
 description: Nose breathing is better for daily life, rest and sleep. Mouth breathing is a tool for hard effort and breathwork. What studies show and when to use each.
 date: 2026-12-22
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -37,6 +38,7 @@ That last part confuses people. If the nose is so good, why do so many breathwor
 **Your nose filters the air, warms it, moistens it and slows it down.**
 
 - **It cleans and conditions the air.** These are the main jobs of nose breathing, and the reason healthy people normally breathe this way even though the nose has more resistance than the mouth ([Elad et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18565805/)).
+- **It saves water.** In 19 healthy people at rest, breathing out through the mouth lost 42% more water than breathing out through the nose ([Svensson et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16550955/)).
 - **It gives you a steadier airflow.** You can't pull in as much air through your nose as through your mouth, so it's much harder to hyperventilate ([Cleveland Clinic](https://health.clevelandclinic.org/breathe-mouth-nose)). That's why slow techniques like [coherent breathing](/blog/coherent-breathing/) use the nose.
 - **It carries nitric oxide to your lungs.** Your sinuses make this gas, and it helps blood vessels open. In one very small study, oxygen measured at the skin was 10% higher with nose breathing in six of eight healthy people ([Lundberg et al., 1996](https://pubmed.ncbi.nlm.nih.gov/8971255/)). [Humming](/blog/humming-bee-breath/) raises nitric oxide in the nose even more.
 - **It may help your body settle.** In 20 young adults, five minutes of nose breathing gave slightly lower diastolic blood pressure than mouth breathing (68 vs 72), and a heart rhythm that pointed to more rest and repair. Heart rate and systolic pressure didn't change ([Watso et al., 2023](https://doi.org/10.1152/ajpregu.00148.2023)). That's a short-term effect, not a treatment for high blood pressure.
@@ -163,17 +165,18 @@ If you want to start today, try five minutes of [coherent breathing](/blog/coher
 ## References
 
 1. Elad, D., Wolf, M. & Keck, T. (2008). Air-conditioning in the human nasal cavity. *Respiratory Physiology & Neurobiology*, 163(1 to 3), 121 to 127. https://pubmed.ncbi.nlm.nih.gov/18565805/
-2. Cleveland Clinic (2024). Nose breathing vs. mouth breathing: which is better? https://health.clevelandclinic.org/breathe-mouth-nose
-3. Lundberg, J. O. et al. (1996). Inhalation of nasally derived nitric oxide modulates pulmonary function in humans. *Acta Physiologica Scandinavica*, 158(4), 343 to 347. https://pubmed.ncbi.nlm.nih.gov/8971255/
-4. Watso, J. C. et al. (2023). Acute nasal breathing lowers diastolic blood pressure and increases parasympathetic contributions to heart rate variability in young adults. *American Journal of Physiology: Regulatory, Integrative and Comparative Physiology*, 325(6), R797 to R808. https://doi.org/10.1152/ajpregu.00148.2023
-5. Havenith, M. N. et al. (2025). Decreased CO2 saturation during circular breathwork supports emergence of altered states of consciousness. *Communications Psychology*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11994804/
-6. Niinimaa, V., Cole, P., Mintz, S. & Shephard, R. J. (1980). The switching point from nasal to oronasal breathing. *Respiration Physiology*, 42(1), 61 to 71. https://pubmed.ncbi.nlm.nih.gov/7444224/
-7. Lörinczi, F., Vanderka, M., Lörincziová, D. & Kushkestani, M. (2024). Nose vs. mouth breathing: acute effect of different breathing regimens on muscular endurance. *BMC Sports Science, Medicine and Rehabilitation*, 16, 42. https://doi.org/10.1186/s13102-024-00840-6
-8. Fitzpatrick, M. F. et al. (2003). Effect of nasal or oral breathing route on upper airway resistance during sleep. *European Respiratory Journal*, 22(5), 827 to 832. https://doi.org/10.1183/09031936.03.00047903
-9. Rhee, J. et al. (2025). Breaking social media fads and uncovering the safety and efficacy of mouth taping: a systematic review. *PLoS One*, 20(5), e0323643. https://doi.org/10.1371/journal.pone.0323643
-10. Speakman, J. R. (2005). Body size, energy metabolism and lifespan. *Journal of Experimental Biology*, 208, 1717 to 1730. https://doi.org/10.1242/jeb.01556
-11. Goldberg, M. B., Langman, V. A. & Taylor, C. R. (1981). Panting in dogs: paths of air flow in response to heat and exercise. *Respiration Physiology*, 43(3), 327 to 338. https://pubmed.ncbi.nlm.nih.gov/7280382/
-12. Zheng, W. et al. (2020). Facial morphological characteristics of mouth breathers vs. nasal breathers. *Experimental and Therapeutic Medicine*, 19(6), 3738 to 3750. https://doi.org/10.3892/etm.2020.8611
-13. Yogananda, P. (1946). *Autobiography of a Yogi*, chapter 26. https://en.wikisource.org/wiki/Autobiography_of_a_Yogi/Chapter_26
-14. Animal lifespans: AnAge, the Animal Ageing and Longevity Database. https://genomics.senescence.info/species/
-15. Breathing rates: [Merck Veterinary Manual](https://www.merckvetmanual.com/multimedia/table/resting-respiratory-rates) (cat, dog, horse), [Cleveland Clinic](https://my.clevelandclinic.org/health/articles/10881-vital-signs) (human), [SICB](https://sicb.org/?p=36984) (elephant, one animal), [Vet Help Direct](https://vethelpdirect.com/?p=49340) (tortoises and turtles), [Louisiana Veterinary Medical Association](https://lvma.org/Main/LVMA/For_Pet_Owners/Educational_Material/Biology_of_the_Mouse.aspx) (mouse)
+2. Svensson, S., Olin, A. C. & Hellgren, J. (2006). Increased net water loss by oral compared to nasal expiration in healthy subjects. *Rhinology*, 44(1), 74 to 77. https://pubmed.ncbi.nlm.nih.gov/16550955/
+3. Cleveland Clinic (2024). Nose breathing vs. mouth breathing: which is better? https://health.clevelandclinic.org/breathe-mouth-nose
+4. Lundberg, J. O. et al. (1996). Inhalation of nasally derived nitric oxide modulates pulmonary function in humans. *Acta Physiologica Scandinavica*, 158(4), 343 to 347. https://pubmed.ncbi.nlm.nih.gov/8971255/
+5. Watso, J. C. et al. (2023). Acute nasal breathing lowers diastolic blood pressure and increases parasympathetic contributions to heart rate variability in young adults. *American Journal of Physiology: Regulatory, Integrative and Comparative Physiology*, 325(6), R797 to R808. https://doi.org/10.1152/ajpregu.00148.2023
+6. Havenith, M. N. et al. (2025). Decreased CO2 saturation during circular breathwork supports emergence of altered states of consciousness. *Communications Psychology*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11994804/
+7. Niinimaa, V., Cole, P., Mintz, S. & Shephard, R. J. (1980). The switching point from nasal to oronasal breathing. *Respiration Physiology*, 42(1), 61 to 71. https://pubmed.ncbi.nlm.nih.gov/7444224/
+8. Lörinczi, F., Vanderka, M., Lörincziová, D. & Kushkestani, M. (2024). Nose vs. mouth breathing: acute effect of different breathing regimens on muscular endurance. *BMC Sports Science, Medicine and Rehabilitation*, 16, 42. https://doi.org/10.1186/s13102-024-00840-6
+9. Fitzpatrick, M. F. et al. (2003). Effect of nasal or oral breathing route on upper airway resistance during sleep. *European Respiratory Journal*, 22(5), 827 to 832. https://doi.org/10.1183/09031936.03.00047903
+10. Rhee, J. et al. (2025). Breaking social media fads and uncovering the safety and efficacy of mouth taping: a systematic review. *PLoS One*, 20(5), e0323643. https://doi.org/10.1371/journal.pone.0323643
+11. Speakman, J. R. (2005). Body size, energy metabolism and lifespan. *Journal of Experimental Biology*, 208, 1717 to 1730. https://doi.org/10.1242/jeb.01556
+12. Goldberg, M. B., Langman, V. A. & Taylor, C. R. (1981). Panting in dogs: paths of air flow in response to heat and exercise. *Respiration Physiology*, 43(3), 327 to 338. https://pubmed.ncbi.nlm.nih.gov/7280382/
+13. Zheng, W. et al. (2020). Facial morphological characteristics of mouth breathers vs. nasal breathers. *Experimental and Therapeutic Medicine*, 19(6), 3738 to 3750. https://doi.org/10.3892/etm.2020.8611
+14. Yogananda, P. (1946). *Autobiography of a Yogi*, chapter 26. https://en.wikisource.org/wiki/Autobiography_of_a_Yogi/Chapter_26
+15. Animal lifespans: AnAge, the Animal Ageing and Longevity Database. https://genomics.senescence.info/species/
+16. Breathing rates: [Merck Veterinary Manual](https://www.merckvetmanual.com/multimedia/table/resting-respiratory-rates) (cat, dog, horse), [Cleveland Clinic](https://my.clevelandclinic.org/health/articles/10881-vital-signs) (human), [SICB](https://sicb.org/?p=36984) (elephant, one animal), [Vet Help Direct](https://vethelpdirect.com/?p=49340) (tortoises and turtles), [Louisiana Veterinary Medical Association](https://lvma.org/Main/LVMA/For_Pet_Owners/Educational_Material/Biology_of_the_Mouse.aspx) (mouse)

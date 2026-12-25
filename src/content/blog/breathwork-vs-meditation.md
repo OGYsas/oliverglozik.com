@@ -4,7 +4,7 @@ seoTitle: "Breathwork vs Meditation: The Difference and Which to Try"
 primaryKeyword: breathwork vs meditation
 description: Breathwork changes your breath on purpose. Meditation watches it and lets it be. How the two differ, what the research shows and which one to start with.
 date: 2026-12-01
-updated: 2026-12-10
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -37,7 +37,7 @@ Meditation is far better known. Everyone tells you it's good for you, so I tried
 
 **Breathwork isn't meditation in the usual sense, although the two overlap and some breathwork styles are called "breathing meditations".**
 
-The clearest line is what you do with the breath. In mindfulness of breathing, you watch the breath as it is. When your mind wanders, you notice it and come back. Researchers even use breath counting to measure mindfulness: in four studies with over 400 people, those who counted their breaths more accurately had less mind wandering and better mood ([Levinson et al., 2014](https://doi.org/10.3389/fpsyg.2014.01202)). There, the breath is an anchor for attention.
+The clearest line is what you do with the breath. In mindfulness of breathing, you watch the breath as it is. When your mind wanders, you notice it and come back. Researchers even use breath counting to measure mindfulness: in four studies with over 400 people, those who counted their breaths more accurately had less mind wandering and better mood ([Levinson et al., 2014](https://doi.org/10.3389/fpsyg.2014.01202)). There, the breath is an anchor for attention. Watching the breath can change it too. In a lab study of 43 people, simply paying attention to the breath made it slower and steadier, while being told to breathe shallowly made people more anxious than the other instructions did ([Conrad et al., 2007](https://doi.org/10.1007/s10484-007-9034-x)).
 
 In breathwork, the breath is the tool. You breathe slower, faster or deeper on purpose, and that changes your body. Pranayama, the breathing practice in yoga, sits in between: it controls the breath, and traditionally it prepares you for meditation.
 
@@ -173,12 +173,13 @@ It can help. A few minutes of slow breathing settles the body, and then sitting 
 ## References
 
 1. Levinson, D. B., Stoll, E. L., Kindy, S. D., Merry, H. L. & Davidson, R. J. (2014). A mind you can count on: validating breath counting as a behavioral measure of mindfulness. *Frontiers in Psychology*, 5, 1202. https://doi.org/10.3389/fpsyg.2014.01202
-2. Penazzi, G. & De Pisapia, N. (2022). Direct comparisons between hypnosis and meditation: a mini-review. *Frontiers in Psychology*, 13, 958185. https://doi.org/10.3389/fpsyg.2022.958185
-3. Masaoka, Y. & Homma, I. (1997). Anxiety and respiratory patterns: their relationship during mental stress and physical load. *International Journal of Psychophysiology*, 27(2), 153 to 159. https://pubmed.ncbi.nlm.nih.gov/9342646/
-4. Zaccaro, A., Piarulli, A., Laurino, M. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
-5. Balban, M. Y., Neri, E., Kogon, M. M. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. https://doi.org/10.1016/j.xcrm.2022.100895
-6. Seppälä, E. M., Bradley, C., Moeller, J., Harouni, L., Nandamudi, D. & Brackett, M. A. (2020). Promoting mental health and psychological thriving in university students: a randomized controlled trial of three well-being interventions. *Frontiers in Psychiatry*, 11, 590. https://doi.org/10.3389/fpsyt.2020.00590
-7. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
-8. Goyal, M. et al. (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. *JAMA Internal Medicine*. https://doi.org/10.1001/jamainternmed.2013.13018
-9. Tseng, J. & Poppenk, J. (2020). Brain meta-state transitions demarcate thoughts across task contexts exposing the mental noise of trait neuroticism. *Nature Communications*, 11, 3480. https://doi.org/10.1038/s41467-020-17255-9
-10. Britton, W. B. et al. (2021). Defining and measuring meditation-related adverse effects in mindfulness-based programs. *Clinical Psychological Science*. https://doi.org/10.1177/2167702621996340
+2. Conrad, A., Müller, A., Doberenz, S., Kim, S., Meuret, A. E., Wollburg, E. & Roth, W. T. (2007). Psychophysiological effects of breathing instructions for stress management. *Applied Psychophysiology and Biofeedback*, 32(2), 89 to 98. https://doi.org/10.1007/s10484-007-9034-x
+3. Penazzi, G. & De Pisapia, N. (2022). Direct comparisons between hypnosis and meditation: a mini-review. *Frontiers in Psychology*, 13, 958185. https://doi.org/10.3389/fpsyg.2022.958185
+4. Masaoka, Y. & Homma, I. (1997). Anxiety and respiratory patterns: their relationship during mental stress and physical load. *International Journal of Psychophysiology*, 27(2), 153 to 159. https://pubmed.ncbi.nlm.nih.gov/9342646/
+5. Zaccaro, A., Piarulli, A., Laurino, M. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience*, 12, 353. https://doi.org/10.3389/fnhum.2018.00353
+6. Balban, M. Y., Neri, E., Kogon, M. M. et al. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine*, 4(1), 100895. https://doi.org/10.1016/j.xcrm.2022.100895
+7. Seppälä, E. M., Bradley, C., Moeller, J., Harouni, L., Nandamudi, D. & Brackett, M. A. (2020). Promoting mental health and psychological thriving in university students: a randomized controlled trial of three well-being interventions. *Frontiers in Psychiatry*, 11, 590. https://doi.org/10.3389/fpsyt.2020.00590
+8. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
+9. Goyal, M. et al. (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. *JAMA Internal Medicine*. https://doi.org/10.1001/jamainternmed.2013.13018
+10. Tseng, J. & Poppenk, J. (2020). Brain meta-state transitions demarcate thoughts across task contexts exposing the mental noise of trait neuroticism. *Nature Communications*, 11, 3480. https://doi.org/10.1038/s41467-020-17255-9
+11. Britton, W. B. et al. (2021). Defining and measuring meditation-related adverse effects in mindfulness-based programs. *Clinical Psychological Science*. https://doi.org/10.1177/2167702621996340

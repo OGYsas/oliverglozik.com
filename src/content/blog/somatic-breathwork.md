@@ -4,6 +4,7 @@ seoTitle: "What Is Somatic Breathwork? Meaning, Styles and Safety"
 primaryKeyword: somatic breathwork
 description: Somatic breathwork puts your attention on what you feel in your body. What it means, the styles you'll find, what research says and who should go gently.
 date: 2026-12-08
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -123,6 +124,7 @@ Those results are about that therapy. They don't tell us that a somatic breathwo
 
 - **Breathwork and stress.** The largest review so far pooled randomised trials and found a small to medium effect on stress, with similar effects on anxiety and depression. Most of the trials used slow breathing, and many were at risk of bias ([Fincham et al., 2023](https://doi.org/10.1038/s41598-022-27247-y)).
 - **Breathing speed and anxiety.** Anxiety tends to speed up breathing: in a small study, more anxious people breathed faster ([Masaoka & Homma, 1997](https://pubmed.ncbi.nlm.nih.gov/9342646/)). Slowing it down is one of the most direct levers we have.
+- **Active, connected breathing.** A study of holotropic and conscious connected breathwork found that a bigger drop in carbon dioxide went with the start of altered states, and deeper states went with better well-being afterwards ([Havenith et al., 2025](https://doi.org/10.1038/s44271-025-00247-0)). That's a link, not proof that the breathing caused the improvement.
 - **"Trauma is stored in the body."** You'll read this on many somatic breathwork pages, and it was made famous by the book *The Body Keeps the Score*. A 2025 review of 122 claims in that book found much of the evidence was selective or incomplete, and that body-based therapies, while promising in early studies, haven't been shown to beat established treatments ([Scheeringa, 2025](https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75)).
 
 What's not disputed is that stress and difficult experiences show up in the body: in tension, in how we breathe, in our heart rate. When I talk about the body holding on to things, or releasing stuck emotion, I'm describing what I and the people in my sessions feel. Take it as that, not as proof that memories are stored in your muscles.
@@ -156,4 +158,5 @@ No. Somatic therapies, such as Somatic Experiencing, are done by trained therapi
 3. Kuhfuß, M., Maldei, T., Hetmanek, A. & Baumann, N. (2021). Somatic experiencing: effectiveness and key factors of a body-oriented trauma therapy. A scoping literature review. *European Journal of Psychotraumatology*, 12(1), 1929023. https://doi.org/10.1080/20008198.2021.1929023
 4. Fincham, G. W., Strauss, C., Montero-Marin, J. & Cavanagh, K. (2023). Effect of breathwork on stress and mental health: a meta-analysis of randomised-controlled trials. *Scientific Reports*, 13, 432. https://doi.org/10.1038/s41598-022-27247-y
 5. Masaoka, Y. & Homma, I. (1997). Anxiety and respiratory patterns: their relationship during mental stress and physical load. *International Journal of Psychophysiology*, 27(2), 153 to 159. https://pubmed.ncbi.nlm.nih.gov/9342646/
-6. Scheeringa, M. S. (2025). Evaluating evidence behind popular trauma narratives: neurobiological and treatment claims in *The Body Keeps the Score*. *BJPsych Bulletin*. https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75
+6. Havenith, M. N., Leidenberger, M., Brasanac, J. et al. (2025). Decreased CO2 saturation during circular breathwork supports emergence of altered states of consciousness. *Communications Psychology*, 3, 59. https://doi.org/10.1038/s44271-025-00247-0
+7. Scheeringa, M. S. (2025). Evaluating evidence behind popular trauma narratives: neurobiological and treatment claims in *The Body Keeps the Score*. *BJPsych Bulletin*. https://www.cambridge.org/core/journals/bjpsych-bulletin/article/evaluating-evidence-behind-popular-trauma-narratives-neurobiological-and-treatment-claims-in-the-body-keeps-the-score/5DE000F0254747495B1CAFF4051C3B75

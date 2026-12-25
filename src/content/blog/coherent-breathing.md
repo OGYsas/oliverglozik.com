@@ -4,6 +4,7 @@ seoTitle: "Coherent Breathing: How to Do the \"Perfect Breath\""
 primaryKeyword: coherent breathing
 description: Coherent breathing means breathing evenly through your nose at 5 to 6 breaths a minute. How to do it, why it calms you, and what the biggest trial found.
 date: 2026-12-15
+updated: 2026-12-25
 topic: breathwork
 ---
 
@@ -153,7 +154,7 @@ That matters because of the **Bohr effect**. Your red blood cells let go of oxyg
 **Start shorter.** Many people try 5.5 seconds, feel short of air, strain, and give up. Don't.
 
 - **Begin at 4 seconds in, 4 seconds out**, or even 3 and 3, and lengthen over days or weeks.
-- **Make the breaths smaller, not bigger.** A slow breath should be soft and quiet. If you feel light-headed, you are usually breathing too deeply, not too slowly.
+- **Make the breaths smaller, not bigger.** A slow breath should be soft and quiet. If you feel light-headed, you are usually breathing too deeply, not too slowly. In a study of 46 people breathing about six times a minute, those told not to breathe too deeply lost only about half as much CO₂ and had fewer symptoms of over-breathing ([Szulczewski, 2019](https://doi.org/10.1007/s10484-019-09438-y)).
 - **Don't fight for the count.** If you lose it, pick the rhythm up again. Music helps a lot here.
 - **If your nose is blocked,** breathe gently through your mouth for now, at the same slow pace.
 
@@ -241,3 +242,4 @@ Breathwork can support you, but it does not replace medical or psychological car
 15. Lehrer, P., Kaur, K., Sharma, A. et al. (2020). Heart rate variability biofeedback improves emotional and physical health and performance: a systematic review and meta analysis. *Applied Psychophysiology and Biofeedback*, 45(3), 109 to 129. https://doi.org/10.1007/s10484-020-09466-z
 16. Marchant, J., Khazan, I., Cressman, M. & Steffen, P. (2025). Comparing the effects of square, 4-7-8, and 6 breaths-per-minute breathing conditions on heart rate variability, CO2 levels, and mood. *Applied Psychophysiology and Biofeedback*, 50(2), 261 to 276. https://doi.org/10.1007/s10484-025-09688-z
 17. Bernardi, L., Porta, C. & Sleight, P. (2006). Cardiovascular, cerebrovascular, and respiratory changes induced by different types of music in musicians and non-musicians: the importance of silence. *Heart*, 92(4), 445 to 452. https://doi.org/10.1136/hrt.2005.064600
+18. Szulczewski, M. T. (2019). An anti-hyperventilation instruction decreases the drop in end-tidal CO2 and symptoms of hyperventilation during breathing at 0.1 Hz. *Applied Psychophysiology and Biofeedback*, 44(3), 247 to 256. https://doi.org/10.1007/s10484-019-09438-y
