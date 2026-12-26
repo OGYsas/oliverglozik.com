@@ -221,6 +221,22 @@ export const problems: Problem[] = [
     faqs: [],
     related: ['hypnosis-for-public-speaking', 'hypnosis-for-anxiety'],
   },
+  {
+    slug: 'hypnosis-for-money',
+    href: '/hypnosis/hypnosis-for-money/',
+    label: 'Money',
+    h1: 'Hypnosis for Money',
+    description:
+      'Hypnosis for money with Oliver Glozik: find the money block behind your income ceiling, online or in person.',
+    intro:
+      'Hypnosis for money is for people whose income keeps coming back to the same level, whatever they try. We find the money block behind that ceiling and change how you relate to money.',
+    how: [],
+    session: [],
+    sessions: '',
+    breathwork: '',
+    faqs: [],
+    related: ['hypnosis-for-confidence'],
+  },
 ];
 
 export const bySlug = Object.fromEntries(problems.map((p) => [p.slug, p]));

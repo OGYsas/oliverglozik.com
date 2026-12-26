@@ -4,7 +4,7 @@ seoTitle: What Is Hypnosis? How It Works and Whether It's Real
 primaryKeyword: what is hypnosis
 description: What is hypnosis? A natural state of focused attention where the critical mind goes quiet. How it works, what the brain research shows and if it's real.
 date: 2026-10-19
-updated: 2026-12-10
+updated: 2026-12-26
 topic: hypnosis
 ---
 
@@ -97,7 +97,7 @@ The idea is also not new. In the 1770s Franz Mesmer claimed he could heal people
   <figcaption>The five steps of a hypnosis session with me. Tap to enlarge.</figcaption>
 </figure>
 
-A recent example. A man came to me to explore his money blockage. Once he was in hypnosis I said, *"On the count of three, a memory is going to come up that created this money blockage for you."* What came up was a happy childhood that changed when his dad started to become successful. His dad started to use money as a form of control, and that is when the distance came into the family.
+A recent example. A man came to me to explore his [money blockage](/hypnosis/hypnosis-for-money/). Once he was in hypnosis I said, *"On the count of three, a memory is going to come up that created this money blockage for you."* What came up was a happy childhood that changed when his dad started to become successful. His dad started to use money as a form of control, and that is when the distance came into the family.
 
 So subconsciously he connected it like this: *if I make money, I turn into a bad person, I lose happiness, I lose love, money is a tool for control.* Deep within himself he didn't want to become wealthy, because becoming wealthy meant becoming a bad person. **None of this was conscious for him before.** He was not aware this was his money pattern, or where it came from.
 

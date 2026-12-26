@@ -1,0 +1,298 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { reviews as googleReviews, trustpilot } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Own angle: the income ceiling and the money block behind it. Never promise or hint that people
+// will earn more. Keep it apart from the confidence page (the inner critic).
+const book = site.bookingUrl;
+
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'Always the same number', text: 'After a great month, something always happens and you land back where you were.' },
+  { title: 'A flinch before the price', text: 'You say your number and something in you pulls away. The other person feels it too.' },
+  { title: 'The discount nobody asked for', text: 'The price is barely out and you’re already making it smaller.' },
+  { title: 'The bank app you don’t open', text: 'You don’t know what’s in the account, and you’d rather not find out today.' },
+  { title: 'Afraid to look greedy', text: 'Charging properly feels wrong, most of all when a friend is the one paying.' },
+  { title: 'Still proving something', text: 'You compare and compete, often with your father, and no amount settles it.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes about your ceiling: where it sits, and what happens when you get close.' },
+  { title: 'Two sessions within 4 to 7 days', text: 'We go to the memory that tied money to danger, guilt or losing love, and change what it means to you.' },
+  { title: 'A recording to keep', text: 'You listen morning and evening, so larger amounts begin to feel normal.' },
+  { title: 'A third session 7 to 14 days later', text: 'We look at what you did differently, and at what still makes you hold back.' },
+];
+
+// General reviews. Swap in one about money or business once a client sends it.
+const reviews = [
+  googleReviews.find((r) => r.name === 'Graydon Ursel')!,
+  trustpilot.find((r) => r.name === 'Tiksha Arya')!,
+  trustpilot.find((r) => r.name === 'Warren Becker')!,
+];
+
+const faqs = [
+  {
+    q: 'Can hypnosis help you make more money?',
+    a: 'Not by itself, and I can’t promise you an amount. Hypnosis works on what happens inside you around money: the tension, the avoidance, the beliefs. When that changes, you tend to act differently, and you may see chances you walked past before. The acting is still yours.',
+  },
+  {
+    q: 'What is a money block?',
+    a: 'A link in your mind between money and something you don’t want, such as being greedy, being controlled or losing people you love. You may want more and still push it away, without noticing that you do.',
+  },
+  {
+    q: 'Is this like the sleep hypnosis for wealth on YouTube?',
+    a: 'Those recordings say the same thing to everyone. In a session we look for your own memory and your own belief, and your recording is made for you.',
+  },
+  {
+    q: 'Does it help with sales and naming my price?',
+    a: 'It can. People often react less to the number than to how you feel while saying it. We work on that feeling, so you can name your price and then stay quiet.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `The package is ${session.count} sessions for ${session.price}, online or in person. After that we see together if there’s more to do.`,
+  },
+  {
+    q: 'I’m struggling to pay my rent. Is this for me?',
+    a: 'Probably not right now. I mostly work with people who earn and keep hitting the same ceiling. If rent or debt is the urgent problem, get practical help with that first. I don’t give financial advice.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Money', item: `${site.url}/hypnosis/hypnosis-for-money/` },
+  ],
+};
+---
+
+<Base
+  title="Hypnosis for Money: Clear the Blocks Holding You Back"
+  description="Hypnosis for money with Oliver Glozik. Find the money block behind your income ceiling and change how you relate to money. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-money-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Money</h1>
+          <p class="lead">
+            Hypnosis for money is for you if your income keeps coming back to the same level, whatever
+            you try. We find the money block behind that ceiling and change how you relate to money.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-money-income-ceiling.svg"
+          alt="Hypnosis for money: a person climbing a staircase through an opening in the ceiling into warm light"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">Do you know this?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Your income has a comfort zone</h2>
+        <p>
+          Most of us have an amount that feels normal. Drop below it and you push until you’re back.
+          Go above it and something happens that brings you down again.
+        </p>
+        <p>
+          Take $10,000. For one person it’s a fortune, for another it’s an ordinary month. If it feels
+          huge to you, it’s much harder to ask for. <b>Hypnosis can change what an amount means to you.</b>
+        </p>
+      </div>
+      <img
+        class="zone"
+        src="/images/hypnosis-for-money-income-comfort-zone.webp"
+        alt="Diagram of an income comfort zone: after a great month something pulls you back, after a bad month you push until it’s back"
+        width="800"
+        height="520"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">Where a money block comes from</h2>
+      <p>
+        Money is usually where the problem shows up, not where it starts. You see on the outside what
+        is programmed on the inside, and very often that leads back to a parent.
+      </p>
+      <p>
+        One client had a happy childhood until his father became successful and began using money to
+        control the family. What he took from it was: <em>if I make money, I become a bad person and I
+        lose love.</em> He had no idea he believed that until it came up in hypnosis.
+      </p>
+      <p>
+        <b>Shame keeps it going.</b> You don’t look at your account, because looking would hurt. Not
+        looking makes the shame grow, so next month it’s even harder.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis for money works</h2>
+        <p>
+          Let’s be clear: you won’t open your eyes to a full bank account. What we work on is the
+          tension. When you feel needy or afraid, it shows in how you name your price and in the
+          decisions you make. When you’re calm, you do both differently.
+        </p>
+        <p>
+          <b>If an idea comes to you after a session, act on it.</b> That’s how a change inside reaches
+          your life outside. The package is {`${session.count} sessions for ${session.price}`}.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">Try this the next time you get paid</h2>
+      <p>Most people notice money when it leaves. Do the opposite:</p>
+      <ol>
+        <li>When a payment arrives, open your account and look at it.</li>
+        <li>Breathe out slowly and let your shoulders drop.</li>
+        <li>While it feels good, make one small gesture, such as pressing thumb and finger together.</li>
+      </ol>
+      <p>
+        Repeat it with every payment, however small. This is called{" "}
+        <a href="/blog/anchoring-in-hypnosis/">anchoring</a>: your body learns that money coming in is safe.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-money.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-money-480.webp 480w, /images/oliver-glozik-hypnosis-for-money-660.webp 660w, /images/oliver-glozik-hypnosis-for-money.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, who offers hypnosis for money blocks online and in person"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">I had this block too</h2>
+        <p>
+          I’m Oliver Glozik. When friends wanted to work with me, I gave them a discount, because I
+          didn’t want to look greedy or take advantage of the friendship.
+        </p>
+        <p>
+          So I took it into hypnosis and put myself in my friend’s place. Would I want to pay a friend
+          the full price for their work? Yes, of course. Then I turned it around and let the same be
+          true for me.
+        </p>
+        <p><a href="/about/">Read my story</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">These reviews are about my work in general. They’re not a promise of income.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to look at your ceiling?</h2>
+        <p>Tell me about it in a free 20-minute call. You don’t have to book anything afterwards.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis for money</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Does the doubt go beyond money? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-confidence/">hypnosis for confidence</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .zone { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 48%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

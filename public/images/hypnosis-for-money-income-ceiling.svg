@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis for money: a person climbing a staircase through an opening in the ceiling into warm light</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbf2fc"/>
+      <stop offset="0.6" stop-color="#fdeee0"/>
+      <stop offset="1" stop-color="#fbd9cf"/>
+    </linearGradient>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f7fb5"/>
+      <stop offset="1" stop-color="#0c3f78"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdeee0" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fdeee0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Above the ceiling: open sky -->
+  <rect width="740" height="500" fill="url(#sky)"/>
+  <circle cx="560" cy="300" r="230" fill="url(#glow)"/>
+  <circle cx="560" cy="300" r="80" fill="#f07a7f" opacity="0.92"/>
+  <path d="M0 440 C90 405 190 415 290 430 S560 405 740 430 L740 506 L0 506Z" fill="#b5d6e8"/>
+  <!-- Below the ceiling: the room -->
+  <rect y="502" width="740" height="426" fill="url(#room)"/>
+  <!-- Light falling through the opening -->
+  <path d="M345 502 L575 502 L470 928 L130 928Z" fill="url(#beam)"/>
+  <!-- Ceiling with an opening -->
+  <rect x="0" y="470" width="345" height="34" fill="#072d59"/>
+  <rect x="575" y="470" width="165" height="34" fill="#072d59"/>
+  <!-- Staircase climbing through the opening -->
+  <g fill="#072d59">
+    <path d="M60 928 L60 850 L130 850 L130 785 L200 785 L200 720 L270 720 L270 655 L340 655 L340 590 L410 590 L410 525 L480 525 L480 470 L575 470 L575 928Z"/>
+  </g>
+  <g stroke="#f07a7f" stroke-width="5" stroke-linecap="round">
+    <line x1="64" y1="850" x2="128" y2="850"/>
+    <line x1="134" y1="785" x2="198" y2="785"/>
+    <line x1="204" y1="720" x2="268" y2="720"/>
+    <line x1="274" y1="655" x2="338" y2="655"/>
+    <line x1="344" y1="590" x2="408" y2="590"/>
+    <line x1="414" y1="525" x2="478" y2="525"/>
+  </g>
+  <!-- The figure, halfway through the ceiling -->
+  <g fill="#072d59" stroke="#072d59" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="447" cy="376" r="18" stroke="none"/>
+    <path d="M432 402 Q447 395 462 402 L460 462 L434 462Z" stroke-width="4"/>
+    <path d="M440 462 L436 520" stroke-width="13" fill="none"/>
+    <path d="M455 460 L488 440 L494 466" stroke-width="13" fill="none"/>
+    <path d="M460 408 L492 422 L508 402" stroke-width="9" fill="none"/>
+    <path d="M434 408 L418 442" stroke-width="9" fill="none"/>
+  </g>
+</svg>
