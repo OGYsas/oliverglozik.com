@@ -1,0 +1,342 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { trustpilot } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Own angle: the blueprint learned in childhood, and the secret and shame loop that keep it going. Part of this search is erotic, so the title and first line
+// must say this is about stopping. No cure promises, nothing graphic, no judgment of sexuality itself.
+const book = site.bookingUrl;
+
+// Neutral subject on purpose, so the topic doesn't show up in anyone's inbox.
+const writeFirst = `mailto:${site.email}?subject=A%20question`;
+
+// No MTV stat here: on this topic, privacy matters more than fame.
+const stats = [...site.stats.slice(0, 3), { value: '1:1', label: 'only you and me, never a group' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'The last time, again', text: 'You promised yourself it was over. A few nights later you’re back.' },
+  { title: 'It takes more than before', text: 'What was enough a year ago doesn’t do much now, so you keep searching.' },
+  { title: 'Your only quiet moment', text: 'It’s the one point in the day when the stress goes away.' },
+  { title: 'Nobody knows', text: 'Not your partner, not your best friend. You clear the history and say nothing.' },
+  { title: 'Sex has changed', text: 'With a real person, it’s harder to get aroused, stay hard or stay present.' },
+  { title: 'Less connection', text: 'Your partner feels far away, and so does anyone you’re attracted to.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes. Say as much or as little as you like.' },
+  { title: 'Two sessions within 4 to 7 days', text: 'We work on the core memories first, then on the shame and guilt around them.' },
+  { title: 'Your own recording', text: 'For the evenings when you would normally reach for your phone.' },
+  { title: 'A third session 7 to 14 days later', text: 'We look at when the urge still came, and at the feeling behind it.' },
+];
+
+// J R C is about shame, not porn; shortened with the cuts marked. Swap in a closer review if one comes in.
+const pick = (name: string) => trustpilot.find((r) => r.name === name)!;
+const reviews = [
+  {
+    name: 'J R C',
+    text: 'I had a very powerful hypnosis session with Oliver where I was finally able to feel and identify the sensations of shame in my body - which was my intention. […] Oliver created a super safe space to explore painful memories, very judgement-free, very open.',
+  },
+  pick('Constantin G.'),
+  pick('Jen'),
+];
+
+const faqs = [
+  {
+    q: 'Can hypnosis help with porn addiction?',
+    a: 'It can help you work on what drives it: the early memories, the stress or loneliness underneath, and the shame. I can’t promise a result, and it needs your part too. Hypnosis changes the association, and your new habits help it last.',
+  },
+  {
+    q: 'Do I have to tell you the details?',
+    a: 'No. I don’t need to know what you watch. We work with the feeling and the memory behind it, and you decide what you share.',
+  },
+  {
+    q: 'Can hypnosis make me dislike porn?',
+    a: 'We can build a negative association, so porn puts you off instead of pulling you in. We only do that if you want it, and it’s about porn, never about your sexuality.',
+  },
+  {
+    q: 'Can porn affect my sex life?',
+    a: 'It can. Some people find it harder to get aroused or feel close with a real person, because they’ve got used to a screen. Erection problems can also have physical causes, so have a doctor check that too.',
+  },
+  {
+    q: 'What if I slip back?',
+    a: 'Then we look at what happened just before: what you felt, and where you were. A slip tells us what still needs work. It doesn’t mean you failed.',
+  },
+  {
+    q: 'Do stimulants make it worse?',
+    a: 'For some people they can. If yours are prescribed, for example for ADHD, don’t change or stop them on your own. Tell your doctor what you’ve noticed.',
+  },
+  {
+    q: 'Is porn addiction a real diagnosis?',
+    a: 'It’s the everyday name. The World Health Organization lists compulsive sexual behaviour disorder, and experts still debate whether to call it an addiction. You don’t need a diagnosis to want to stop.',
+  },
+  {
+    q: 'How many sessions do I need, and what does it cost?',
+    a: `The package is ${session.count} sessions for ${session.price}. You can do it online, from a room where nobody hears you, or in person.`,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis for Porn Addiction', item: `${site.url}/hypnosis/hypnosis-for-porn-addiction/` },
+  ],
+};
+---
+
+<Base
+  title="Hypnosis for Porn Addiction: Break the Cycle Without Shame"
+  description="Hypnosis for porn addiction with Oliver Glozik. Stop the cycle, let go of the shame and work on what’s underneath. Private, online or in person."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-for-porn-addiction-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis for Porn Addiction</h1>
+          <p class="lead">
+            Hypnosis for porn addiction helps you stop a habit you may never have told anyone about. We
+            go back to where it began, let go of the shame and change what pulls you in.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+          <p class="private">
+            <b>Private.</b> Online or in person. You don’t have to share details.<br />
+            Not ready to talk? <a href={writeFirst}>Write to me first</a>.
+          </p>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-for-porn-addiction-leaving-dark-room.svg"
+          alt="Hypnosis for porn addiction: a person walks out of a dark room into warm light, leaving a glowing phone on the floor"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">You’re not the only one</h2>
+      <p>This is far more common than people admit. Which of these do you recognize?</p>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Porn became the blueprint</h2>
+        <p>
+          Many people find porn as a child, sometimes at 8 to 11, long before their first kiss. So porn
+          is what teaches them what sex is: always new, always available, and with nobody else to feel.
+        </p>
+        <p>
+          Then it gets repeated for ten, twenty or even thirty years, until the mind sees sex everywhere.{" "}
+          <b>It may be the longest habit you’ve ever had</b>, and it’s tied to one of the most primal
+          drives we have.
+        </p>
+        <p>That’s why willpower alone is rarely enough. But what was learned can be changed.</p>
+      </div>
+      <img
+        class="diagram"
+        src="/images/hypnosis-for-porn-addiction-early-pattern.webp"
+        alt="Timeline of a porn habit: first contact in childhood, a pattern in the teenage years, a habit repeated for decades, and now a new way"
+        width="800"
+        height="582"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Shame keeps it going</h2>
+        <p>
+          Over the years, porn also becomes the way to deal with a hard day. <b>For many men, it’s the
+          only moment they let themselves feel anything.</b>
+        </p>
+        <p>
+          The relief is short. Then comes the shame, which is one more feeling to get away from, and the
+          loop starts again.
+        </p>
+      </div>
+      <img
+        class="diagram first"
+        src="/images/hypnosis-for-porn-addiction-shame-loop.webp"
+        alt="Diagram of the shame loop: a hard feeling leads to porn, then short relief, then shame, which brings back the hard feeling"
+        width="800"
+        height="620"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis for porn addiction works</h2>
+        <p>
+          In hypnosis, we go back to the core memories behind the habit, such as the first time you saw
+          porn. <b>We change what your mind connects with them</b>, so they lose their hold on you today.
+        </p>
+        <p>
+          Then we release the shame and guilt you’ve carried since. If you were a child
+          when it began, you came across something you weren’t ready for. That was never your fault.
+        </p>
+        <p>The package is {`${session.count} sessions for ${session.price}`}.</p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">If the urge comes tonight</h2>
+      <p>
+        You don’t have to fight it forever, only until it drops. That often happens within minutes,
+        sometimes it takes up to half an hour.
+      </p>
+      <ol>
+        <li>Put your phone in another room.</li>
+        <li>Ask yourself what you were feeling just before. Stressed? Lonely? Bored?</li>
+        <li>Give that feeling something else: a walk, a meditation, a call to a friend.</li>
+      </ol>
+      <p>
+        A habit is easier to replace than to delete. <b>The sessions change the association, and what you
+        do on nights like this makes it stick.</b>
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-for-porn-addiction.webp"
+        srcset="/images/oliver-glozik-hypnosis-for-porn-addiction-480.webp 480w, /images/oliver-glozik-hypnosis-for-porn-addiction-660.webp 660w, /images/oliver-glozik-hypnosis-for-porn-addiction.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, hypnotist, who works online and in person"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">You can say it out loud here</h2>
+        <p>
+          I’m Oliver Glozik. I know how much courage it takes to bring this up, because anything around
+          sexuality carries extra shame.
+        </p>
+        <p>
+          You won’t shock me and I won’t judge you. <b>Often something already shifts when you stop
+          hiding a part of yourself</b> and another person simply stays there and listens.
+        </p>
+        <p><a href="/about/">More about me</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="note reviews-note">
+        <b>Please note: these reviews are not from sessions about porn addiction.</b> These clients came
+        to me for hypnosis on other topics. Their words show what a session with me is like.
+      </p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Reaching out is the first step</h2>
+        <p>The call is free, takes 20 minutes and stays between us. You decide what happens next.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+        <p class="write">Not ready to talk? <a href={writeFirst}>Write to me first</a>. One sentence is enough.</p>
+      </div>
+
+      <h2>Questions about hypnosis for porn addiction</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Is it more about how you see yourself? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-confidence/">hypnosis for confidence</a>.
+      </p>
+      <p class="note">
+        I work with adults only, and hypnosis doesn’t replace medical or psychological care. If you’re
+        worried you could harm yourself or someone else, please contact a doctor or a crisis line first.
+        If you have a history of psychosis, schizophrenia, bipolar disorder or epilepsy, talk to me before
+        you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* No empty line under the card text. */
+  .grid-3 .card p { margin-bottom: 0; }
+  .private { margin: 18px 0 0; font-size: 1rem; }
+  .cta-box .write { margin: 18px 0 0; }
+  .cta-box .write a { color: inherit; }
+  .reviews-note { margin: 0 0 24px; border-left: 4px solid var(--coral); }
+  .diagram { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+    /* Diagram left on desktop, below its text on mobile. */
+    .diagram.first { order: -1; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 60%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

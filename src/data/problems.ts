@@ -237,6 +237,22 @@ export const problems: Problem[] = [
     faqs: [],
     related: ['hypnosis-for-confidence'],
   },
+  {
+    slug: 'hypnosis-for-porn-addiction',
+    href: '/hypnosis/hypnosis-for-porn-addiction/',
+    label: 'Porn addiction',
+    h1: 'Hypnosis for Porn Addiction',
+    description:
+      'Hypnosis for porn addiction with Oliver Glozik: change the old pattern and let go of the shame, in private, online or in person.',
+    intro:
+      'Hypnosis for porn addiction is for people who want to stop a habit they may never have told anyone about. We go back to where it began, let go of the shame and change what pulls you in.',
+    how: [],
+    session: [],
+    sessions: '',
+    breathwork: '',
+    faqs: [],
+    related: ['hypnosis-for-confidence'],
+  },
 ];
 
 export const bySlug = Object.fromEntries(problems.map((p) => [p.slug, p]));

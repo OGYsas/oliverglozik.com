@@ -168,4 +168,15 @@ export const trustpilot: { name: string; text: string }[] = [
     name: 'Warren Becker',
     text: 'Oliver handles everything he takes on with great care, our hypnosis session was no exception. Even remotely Oliver was able to guide me through an internal journey, bringing up memories and associations that I had not previously made the connection between, and I left feeling calm and centered. Would definitely recommend!',
   },
+  {
+    // First session, thoughtful questions: fits pages about clarity, decisions, feeling stuck or coaching.
+    name: 'Jen',
+    text: 'I recently attended my first hypnosis session with Oliver, and it was an enlightening experience. I especially appreciated Oliver’s questions that prompted a deeper thinking on how to move forward with the questions I brought to the session. Thanks, Oliver!',
+  },
+  {
+    // Shame, self-expression, early memories, releasing tension: fits pages about shame, self-esteem,
+    // childhood trauma or emotional release. Long, so quote a shorter part of it on a page.
+    name: 'J R C',
+    text: 'I had a very powerful hypnosis session with Oliver where I was finally able to feel and identify the sensations of shame in my body - which was my intention. I was able to access some of my earliest memories of shame, particularly around the shame around expressing myself and my wants, memories I hadn’t thought about or relived since they actually happened. I was quite surprised about this, as in the extent of how deep we went in just one session! I still think there are even earlier memories to explore but definitely felt a huge progress in this area, something I have been trying to look at and feel somatically for so long. After the session my face actually looked different as certain muscles relaxed and I naturally looked a lot happier and less tense. I didn’t even realise I was holding this tension in my face beforehand, but how I looked “after” was quite obviously different to how I normally see myself in the mirror. Oliver created a super safe space to explore painful memories, very judgement-free, very open. Afterwards we had a conversation about what came up, where I was free to go into it in more depth, as I felt comfortable to. It was nice to just be heard in that way and know there was space for me to process and mull it over with him afterwards. I liked the use of the instruments and other elements during the hypnosis too.',
+  },
 ];

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis for porn addiction: a person walks out of a dark room into warm light and leaves a glowing phone on the floor</title>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5a9c"/>
+      <stop offset="1" stop-color="#0c3f78"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dbf2fc"/>
+      <stop offset="0.6" stop-color="#fdeee0"/>
+      <stop offset="1" stop-color="#fbd9cf"/>
+    </linearGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="670" x2="0" y2="928">
+      <stop offset="0" stop-color="#fbd9cf"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dbf2fc" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#dbf2fc" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="door"><rect x="330" y="210" width="280" height="460"/></clipPath>
+  </defs>
+  <!-- The dark room -->
+  <rect width="740" height="928" fill="url(#room)"/>
+  <rect y="670" width="740" height="258" fill="#072d59"/>
+  <!-- Light falling into the room -->
+  <path d="M330 670 L610 670 L690 928 L130 928Z" fill="url(#beam)"/>
+  <!-- Outside -->
+  <g clip-path="url(#door)">
+    <rect x="330" y="210" width="280" height="460" fill="url(#sky)"/>
+    <circle cx="530" cy="330" r="150" fill="url(#sun)"/>
+    <circle cx="530" cy="330" r="52" fill="#f07a7f"/>
+    <path d="M330 560 C400 525 500 560 610 530 L610 670 L330 670Z" fill="#b5d6e8"/>
+    <path d="M440 670 C450 630 490 600 540 548 C530 600 545 640 560 670Z" fill="#fdeee0"/>
+  </g>
+  <!-- Frame and open door -->
+  <path d="M330 670 L330 210 L610 210 L610 670" fill="none" stroke="#dbf2fc" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M615 206 L700 160 L700 740 L615 672Z" fill="#3f7fb5"/>
+  <circle cx="683" cy="462" r="8" fill="#dbf2fc"/>
+  <!-- The phone left behind -->
+  <circle cx="138" cy="752" r="128" fill="url(#screen)"/>
+  <path d="M84 748 L150 728 L194 764 L126 788Z" fill="#dbf2fc" stroke="#3f7fb5" stroke-width="7" stroke-linejoin="round"/>
+  <!-- The person walking out -->
+  <g fill="#072d59" stroke="#072d59" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="418" cy="776" rx="86" ry="10" stroke="none" opacity="0.25"/>
+    <circle cx="432" cy="402" r="31" stroke="none"/>
+    <path d="M402 456 Q431 441 460 456 L455 584 L408 584Z" stroke-width="8"/>
+    <path d="M420 580 L396 666 L356 758" stroke-width="24" fill="none"/>
+    <path d="M444 580 L470 662 L466 768" stroke-width="24" fill="none"/>
+    <path d="M405 464 L376 524 L394 572" stroke-width="16" fill="none"/>
+    <path d="M457 464 L492 520 L526 502" stroke-width="16" fill="none"/>
+  </g>
+</svg>
