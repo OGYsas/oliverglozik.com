@@ -4,7 +4,7 @@ seoTitle: "What Is Somatic Breathwork? Meaning, Styles and Safety"
 primaryKeyword: somatic breathwork
 description: Somatic breathwork puts your attention on what you feel in your body. What it means, the styles you'll find, what research says and who should go gently.
 date: 2026-12-08
-updated: 2026-12-25
+updated: 2026-12-30
 topic: breathwork
 ---
 
@@ -81,7 +81,7 @@ Branded methods and trainings also use the name, each with its own techniques. T
 
 ## What a somatic breathwork session with me looks like
 
-**My sessions are conscious connected breathwork with the attention on the body.**
+**My sessions are [conscious connected breathwork](/blog/what-is-conscious-connected-breathwork/) with the attention on the body.**
 
 They follow five parts: an explanation, a grounding phase, about 30 minutes of active breathing, a calm phase to let it settle, and a short sharing circle. I describe each part in [what is breathwork](/blog/what-is-breathwork/). The somatic part is where your attention goes during the breathing: to what you feel, not to the story your mind tells about it. Whatever comes up, whether it's tears, shaking, warmth or quiet, is welcome. There's no wrong way for it to look.
 

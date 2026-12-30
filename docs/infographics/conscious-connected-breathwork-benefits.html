@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+h1 { margin-bottom: 26px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 26px 28px; display: flex; flex-direction: column; min-height: 238px; }
+.card h2 { font-size: 31px; margin-bottom: 8px; }
+.card p { font-size: 23px; line-height: 1.34; color: var(--muted); }
+.tag { margin-top: auto; align-self: flex-start; font-weight: 600; font-size: 19px; border-radius: 99px; padding: 7px 16px; background: var(--bg); color: var(--ink); }
+.tag.me { background: var(--hl); }
+.bar { margin-top: 24px; padding: 18px 30px; }
+body.m .grid { grid-template-columns: 1fr; gap: 16px; }
+body.m .card { min-height: 0; padding: 22px 26px; }
+body.m .tag { margin-top: 14px; }
+</style></head>
+<body>
+<div class="eyebrow">Conscious connected breathwork</div>
+<h1>Six benefits people report</h1>
+<div class="grid">
+  <div class="card"><h2>Emotional release</h2><p>What you've been holding can come up and be felt.</p><span class="tag">Study of 24 people</span></div>
+  <div class="card"><h2>New insight</h2><p>Seeing something about yourself more clearly, even a week later.</p><span class="tag">Study of 24 people</span></div>
+  <div class="card"><h2>Less anxiety</h2><p>Lower anxiety scores after six weekly group sessions.</p><span class="tag">Study of 107 people</span></div>
+  <div class="card"><h2>A lighter mood</h2><p>Less tension and anger, and higher self-esteem after one session.</p><span class="tag">Study of 20 people</span></div>
+  <div class="card"><h2>Deep calm</h2><p>First the activation, then the body settles.</p><span class="tag me">From Oliver's sessions</span></div>
+  <div class="card"><h2>Out of your head</h2><p>The rhythm keeps your mind busy, so you can feel your body.</p><span class="tag me">From Oliver's sessions</span></div>
+</div>
+<div class="bar"><b>Good to know:</b> the studies are small and not everyone feels better. It's a practice, not a proven&nbsp;treatment.</div>
+<div class="brand">oliverglozik.com</div>
+<script>if(location.hash==='#m')document.body.classList.add('m');document.title=document.body.offsetHeight</script>
+</body></html>

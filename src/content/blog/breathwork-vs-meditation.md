@@ -4,7 +4,7 @@ seoTitle: "Breathwork vs Meditation: The Difference and Which to Try"
 primaryKeyword: breathwork vs meditation
 description: Breathwork changes your breath on purpose. Meditation watches it and lets it be. How the two differ, what the research shows and which one to start with.
 date: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-30
 topic: breathwork
 ---
 
@@ -100,8 +100,9 @@ So when someone asks "is breathwork better than meditation?", my first question 
 - **The Yale study.** 131 students took one of three eight-week, 30-hour programmes: SKY breathing, an emotional intelligence course or Mindfulness-Based Stress Reduction, or no programme. SKY improved six measures, including depression, stress and, interestingly, mindfulness. The mindfulness group showed no change ([Seppälä et al., 2020](https://doi.org/10.3389/fpsyt.2020.00590)). The groups had 21 to 47 people, it was one university, and SKY is a programme of the Art of Living Foundation, which sells breathwork courses.
 - **Breathwork on its own.** The biggest review so far pooled randomised trials and found a small to medium effect on stress, with similar effects on anxiety and depression. Most of the trials used slow breathing ([Fincham et al., 2023](https://doi.org/10.1038/s41598-022-27247-y)).
 - **Meditation on its own.** A review of 47 trials found moderate evidence that meditation programmes ease anxiety, depression and pain ([Goyal et al., 2014](https://doi.org/10.1001/jamainternmed.2013.13018)).
+- **Conscious connected breathwork, the style I guide.** I found one small study that compares [conscious connected breathwork](/blog/what-is-conscious-connected-breathwork/) with meditation. 24 people who had done breathwork before did one session of either connected breathwork or a body scan meditation. The breathwork group reported more emotional breakthrough, and more insight a week later. Stress, anxiety and well-being improved in both groups ([Fincham et al., 2026](https://doi.org/10.3389/fpsyg.2026.1851882)).
 
-**I found no study comparing conscious connected breathwork, the style I guide, with meditation.** So the honest summary is that both help with stress, and the head-to-head evidence is too thin to call a winner. What I can tell you is what worked for me.
+So the honest summary is that both help with stress, and the head-to-head evidence is too thin to call a winner. What I can tell you is what worked for me.
 
 ## Meditation techniques I've used
 
@@ -183,3 +184,4 @@ It can help. A few minutes of slow breathing settles the body, and then sitting 
 9. Goyal, M. et al. (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. *JAMA Internal Medicine*. https://doi.org/10.1001/jamainternmed.2013.13018
 10. Tseng, J. & Poppenk, J. (2020). Brain meta-state transitions demarcate thoughts across task contexts exposing the mental noise of trait neuroticism. *Nature Communications*, 11, 3480. https://doi.org/10.1038/s41467-020-17255-9
 11. Britton, W. B. et al. (2021). Defining and measuring meditation-related adverse effects in mindfulness-based programs. *Clinical Psychological Science*. https://doi.org/10.1177/2167702621996340
+12. Fincham, G. W., Caddye, E., Kartar, A. A. et al. (2026). An exploratory study of breathwork-induced altered states of consciousness in experienced practitioners: the airways to alteration (A2A) trial. *Frontiers in Psychology*, 17, 1851882. https://doi.org/10.3389/fpsyg.2026.1851882

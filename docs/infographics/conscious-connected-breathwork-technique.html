@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_base.css">
+<style>
+h1 { margin-bottom: 26px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 22px; padding: 24px 32px; }
+.circle { display: grid; place-items: center; padding: 14px; }
+.circle svg { width: 100%; max-height: 452px; }
+.circle text { font-family: 'Bricolage Grotesque'; font-weight: 700; fill: #072D59; text-anchor: middle; }
+.circle .s { font-family: Figtree; font-weight: 500; fill: #3A5473; }
+.card h2 { font-size: 32px; margin-bottom: 6px; }
+.way { padding: 17px 0; border-top: 2px solid var(--line); }
+.way:first-of-type { border-top: 0; }
+.way h3 { font-family: 'Bricolage Grotesque'; font-size: 27px; color: var(--ink); margin: 0 0 4px; }
+.way p { font-size: 22px; line-height: 1.32; color: var(--muted); margin: 0; }
+.bar { margin-top: 26px; padding: 18px 30px; }
+body.m .cols { grid-template-columns: 1fr; gap: 20px; }
+body.m .card { padding: 24px 26px; }
+body.m .circle { padding: 10px; }
+</style></head>
+<body>
+<div class="eyebrow">Conscious connected breathwork</div>
+<h1>One breath, no gaps</h1>
+<div class="cols">
+  <div class="card circle">
+    <svg viewBox="0 0 640 440" aria-hidden="true">
+      <defs>
+        <marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3F7FB5"/></marker>
+        <marker id="c" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F07A7F"/></marker>
+      </defs>
+      <path d="M320 370A150 150 0 0 1 320 70" fill="none" stroke="#3F7FB5" stroke-width="16"/>
+      <path d="M320 70A150 150 0 0 1 320 370" fill="none" stroke="#F07A7F" stroke-width="16"/>
+      <path d="M170 224L170 212" stroke="#3F7FB5" stroke-width="16" marker-end="url(#b)"/>
+      <path d="M470 216L470 228" stroke="#F07A7F" stroke-width="16" marker-end="url(#c)"/>
+      <text x="320" y="42" font-size="25">Don't stop at the top</text>
+      <text x="320" y="420" font-size="25">Don't stop at the bottom</text>
+      <text x="82" y="206" font-size="32">Inhale</text>
+      <text class="s" x="78" y="236" font-size="21">pick up</text><text class="s" x="78" y="262" font-size="21">the tissue</text>
+      <text x="560" y="206" font-size="32">Exhale</text>
+      <text class="s" x="562" y="236" font-size="21">let it go,</text><text class="s" x="562" y="262" font-size="21">don't push</text>
+      <text x="320" y="214" font-size="27">Through</text><text x="320" y="246" font-size="27">the mouth</text>
+    </svg>
+  </div>
+  <div class="card">
+    <h2>Three ways to breathe it</h2>
+    <div class="way"><h3>One in, one out</h3><p>The simplest. Start here.</p></div>
+    <div class="way"><h3>Double in, one out</h3><p>Belly, then chest, then let go. Great, but some people end up in their head.</p></div>
+    <div class="way"><h3>Double in, double out</h3><p>More rhythmic. Easy to get into a flow.</p></div>
+  </div>
+</div>
+<div class="bar"><b>Too much?</b> Slow down, switch to your nose, open your eyes or&nbsp;stop.</div>
+<div class="brand">oliverglozik.com</div>
+<script>if(location.hash==='#m')document.body.classList.add('m');document.title=document.body.offsetHeight</script>
+</body></html>

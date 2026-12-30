@@ -4,7 +4,7 @@ seoTitle: What Is Breathwork? The Types and How Each One Works
 primaryKeyword: what is breathwork
 description: What is breathwork? Changing how you breathe on purpose to change how you feel. The main types, from 4-7-8 to conscious connected, and who should be careful.
 date: 2026-10-19
-updated: 2026-12-25
+updated: 2026-12-30
 topic: breathwork
 ---
 
@@ -31,7 +31,7 @@ The oldest form of breathwork is **pranayama**, the breathing practice of yoga. 
 
 The word "breathwork" itself comes from the West, from the 1970s:
 
-- **Rebirthing.** In the United States, Leonard Orr developed a method of continuous breathing with no pause between the inhale and the exhale. This connected breathing is the root of what most people today call conscious connected breathwork.
+- **Rebirthing.** In the United States, Leonard Orr developed a method of continuous breathing with no pause between the inhale and the exhale. This connected breathing is the root of what most people today call [conscious connected breathwork](/blog/what-is-conscious-connected-breathwork/).
 - **Holotropic Breathwork.** The psychiatrist Stanislav Grof had researched LSD therapy. When that research became impossible, he and his wife Christina Grof developed a way to reach similar non-ordinary states *without a substance*, with fast, deep breathing, loud evocative music and bodywork.
 - **Newer methods.** Later came methods like the Wim Hof Method, which combines rounds of deep breathing and breath holds with cold exposure, and many schools that mix these elements.
 
