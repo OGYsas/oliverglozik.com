@@ -8,8 +8,9 @@ RedirectMatch 301 ^/hypnotherapy/?$ /hypnosis/
 RedirectMatch 301 ^/hypnotherapy-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/
 
 # Pages that are not ready yet: send them to the home page (see astro.config.mjs).
-RedirectMatch 301 ^/(help|hypnosis-for-weight-loss|hypnosis-to-quit-smoking)/?$ /
+RedirectMatch 301 ^/(help|hypnosis-for-weight-loss)/?$ /
 # Pages that live under /hypnosis/: their top-level URL goes to the new page.
 RedirectMatch 301 ^/hypnosis-for-insomnia/?$ /hypnosis/hypnosis-for-insomnia/
 RedirectMatch 301 ^/hypnosis-for-anxiety/?$ /hypnosis/hypnosis-for-anxiety/
+RedirectMatch 301 ^/hypnosis-to-quit-smoking/?$ /hypnosis/hypnosis-to-quit-smoking/
 RedirectMatch 301 ^/(hypnosis|hypnotherapy)-for-public-speaking/?$ /hypnosis/hypnosis-for-public-speaking/

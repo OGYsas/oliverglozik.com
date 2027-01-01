@@ -14,6 +14,7 @@ const moved = {
   'hypnosis-for-insomnia': '/hypnosis/hypnosis-for-insomnia/',
   'hypnosis-for-anxiety': '/hypnosis/hypnosis-for-anxiety/',
   'hypnosis-for-public-speaking': '/hypnosis/hypnosis-for-public-speaking/',
+  'hypnosis-to-quit-smoking': '/hypnosis/hypnosis-to-quit-smoking/',
 };
 
 export default defineConfig({

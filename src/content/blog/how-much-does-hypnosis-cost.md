@@ -124,7 +124,7 @@ When you see it like that, 3 sessions for $750 is, in my view, actually pretty c
 
 **The price per session is usually the same as for any other topic. What changes is the number of sessions, so weight loss tends to cost more in total than quitting smoking.**
 
-Some hypnotists sell a one-off "quit smoking" session; Bark lists these in the UK at around £120. As a rough guide from my practice, smoking often changes in one or two sessions, and weight in three to six, because eating patterns tend to have several roots.
+Some hypnotists sell a one-off "quit smoking" session; Bark lists these in the UK at around £120. As a rough guide from my practice, [smoking](/hypnosis/hypnosis-to-quit-smoking/) often changes in one or two sessions, and weight in three to six, because eating patterns tend to have several roots.
 
 ## Does insurance cover hypnotherapy?
 

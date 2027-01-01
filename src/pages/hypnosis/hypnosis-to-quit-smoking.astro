@@ -1,0 +1,307 @@
+---
+import Base from '../../layouts/Base.astro';
+import ReviewList from '../../components/ReviewList.astro';
+import { site } from '../../data/site';
+import { reviews as googleReviews, trustpilot } from '../../data/reviews';
+
+// Lead page: every button goes to the free call. Package details match src/pages/hypnosis.astro.
+// Own angle: first change the association (two ways), then give the feelings another outlet (plaster on a wound).
+// Never give a success rate or promise that people will quit.
+const book = site.bookingUrl;
+
+const stats = [...site.stats.slice(0, 3), { value: 'MTV', label: 'featured on The Surreal Life' }];
+const session = { count: 3, price: '$750' };
+
+const signs = [
+  { title: 'Your only real break', text: 'Those five minutes outside are the one time nobody wants anything from you.' },
+  { title: 'A lid on a feeling', text: 'An argument, a bad email, and your hand is already in your pocket.' },
+  { title: 'Something to hold', text: 'Your fingers and your mouth get restless when there’s nothing there.' },
+  { title: 'Coffee isn’t coffee without it', text: 'Some moments belong to the cigarette, so they feel empty when you leave it out.' },
+  { title: 'A breath you don’t take otherwise', text: 'Smoking may be the only time all day that you breathe in slowly and deeply.' },
+  { title: 'Day four, every time', text: 'You’ve stopped before. Then came one stressful evening, and one cigarette.' },
+];
+
+const steps = [
+  { title: 'A free call', text: 'Twenty minutes about when you smoke, and what it gives you.' },
+  { title: 'Two sessions within 4 to 7 days', text: 'We change what smoking means to you, and look at the feeling under the habit.' },
+  { title: 'A recording for home', text: 'It keeps bringing you back to calm, so you don’t need a cigarette to get there.' },
+  { title: 'A third session 7 to 14 days later', text: 'We look at which moments were still hard, and what you can put in their place.' },
+];
+
+// None of these are about smoking (K W's is about breathwork). Swap one in when a client who quit sends a review.
+const pick = (name: string) => [...trustpilot, ...googleReviews].find((r) => r.name === name)!;
+const reviews = [pick('Anja Marte'), pick('K W'), pick('S Y')];
+
+const faqs = [
+  {
+    q: 'Does hypnosis work to quit smoking?',
+    a: 'It helps some people, and I can’t promise it for you. A Cochrane review of 14 studies couldn’t say whether hypnosis works better than other kinds of support, because the studies weren’t strong enough. What counts most is that you want to stop, and that you give your feelings another outlet.',
+  },
+  {
+    q: 'How many sessions does it take to stop smoking, and what does it cost?',
+    a: `The package is ${session.count} sessions for ${session.price}. The habit itself often changes in the first one or two. The third is there for what keeps you free of it. Some people are quicker, others need longer.`,
+  },
+  {
+    q: 'Does it work for vaping too?',
+    a: 'We work the same way. A vape gives your hands, your mouth and your feelings much the same thing as a cigarette, and it’s even easier to reach for all day.',
+  },
+  {
+    q: 'Can hypnosis make me disgusted by cigarettes?',
+    a: 'We can build that in if you want it. It gives your body a push away from smoking. I don’t rely on it alone, because the feeling underneath needs attention too.',
+  },
+  {
+    q: 'What if I start again?',
+    a: 'Then something was looking for a way out and took the old one. We find out what it was and give it a better one. That’s also why I teach you self-hypnosis.',
+  },
+  {
+    q: 'Can I use nicotine patches or medication as well?',
+    a: 'Yes, ask your doctor or pharmacist what suits you. If you take regular medication, tell them you’re quitting, because stopping smoking can change how some medicines work.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Hypnosis', item: `${site.url}/hypnosis/` },
+    { '@type': 'ListItem', position: 2, name: 'Hypnosis to Quit Smoking', item: `${site.url}/hypnosis/hypnosis-to-quit-smoking/` },
+  ],
+};
+---
+
+<Base
+  title="Hypnosis to Quit Smoking: Stop Fighting the Urge"
+  description="Hypnosis to quit smoking with Oliver Glozik. Change what a cigarette means to you, then give your feelings a better outlet. Book a free call."
+  schema={[faqSchema, breadcrumbSchema]}
+  image="/images/hypnosis-to-quit-smoking-og.jpg"
+>
+  <section class="section hero-fold">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><a href="/hypnosis/">Hypnosis</a></div>
+          <h1>Hypnosis to Quit Smoking</h1>
+          <p class="lead">
+            Hypnosis to quit smoking is for you if you want to stop, but the urge keeps winning. We change
+            what a cigarette means to you, so you have less to fight against.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href={book}>Book a free call</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <img
+          class="photo portrait"
+          src="/images/hypnosis-to-quit-smoking-breathing-free.svg"
+          alt="Hypnosis to quit smoking: a person on a hill breathing out freely, with a broken cigarette on the ground"
+          width="740"
+          height="928"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="stats">
+        {stats.map((s) => <div class="stat"><b>{s.value}</b><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What does the cigarette do for you?</h2>
+      <div class="grid grid-3" style="margin-top:24px">
+        {signs.map((n) => (
+          <div class="card" style="border-color:var(--coral)">
+            <h3>{n.title}</h3>
+            <p>{n.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <h2 style="margin-top:0">What smoking means to you</h2>
+      <p>
+        Many people start young. Maybe it made you feel cool. Maybe the smokers were the group you
+        wanted to belong to.
+      </p>
+      <p>
+        You’ve grown up since, but your subconscious may still make that link: a cigarette means I’m
+        relaxed, I’m free, I’m one of them. As long as it does, quitting feels like losing something.{" "}
+        <b>So the first thing we change is the association.</b>
+      </p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">One way to the left, one to the right</h2>
+        <p>
+          In hypnosis you go to the left first. You see your life if you keep smoking: your health, the
+          people around you, the money. You let yourself feel what it costs. If you want, we add disgust
+          for the smell and the taste.
+        </p>
+        <p>
+          Then you go to the right, into your life without smoking. We make that picture stronger, with
+          everything that’s good about it, until <b>it feels like your new reality</b> and not like a
+          sacrifice.
+        </p>
+      </div>
+      <img
+        class="outlet"
+        src="/images/hypnosis-to-quit-smoking-two-ways-infographic.webp"
+        alt="Hypnosis to quit smoking infographic: to the left, life if you keep smoking, and to the right, life without it, compared by health, daily life and money"
+        width="720"
+        height="760"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">How hypnosis helps you stop smoking</h2>
+        <p>
+          <b>You can test the change right away.</b> I may ask you to light a cigarette or take a puff of
+          your vape during the session, so we both see how your body reacts now.
+        </p>
+        <p>The package is {`${session.count} sessions for ${session.price}`}, online or in person.</p>
+        <div class="btn-row">
+          <a class="btn" href={book}>Book a free call</a>
+        </div>
+      </div>
+      <ul class="day">
+        {steps.map((s) => <li><b>{s.title}</b>{s.text}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap split">
+      <div class="article">
+        <h2 style="margin-top:0">Then your feelings need a new outlet</h2>
+        <p>
+          Emotions build up over the day, like steam in a pressure cooker. A cigarette was the plaster,
+          or band-aid, you put on top. Once it’s off, <b>the wound underneath has to heal</b>. These help:
+        </p>
+        <ul>
+          <li>
+            <b>A real pause:</b> step outside as you always did, and do five minutes of{" "}
+            <a href="/blog/what-is-box-breathing/">box breathing</a>.
+          </li>
+          <li>
+            <b>Something for your mouth and hands:</b> I’ve recommended a miswak, a small wooden stick
+            traditionally used to clean the teeth.
+          </li>
+          <li>
+            <b>Time to let the pressure out:</b> a little{" "}
+            <a href="/blog/breathwork-vs-meditation/">breathwork or meditation</a> every day.
+          </li>
+        </ul>
+      </div>
+      <img
+        class="outlet"
+        src="/images/hypnosis-to-quit-smoking-pressure-outlet.webp"
+        alt="Diagram: a cigarette pushes feelings down and the pressure comes back, while breath, movement or stillness lets the pressure go down"
+        width="800"
+        height="560"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <img
+        class="photo portrait"
+        src="/images/oliver-glozik-hypnosis-to-quit-smoking.webp"
+        srcset="/images/oliver-glozik-hypnosis-to-quit-smoking-480.webp 480w, /images/oliver-glozik-hypnosis-to-quit-smoking-660.webp 660w, /images/oliver-glozik-hypnosis-to-quit-smoking.webp 740w"
+        sizes="(max-width: 800px) calc(100vw - 40px), 498px"
+        alt="Oliver Glozik, who offers hypnosis to quit smoking online and in person"
+        width="740"
+        height="928"
+        loading="lazy"
+      />
+      <div class="article">
+        <h2 style="margin-top:0">Smoke-free is only the start</h2>
+        <p>
+          I’m Oliver Glozik. Once you’ve stopped, you don’t need to keep telling yourself that you’re
+          smoke-free. I’d rather you can say: I feel what’s going on in me, and I know how to let it go.
+        </p>
+        <p>
+          That’s why you also learn <a href="/blog/how-to-hypnotize-yourself/">self-hypnosis</a>. It
+          helps you find your calm again on a hard day, without going back to the old pattern.
+        </p>
+        <p><a href="/about/">Who I am</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <h2 style="margin-top:0">What clients say</h2>
+      <p class="muted">None of these reviews is about smoking. They describe my hypnosis and breathwork sessions.</p>
+      <ReviewList reviews={reviews} compact />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow article">
+      <div class="cta-box" style="margin-top:0">
+        <h2>Ready to put it out?</h2>
+        <p>Let’s talk for 20 minutes, free of charge. Tell me when you smoke, and we’ll see if I can help.</p>
+        <div class="btn-row"><a class="btn" href={book}>Book a free call</a></div>
+      </div>
+
+      <h2>Questions about hypnosis to quit smoking</h2>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+      <p>
+        Do you mostly smoke when you’re tense? Read about{" "}
+        <a href="/hypnosis/hypnosis-for-anxiety/">hypnosis for anxiety</a>.
+      </p>
+      <p class="note">
+        Hypnosis is not right for everyone. If you have a history of psychosis, schizophrenia, bipolar
+        disorder or epilepsy, please talk to me before you book.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero .lead { text-wrap: pretty; }
+  .outlet { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+  /* Keep the heading, buttons, picture and stats above the fold on a laptop screen. */
+  .hero-fold { padding: clamp(24px, 4vh, 48px) 0 clamp(32px, 5vh, 56px); }
+  @media (min-width: 801px) {
+    .hero-fold .hero { grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  }
+  .hero-fold .hero .photo.portrait {
+    aspect-ratio: auto; height: clamp(280px, 50vh, 460px); object-position: center 58%;
+  }
+  .hero-fold .stats { margin-top: clamp(20px, 3vh, 32px); }
+  .hero-fold .stat { padding: 14px 18px; }
+  .hero-fold .stat b { font-size: 1.7rem; }
+  @media (max-width: 800px) {
+    .hero-fold .hero .photo.portrait { height: 300px; max-width: none; }
+  }
+</style>

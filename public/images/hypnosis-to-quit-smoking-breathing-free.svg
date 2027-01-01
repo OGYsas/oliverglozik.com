@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 928" role="img" aria-labelledby="t">
+  <title id="t">Hypnosis to quit smoking: a person on a hill breathing out freely above a stubbed-out, broken cigarette</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b5d6e8"/>
+      <stop offset="0.5" stop-color="#e6f4fb"/>
+      <stop offset="1" stop-color="#fdeee0"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c3f78"/>
+      <stop offset="1" stop-color="#072d59"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59a9e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f59a9e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="740" height="928" fill="url(#sky)"/>
+  <circle cx="190" cy="345" r="210" fill="url(#glow)"/>
+  <circle cx="190" cy="345" r="72" fill="#f07a7f" opacity="0.92"/>
+  <path d="M0 560 C130 490 250 520 370 550 S620 500 740 530 L740 928 L0 928Z" fill="#8fbdd8"/>
+  <path d="M0 650 C150 610 300 600 440 592 C560 586 660 620 740 650 L740 928 L0 928Z" fill="#3f7fb5"/>
+  <path d="M0 655 C180 622 520 627 740 665 L740 928 L0 928Z" fill="url(#near)"/>
+  <!-- The out-breath, opening into the sky -->
+  <g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round">
+    <path d="M492 392 C560 372 590 400 640 372 S700 320 672 302 S628 322 650 342"/>
+    <path d="M494 408 C560 402 610 432 690 412" opacity="0.8"/>
+    <path d="M488 376 C530 340 566 346 590 312 S582 262 558 274 S552 304 570 304" opacity="0.8"/>
+  </g>
+  <!-- The figure -->
+  <g fill="#072d59" stroke="#072d59" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="452" cy="390" r="24" stroke="none"/>
+    <path d="M430 428 Q450 418 470 428 L466 512 L434 512Z" stroke-width="6"/>
+    <path d="M442 512 L438 596" stroke-width="17" fill="none"/>
+    <path d="M459 512 L464 596" stroke-width="17" fill="none"/>
+    <path d="M432 434 L396 470 L372 508" stroke-width="12" fill="none"/>
+    <path d="M468 434 L504 470 L528 508" stroke-width="12" fill="none"/>
+  </g>
+  <!-- The broken cigarette -->
+  <g transform="translate(150 708) rotate(-7)">
+    <rect x="0" y="-19" width="84" height="38" rx="5" fill="#f07a7f"/>
+    <path d="M84 -19 L212 -19 L200 -7 L214 3 L202 19 L84 19Z" fill="#fff"/>
+  </g>
+  <g transform="translate(396 688) rotate(13)">
+    <path d="M12 -19 L150 -19 L150 19 L4 19 L14 5 L0 -5Z" fill="#fff"/>
+    <path d="M150 -19 L170 -15 L176 0 L168 16 L150 19Z" fill="#8a97a6"/>
+  </g>
+  <g fill="#c79a6b"><circle cx="372" cy="708" r="5"/><circle cx="384" cy="722" r="4"/><circle cx="362" cy="724" r="3.5"/></g>
+</svg>

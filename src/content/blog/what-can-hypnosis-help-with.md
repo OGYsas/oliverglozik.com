@@ -4,7 +4,7 @@ seoTitle: What Can Hypnosis Help With? What It Can and Can't Solve
 primaryKeyword: what can hypnosis help with
 description: What can hypnosis help with? Habits, fears, addiction, self-worth, pain and more. What the research says, what it can't do, and how to know if it fits you.
 date: 2026-12-16
-updated: 2026-12-30
+updated: 2027-01-01
 topic: hypnosis
 ---
 
@@ -124,7 +124,7 @@ A meta-analysis found a large effect of hypnosis-based treatment on PTSD symptom
 
 ### Hypnosis for quitting smoking and weight loss
 
-**For these two, the research is mixed.** A Cochrane review of 14 studies with 1,926 people could not say whether hypnotherapy helps people quit smoking more than other support, because the evidence was of low quality. It found no sign that hypnosis causes harm ([Barnes et al., 2019](https://doi.org/10.1002/14651858.CD001008.pub3)). For weight loss, adding hypnosis to cognitive behavioural therapy gave at most a small extra benefit once the early studies were reanalysed ([Allison & Faith, 1996](https://pubmed.ncbi.nlm.nih.gov/8698944/)).
+**For these two, the research is mixed.** A Cochrane review of 14 studies with 1,926 people could not say whether hypnotherapy helps people quit smoking more than other support, because the evidence was of low quality. It found no sign that hypnosis causes harm ([Barnes et al., 2019](https://doi.org/10.1002/14651858.CD001008.pub3)). How I work with smokers is on my page about [hypnosis to quit smoking](/hypnosis/hypnosis-to-quit-smoking/). For weight loss, adding hypnosis to cognitive behavioural therapy gave at most a small extra benefit once the early studies were reanalysed ([Allison & Faith, 1996](https://pubmed.ncbi.nlm.nih.gov/8698944/)).
 
 ### Hypnosis for depression, OCD, eating disorders and beliefs
 

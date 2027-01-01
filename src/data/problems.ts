@@ -57,6 +57,7 @@ export const problems: Problem[] = [
   },
   {
     slug: 'hypnosis-to-quit-smoking',
+    href: '/hypnosis/hypnosis-to-quit-smoking/',
     label: 'Quit smoking',
     h1: 'Hypnosis to Quit Smoking',
     description:

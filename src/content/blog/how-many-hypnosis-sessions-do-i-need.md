@@ -34,7 +34,7 @@ Below I explain what makes the number go up or down, what research says about it
 
 | What you want to change | Typical number of sessions |
 |---|---|
-| Quit smoking | 1 to 2, with a follow-up if a tricky moment comes up |
+| [Quit smoking](/hypnosis/hypnosis-to-quit-smoking/) | 1 to 2, with a follow-up if a tricky moment comes up |
 | Sleep and insomnia | 3 to 5 |
 | Weight loss | 3 to 6 |
 | Anxiety | 4 to 8, many people notice a difference after the first |
